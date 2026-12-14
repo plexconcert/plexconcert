@@ -1,0 +1,46 @@
+# PlexConcert v2
+
+The owner's professional site, www.plexconcert.com: a team workshop, coaching for leaders and the
+four-week training program, for companies. Same style as andreas.com.py; the hero keeps the original
+PlexConcert animation (`assets/js/plex-animation.js`, unchanged from `~/Desktop/dev/website`, the old site).
+
+## Build and preview
+
+    python3 build.py                                   # writes site/ (no dependencies, Python 3.11+)
+    cd site && python3 -m http.server 8792 --bind 127.0.0.1
+
+Port 8765 belongs to the owner's anchortrainer app; 8790 is used for andreas.com.py previews.
+
+## Layout
+
+- `build.py`: the frame (bar, language menu, footer), the home and privacy pages, `llms.txt`, sitemap, link check.
+- `training.py`: the training program page and its two demos (learner, HR), moved here from andreas.com.py on
+  2026-12-15. Both demos run in demo mode: sample data, a demo bar, unfinished features greyed out with "soon".
+- `text/home/<lang>.json`, `text/training/<lang>.json`: every text, same keys in every language. `en.json` is the
+  source; `es`, `fr`, `pt` have no native review yet.
+- `assets/base.css`: the CSS of andreas.com.py's company page; `assets/fonts/`: its two fonts.
+
+Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `training/`, `training/learner/`,
+`training/hr/`. Plus `/llms.txt` (whole site) and `/training/llms.txt` (the program in detail).
+
+## Decisions (owner, 2026-12-15)
+
+- Offer: workshop, coaching for leaders, training program. No retreats.
+- The old site's numbers (200+ teams, 96 %, 85 % rebook) and testimonials were not real: dropped. Nothing here
+  claims results, client numbers or certifications.
+- The training program lives only here; andreas.com.py's company page links to it.
+- Five languages: en, de, es, fr, pt (Brazilian Portuguese).
+
+## Before going live
+
+1. **Legal notice and privacy policy.** The privacy page says both "follow". A company site in the EU needs a
+   legal notice (Impressum) with name and address; the owner has to supply those.
+2. **Contact form.** It posts to the owner's worker at `api.andreas.com.py/contact`. Its source
+   (`~/Desktop/dev/andreas_com_py_v2/worker/src/index.js`) now allows `https://www.plexconcert.com` and
+   `https://plexconcert.com`; the worker must be redeployed (`wrangler deploy`) before the form works here.
+3. **Domain.** www.plexconcert.com is currently served by the old site's repository (`~/Desktop/dev/website`,
+   CNAME). Remove the custom domain there first, then set it on this repository's GitHub Pages (source: GitHub
+   Actions; `.github/workflows/pages.yml` builds and publishes `site/`).
+4. Native review of the Spanish, French and Portuguese texts.
+
+Publishing takes the owner's explicit "publish".

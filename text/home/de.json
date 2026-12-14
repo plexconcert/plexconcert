@@ -1,0 +1,100 @@
+{
+  "lang": "de",
+  "menu_name": "Deutsch",
+  "site": {
+    "lang_label": "Sprache",
+    "cta": "Gespräch anfragen",
+    "privacy_link": "Kontaktwege und Datenschutz",
+    "llms_link": "Für KI-Assistenten",
+    "signoff": "Ruhig im Wandel. Klar bei der Arbeit.",
+    "signoff_by": "PlexConcert · Andreas"
+  },
+  "home": {
+    "title": "PlexConcert: ruhige und klare Teams bei der Arbeit",
+    "desc": "Workshops, Coaching für Führungskräfte und ein vierwöchiges Trainingsprogramm mit 10 bis 15 Minuten am Tag: zuerst Fokus und Ruhe, dann der richtige Umgang mit KI. Online oder vor Ort, Preis auf Anfrage.",
+    "nav": ["Angebot", "Training", "Ablauf", "Fragen", "Kontakt"],
+    "kicker": "Für Unternehmen und Teams",
+    "h1": "Und wenn Ihr Team zusammenkommt,<br><b>verändert sich etwas.</b>",
+    "sub": "Ruhig im Wandel, klar bei der Arbeit. Ein Live-Workshop, Coaching für die, die führen, und ein paar Minuten am Tag für alle: zuerst Fokus, dann der richtige Umgang mit KI.",
+    "cta2": "Zum Trainingsprogramm",
+    "facts": [["Workshop", "60 bis 90 Minuten", "bis zu 12 Personen"], ["Coaching", "Eins zu eins", "für Führungskräfte"], ["Training", "21 Lektionen", "10 bis 15 Minuten am Tag"], ["Wo", "Online oder vor Ort", ""], ["Preis", "Auf Anfrage", ""]],
+    "offer_h2": "Drei Formate.<br>Gebaut um Ihr Team.",
+    "offer_sub": "Wählen Sie eines oder verbinden Sie sie. Wir entscheiden gemeinsam im Gespräch.",
+    "offer": [
+      ["Team-Workshop", "„Ruhig und neugierig im Wandel“, 60 bis 90 Minuten für bis zu 12 Personen. Für Teams, auf die neue Werkzeuge, neue Pläne und KI zukommen. Wir schauen, was der Wandel mit der Aufmerksamkeit macht, und üben kurze Techniken, die das Team weiter nutzen kann."],
+      ["Coaching für Führungskräfte", "Eins zu eins, für die, die den Druck tragen. Klarerer Fokus, ruhigere Entscheidungen, ein freier Kopf vor schwierigen Gesprächen. In einem Tempo, das in einen vollen Kalender passt."],
+      ["Trainingsprogramm", "Vier Wochen, eine kurze Lektion pro Arbeitstag, für das ganze Team. Zuerst Fokus und Ruhe, dann ein guter, sicherer und verantwortungsvoller Umgang mit KI. So gebaut, dass es nie wissen muss, wer Ihre Mitarbeitenden sind."]
+    ],
+    "offer_more": "Mehr zum Programm",
+    "training_kicker": "Trainingsprogramm · in Vorbereitung",
+    "training_h2": "Zehn Minuten am Tag.<br>Einundzwanzig Lektionen.",
+    "training_sub": "Alle melden sich mit einem generierten Benutzernamen wie jade-falcon-42 an, deshalb erfährt die App nie ihren Namen.",
+    "training_rows": [
+      ["Ihre Leute", "Zehn bis fünfzehn Minuten, wann es ihnen passt. Wer einen Tag verpasst, holt ihn nach, und ein Eintrag im eigenen Kalender erinnert jeden Morgen daran."],
+      ["Ihre Personalabteilung", "Sie teilt einen Anmeldelink oder gibt vorbereitete Benutzernamen aus. Danach läuft alles von selbst: Fortschritt jederzeit, ein Abschlussbericht und ein Zertifikat für jede Person."],
+      ["Deren Privatsphäre", "Die App speichert keine Namen und keine E-Mail-Adressen. Die Personalabteilung sieht den Fortschritt pro Benutzername; Antworten nur in einem ausführlichen Bericht, und jeder solche Bericht wird protokolliert."]
+    ],
+    "training_more": "So funktioniert das Programm",
+    "try_learner": "Demo für Teilnehmende",
+    "try_hr": "Demo für HR",
+    "how_h2": "Wie wir anfangen.",
+    "steps": [
+      ["Fragen", "Schreiben Sie mir ein paar Zeilen: Ihr Team, was gerade los ist, welches Format Sie interessiert."],
+      ["Ein kurzes Gespräch", "Dreißig Minuten, um zu sehen, ob es passt. Wenn nicht, sage ich es Ihnen. Wenn ja, bekommen Sie ein schriftliches Angebot mit Umfang, Terminen und Preis."],
+      ["Wir setzen es um", "Workshop, Coaching oder Programm. Danach haben Sie, was die Personalabteilung braucht."]
+    ],
+    "said": "Weniger Lärm im Kopf,<br>mehr Raum für die Arbeit.",
+    "price_kicker": "Preis",
+    "amount": "Auf Anfrage",
+    "incl": ["Der Preis hängt vom Format und der Größe Ihres Teams ab. Ich nenne ihn nach unserem Gespräch.", "Sie erhalten eine Rechnung für Ihr Unternehmen.", "Online oder vor Ort, auf Deutsch oder Englisch.", "Das Trainingsprogramm startet als Pilot: Fragen Sie mich, was schon möglich ist."],
+    "about_h2": "Hinter PlexConcert",
+    "about_p": "PlexConcert ist das Angebot von Andreas für Unternehmen. Ich bin Coach und Hypnotiseur und arbeite mit Teams und den Menschen, die sie führen, online und vor Ort.",
+    "q_h2": "Gute Fragen.",
+    "faq": [
+      ["Ist das Therapie?", "Nein. Das ist Coaching und Training für das Arbeitsleben. Es ist keine medizinische oder psychotherapeutische Behandlung, und ich verspreche kein bestimmtes Ergebnis. Alles Medizinische bleibt bei einer Ärztin oder einem Arzt."],
+      ["Hypnose bei der Arbeit: Ist das sicher?", "Ja. Hypnose ist gebündelte Aufmerksamkeit, nichts Geheimnisvolles. Niemand schläft, alle hören alles und können jederzeit aufhören. Im Team macht jede Person nur so weit mit, wie sie möchte."],
+      ["Geht das online?", "Ja. Workshop und Coaching laufen live online genauso wie im selben Raum. Jede Person braucht einen ruhigen Ort und am besten Kopfhörer."],
+      ["Wie viele können teilnehmen?", "Der Workshop funktioniert am besten mit bis zu 12 Personen pro Gruppe. Das Trainingsprogramm ist für ein ganzes Team gemacht, von wenigen Leuten bis zum ganzen Unternehmen."],
+      ["Was sieht die Personalabteilung im Trainingsprogramm?", "Den Fortschritt pro Benutzername und am Ende einen Bericht und die Zertifikate. Antworten nur in einem ausführlichen Bericht auf Anfrage, und das wissen alle vor dem Start."],
+      ["Was kostet es?", "Das hängt vom Format und der Größe Ihres Teams ab. Nach einem kurzen Gespräch bekommen Sie ein schriftliches Angebot mit festem Preis und eine Rechnung für Ihr Unternehmen."]
+    ],
+    "c_h2": "Gespräch anfragen.",
+    "c_sub": "Erzählen Sie mir von Ihrem Team. Ich sage Ihnen ehrlich, ob ich helfen kann.",
+    "f_company": "Unternehmen",
+    "f_size": "Teamgröße",
+    "f_name": "Ihr Name",
+    "f_reach": "E-Mail oder Telefon",
+    "f_msg": "Was ist in Ihrem Team gerade los, und was möchten Sie verändern?",
+    "f_formats_label": "Interesse an",
+    "f_formats": ["Workshop", "Coaching", "Trainingsprogramm", "Noch offen"],
+    "f_send": "Anfrage senden",
+    "f_hint": "Ein paar Worte genügen. Dieses Formular wird per E-Mail verschickt und ist nicht verschlüsselt. Für mehr Privatsphäre nutzen Sie Signal oder WhatsApp.",
+    "f_missing": "Bitte geben Sie an, wie ich Sie erreiche, und schreiben Sie Ihre Nachricht.",
+    "f_sending": "Wird gesendet…",
+    "f_ok": "Danke. Ihre Anfrage ist unterwegs, und ich antworte persönlich.",
+    "f_fail": "Das hat nicht geklappt. Ihr Text ist noch da: Bitte schicken Sie ihn über Signal oder WhatsApp.",
+    "m_head": "Anfrage über plexconcert.com",
+    "quick": "am schnellsten",
+    "private": "am privatesten",
+    "channels": "Wie jeder Kontaktweg mit Ihren Daten umgeht"
+  },
+  "privacy": {
+    "title": "PlexConcert: Kontaktwege und Datenschutz",
+    "desc": "Wie Sie PlexConcert erreichen, was jeder Kontaktweg schützt und was nicht, und was diese Website speichert: nichts.",
+    "h1": "Kontaktwege und Datenschutz.",
+    "sub": "Wie Sie mich erreichen können, was jeder Weg schützt und was nicht. Wählen Sie den, der zu Ihnen passt.",
+    "pros": "Vorteile",
+    "cons": "Nachteile",
+    "channels": [
+      ["Signal", "am privatesten", "Nachrichten und Anrufe sind standardmäßig Ende-zu-Ende-verschlüsselt. Signal speichert fast keine Daten darüber, wer wem schreibt. Die App ist Open Source und wird von einer gemeinnützigen Stiftung betrieben.", "Sie brauchen die App und eine Telefonnummer; die Nummer können Sie hinter einem Benutzernamen verbergen. Weniger Menschen nutzen sie.", "Über Signal schreiben"],
+      ["WhatsApp", "am schnellsten", "Die Inhalte der Nachrichten sind Ende-zu-Ende-verschlüsselt. Fast alle haben es schon.", "Es gehört zu Meta. Meta sieht Ihre Telefonnummer, Ihre Kontakte, wenn Sie sie teilen, und wann und wie oft Sie schreiben. Chat-Backups sind nur verschlüsselt, wenn Sie das einschalten.", "Über WhatsApp schreiben"],
+      ["E-Mail und das Kontaktformular", "", "Keine App nötig; alle können es nutzen.", "Nicht Ende-zu-Ende-verschlüsselt. Ihre Nachricht läuft über den Formulardienst und die E-Mail-Anbieter und bleibt in einem Postfach.", "Zum Formular"]
+    ],
+    "site_h2": "Diese Website",
+    "site_p": "Kein Tracking, keine Analyse, keine Cookies. Schriften und Bilder kommen von dieser Website selbst; nichts wird von anderen Servern geladen. Ihr Browser merkt sich nur die Sprache, die Sie gewählt haben. Die Website liegt bei GitHub Pages (GitHub, ein Teil von Microsoft); wie bei jedem Webhoster sehen dessen Server Ihre IP-Adresse, wenn Sie die Seite besuchen. Die Demos des Trainingsprogramms laufen vollständig in Ihrem Browser und senden nichts.",
+    "app_h2": "Das Trainingsprogramm",
+    "app_p": "Die Trainings-App speichert keine Namen oder E-Mail-Adressen der Teilnehmenden; sie melden sich mit generierten Benutzernamen an. Sie läuft auf einem Server in der EU. Ihre eigenen Datenschutzhinweise kommen mit der App.",
+    "later_h2": "Was noch folgt",
+    "later_p": "Eine vollständige Datenschutzerklärung und das Impressum folgen: wer verantwortlich ist, was ich über Kundinnen und Kunden speichere und wie lange."
+  }
+}

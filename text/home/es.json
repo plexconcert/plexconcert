@@ -1,0 +1,100 @@
+{
+  "lang": "es",
+  "menu_name": "Español",
+  "site": {
+    "lang_label": "Idioma",
+    "cta": "Pedir una llamada",
+    "privacy_link": "Canales de contacto y privacidad",
+    "llms_link": "Para asistentes de IA",
+    "signoff": "Calma en el cambio. Claridad en el trabajo.",
+    "signoff_by": "PlexConcert · Andreas"
+  },
+  "home": {
+    "title": "PlexConcert: equipos tranquilos y con claridad en el trabajo",
+    "desc": "Talleres, coaching para líderes y un programa de formación de cuatro semanas, de 10 a 15 minutos al día: primero concentración y calma, después el uso correcto de la IA. Online o presencial, precio a consultar.",
+    "nav": ["Oferta", "Formación", "Cómo empezamos", "Preguntas", "Contacto"],
+    "kicker": "Para empresas y equipos",
+    "h1": "Y cuando su equipo se une,<br><b>algo cambia.</b>",
+    "sub": "Calma en el cambio, claridad en el trabajo. Un taller en vivo, coaching para quienes dirigen y unos minutos al día para todos: primero la concentración, después el uso correcto de la IA.",
+    "cta2": "Ver el programa de formación",
+    "facts": [["Taller", "60 a 90 minutos", "hasta 12 personas"], ["Coaching", "Uno a uno", "para líderes"], ["Formación", "21 lecciones", "10 a 15 minutos al día"], ["Dónde", "Online o presencial", ""], ["Precio", "A consultar", ""]],
+    "offer_h2": "Tres formatos.<br>Pensados para su equipo.",
+    "offer_sub": "Elija uno o combínelos. Lo decidimos juntos en la llamada.",
+    "offer": [
+      ["Taller para equipos", "«Calma y curiosidad ante el cambio», de 60 a 90 minutos para hasta 12 personas. Para equipos que enfrentan nuevas herramientas, nuevos planes e IA. Vemos qué hace el cambio con la atención y practicamos técnicas breves que el equipo puede seguir usando."],
+      ["Coaching para líderes", "Uno a uno, para quienes cargan con la presión. Más foco, decisiones más tranquilas, la cabeza despejada antes de las conversaciones difíciles. A un ritmo que cabe en una agenda llena."],
+      ["Programa de formación", "Cuatro semanas, una lección breve por día hábil, para todo el equipo. Primero concentración y calma, después usar bien la IA, con seguridad y responsabilidad. Diseñado para no necesitar nunca saber quiénes son sus empleados."]
+    ],
+    "offer_more": "Más sobre el programa",
+    "training_kicker": "Programa de formación · en preparación",
+    "training_h2": "Diez minutos al día.<br>Veintiuna lecciones.",
+    "training_sub": "Cada persona entra con un nombre de usuario generado, como jade-falcon-42, así la app nunca conoce su nombre.",
+    "training_rows": [
+      ["Su gente", "De diez a quince minutos, cuando le venga bien. Quien pierde un día lo recupera, y una entrada en su propio calendario se lo recuerda cada mañana."],
+      ["Sus Recursos Humanos", "Recursos Humanos comparte un enlace de inscripción o entrega nombres de usuario preparados. Desde ahí todo funciona solo: progreso en todo momento, un informe final y un certificado por persona."],
+      ["Su privacidad", "La app no guarda nombres ni direcciones de correo. Recursos Humanos ve el progreso por nombre de usuario; las respuestas solo aparecen en un informe detallado, y cada informe así queda registrado."]
+    ],
+    "training_more": "Cómo funciona el programa",
+    "try_learner": "Probar como participante",
+    "try_hr": "Probar como RR. HH.",
+    "how_h2": "Cómo empezamos.",
+    "steps": [
+      ["Escríbame", "Unas líneas: su equipo, qué está pasando, qué formato le interesa."],
+      ["Una llamada corta", "Treinta minutos para ver si encaja. Si no encaja, se lo digo. Si encaja, recibe una propuesta escrita con alcance, fechas y precio."],
+      ["Lo realizamos", "Taller, coaching o programa. Después tiene lo que necesita Recursos Humanos."]
+    ],
+    "said": "Menos ruido en la cabeza,<br>más espacio para el trabajo.",
+    "price_kicker": "Precio",
+    "amount": "A consultar",
+    "incl": ["El precio depende del formato y del tamaño de su equipo. Se lo indico después de nuestra llamada.", "Recibe una factura para su empresa.", "Online o presencial, en inglés o alemán.", "El programa de formación empieza como piloto: pregúnteme qué ya es posible."],
+    "about_h2": "Detrás de PlexConcert",
+    "about_p": "PlexConcert es la práctica para empresas de Andreas, coach e hipnotizador. Trabajo con equipos y con quienes los dirigen, online y en persona.",
+    "q_h2": "Buenas preguntas.",
+    "faq": [
+      ["¿Es terapia?", "No. Es coaching y formación para la vida laboral. No es un tratamiento médico ni psicoterapéutico, y no prometo un resultado determinado. Todo lo médico queda en manos de un médico."],
+      ["Hipnosis en el trabajo: ¿es segura?", "Sí. La hipnosis es atención enfocada, nada misterioso. Nadie duerme, todos escuchan todo y pueden parar en cualquier momento. En un equipo, cada persona participa solo hasta donde quiere."],
+      ["¿Funciona online?", "Sí. El taller y el coaching funcionan en vivo online igual que en la misma sala. Cada persona necesita un lugar tranquilo y, mejor, auriculares."],
+      ["¿Cuántas personas pueden participar?", "El taller funciona mejor con hasta 12 personas por grupo. El programa de formación está hecho para todo un equipo, desde unas pocas personas hasta toda la empresa."],
+      ["¿Qué ve Recursos Humanos en el programa de formación?", "El progreso por nombre de usuario y, al final, un informe y los certificados. Las respuestas solo en un informe detallado a pedido, y las personas lo saben antes de empezar."],
+      ["¿Cuánto cuesta?", "Depende del formato y del tamaño de su equipo. Después de una llamada corta recibe una propuesta escrita con precio fijo y una factura para su empresa."]
+    ],
+    "c_h2": "Pedir una llamada.",
+    "c_sub": "Cuénteme sobre su equipo. Le digo con honestidad si puedo ayudar.",
+    "f_company": "Empresa",
+    "f_size": "Tamaño del equipo",
+    "f_name": "Su nombre",
+    "f_reach": "Correo o teléfono",
+    "f_msg": "¿Qué está pasando en su equipo y qué le gustaría cambiar?",
+    "f_formats_label": "Le interesa",
+    "f_formats": ["Taller", "Coaching", "Programa de formación", "Todavía no sé"],
+    "f_send": "Enviar solicitud",
+    "f_hint": "Unas palabras alcanzan. Este formulario se envía por correo y no está cifrado. Para más privacidad, use Signal o WhatsApp.",
+    "f_missing": "Por favor indique cómo puedo contactarlo y escriba su mensaje.",
+    "f_sending": "Enviando…",
+    "f_ok": "Gracias. Su solicitud está en camino y le respondo personalmente.",
+    "f_fail": "No funcionó. Su texto sigue aquí: por favor envíelo por Signal o WhatsApp.",
+    "m_head": "Solicitud desde plexconcert.com",
+    "quick": "lo más rápido",
+    "private": "lo más privado",
+    "channels": "Cómo trata cada canal sus datos"
+  },
+  "privacy": {
+    "title": "PlexConcert: canales de contacto y privacidad",
+    "desc": "Cómo contactar a PlexConcert, qué protege cada canal y qué no, y qué guarda este sitio web: nada.",
+    "h1": "Canales de contacto y privacidad.",
+    "sub": "Cómo puede contactarme, qué protege cada vía y qué no. Elija la que le convenga.",
+    "pros": "Ventajas",
+    "cons": "Desventajas",
+    "channels": [
+      ["Signal", "lo más privado", "Los mensajes y las llamadas están cifrados de extremo a extremo por defecto. Signal casi no guarda datos sobre quién escribe a quién. Es de código abierto y lo gestiona una fundación sin fines de lucro.", "Necesita la app y un número de teléfono; puede ocultar el número detrás de un nombre de usuario. Menos personas lo usan.", "Escribir por Signal"],
+      ["WhatsApp", "lo más rápido", "El contenido de los mensajes está cifrado de extremo a extremo. Casi todos ya lo tienen.", "Pertenece a Meta, que ve su número de teléfono, sus contactos si los comparte, y cuándo y con qué frecuencia escribe. Las copias de seguridad de los chats solo se cifran si usted lo activa.", "Escribir por WhatsApp"],
+      ["Correo y formulario de contacto", "", "No necesita ninguna app; cualquiera puede usarlo.", "No está cifrado de extremo a extremo. Su mensaje pasa por el servicio del formulario y por los proveedores de correo, y queda en una bandeja de entrada.", "Ir al formulario"]
+    ],
+    "site_h2": "Este sitio web",
+    "site_p": "Sin seguimiento, sin analítica, sin cookies. Las fuentes y las imágenes vienen de este mismo sitio; no se carga nada desde otros servidores. Su navegador solo recuerda el idioma que eligió. El sitio está alojado en GitHub Pages (GitHub, parte de Microsoft); como cualquier servicio de alojamiento, sus servidores ven su dirección IP cuando usted lo visita. Las demos del programa de formación funcionan por completo en su navegador y no envían nada.",
+    "app_h2": "El programa de formación",
+    "app_p": "La app de formación no guarda nombres ni direcciones de correo de los participantes; inician sesión con nombres de usuario generados. Funciona en un único servidor en la UE. Su propia información de privacidad viene con la app.",
+    "later_h2": "Próximamente",
+    "later_p": "Seguirán una política de privacidad completa y el aviso legal: quién es responsable, qué guardo sobre los clientes y durante cuánto tiempo."
+  }
+}
