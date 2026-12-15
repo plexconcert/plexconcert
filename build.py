@@ -109,6 +109,11 @@ CSS = """
 .signoff .pc-mark{width:clamp(5rem,12vw,7rem);height:auto;margin-bottom:1.5rem}
 .pc-four{grid-template-columns:repeat(4,1fr)}.pc-two{grid-template-columns:1fr 1fr}
 .pc-n{font-size:.8rem;font-weight:650;color:var(--teal);opacity:1 !important}
+.pc-lessons{list-style:none;margin:.35rem 0 0;padding:0;display:flex;flex-direction:column;gap:.55rem;font-size:.97rem;line-height:1.35}
+.pc-lessons li{display:grid;grid-template-columns:1.6rem 1fr;align-items:baseline;opacity:.85}
+.pc-lessons span{font-size:.78rem;font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums}
+
+#lessons .pc-cards{align-items:stretch}#lessons .pc-cards>div{gap:.4rem}
 .pc-cards .pill{margin-top:auto}
 /* spacing: footer mark, demo links, labels above headings, dark sections */
 footer .signoff{padding-top:clamp(3rem,6vw,4.5rem)}
@@ -211,7 +216,15 @@ def home_main(lang: str) -> str:
     h, t = HOME[lang]["home"], tr.TEXT[lang]["page"]
     facts = "".join(f'<div><dt>{k}</dt><dd>{v}{f"<small>{x}</small>" if x else ""}</dd></div>' for k, v, x in h["facts"])
     rows = "\n".join(f"    <div><h3>{a}</h3><p>{b}</p></div>" for a, b in h["training_rows"])
-    parts = "".join(f'<div><p class="pc-n">{n}</p><h3>{a}</h3><p>{x}</p></div>' for a, n, x in t["parts"])
+    # each part: its lessons as a numbered list, one per line (the text joins them with " · ")
+    parts, first = [], 1
+    for a, n, x in t["parts"]:
+        items = x.split(" · ")
+        lis = "".join(f'<li><span>{first + i}</span>{it}</li>' for i, it in enumerate(items))
+        parts.append(f'<div><p class="pc-n">{n}</p><h3>{a}</h3><ol class="pc-lessons">{lis}</ol></div>')
+        first += len(items)
+    assert first == 22, first
+    parts = "".join(parts)
     demos = (f'<div><h3>{t["demo_learner_h3"]}</h3><p>{t["demo_learner_p"]}</p><a class="pill" href="{sym("learner", lang)}">{t["try_learner"]} ›</a></div>'
              f'<div class="hl"><h3>{t["demo_hr_h3"]}</h3><p>{t["demo_hr_p"]}</p><a class="pill" href="{sym("hr", lang)}">{t["try_hr"]} ›</a></div>')
     cards = "".join(f"<div><h3>{a}</h3><p>{b}</p></div>" for a, b in h["offer"])
