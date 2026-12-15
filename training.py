@@ -154,6 +154,19 @@ CSS = """
 .st{font-size:12.5px;font-weight:650;border-radius:999px;padding:2px 9px}.st.ok{background:#e7f5f1;color:#1f5e4a}.st.behind{background:#fff3e6;color:#8a4a00}.st.none{background:var(--mist);color:#4a5d70}
 .meter{display:inline-block;width:60px;height:5px;border-radius:3px;background:rgba(11,37,64,.12);margin-right:8px;vertical-align:middle;overflow:hidden}.meter i{display:block;height:100%;background:var(--navy)}
 .hr-scroll{overflow-x:auto}
+.hr-form{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.hr-form input,.hr-form select{font:500 14.5px var(--sans);padding:8px 12px;border:1px solid rgba(11,37,64,.22);border-radius:10px;background:#fff;color:var(--ink);min-width:0;flex:1 1 9rem}
+.hr-form input.mono{font-family:ui-monospace,Menlo,monospace}.hr-form input.code{flex:0 1 8rem;text-transform:uppercase}.hr-form input.wide{flex:2 1 16rem}
+.hr-form button,.hr-btns a.btn{font:600 13.5px var(--sans);padding:8px 14px;border-radius:999px;border:1px solid rgba(11,37,64,.2);background:#fff;color:var(--ink);cursor:pointer}
+.hr-form button.main{background:var(--orange);border-color:var(--orange);color:#1c1204}
+.hr-cert{border:1px solid rgba(11,37,64,.18);border-radius:6px;padding:18px 20px;background:#fffdf8;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 6px rgba(11,37,64,.12);text-align:center;font-size:13.5px;color:#2c4157}
+.hr-cert .w{font-family:var(--serif);font-size:26px;font-weight:500;color:var(--ink);margin:4px 0}
+.hr-cert .c{font-weight:650;color:var(--ink);margin:2px 0 10px}.hr-cert .m{font:600 14px ui-monospace,Menlo,monospace;color:var(--ink)}
+.hr-cert .n{margin-top:14px;text-align:left;border-bottom:1px solid #9aa8b5;padding-bottom:2px}
+.hr-cert dl{display:flex;justify-content:center;gap:28px;margin:10px 0 0}.hr-cert dt{font-size:12px;color:#4a5d70}.hr-cert dd{margin:0}
+.hr-log{list-style:none;margin:10px 0 0;padding:0;font-size:13.5px;color:#2c4157}.hr-log li{padding:7px 0;border-bottom:1px solid rgba(11,37,64,.08)}.hr-log time{font-weight:650;color:var(--ink);margin-right:8px}
+.hr-split{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:start}
+@media(max-width:760px){.hr-split{grid-template-columns:1fr}}
 @media(max-width:860px){.dgrid{grid-template-columns:1fr}.explain{position:static;order:-1}.dgrid>.dbar{order:-2}.phone{max-width:390px;width:100%;margin:0 auto}
  .hr-two,.tr-demos{grid-template-columns:1fr}.hr-stats{grid-template-columns:1fr 1fr}.tr-parts li{grid-template-columns:1fr;gap:.4rem}}
 """
@@ -414,6 +427,68 @@ function add(){var tb=$("rows"),k=3;for(var i=0;i<k;i++){var tr=document.createE
 $("csv").addEventListener("click",function(){var lines=[H.cols.join(";")];
  [].forEach.call(document.querySelectorAll("#rows tr"),function(tr){lines.push([].map.call(tr.cells,function(td){return td.textContent.trim();}).join(";"));});
  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+lines.join("\r\n")],{type:"text/csv"}));a.download="demo-access-list.csv";a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);});
+// ---- certificate check, reports and log (demo: everything stays in this page)
+var L=S.lang, T=S.demo, TODAY="2027-01-12", START="2027-01-04";
+var CERTS={"amber-heron-23":["M4T9KX","2026-11-02"],"pearl-willow-58":["Q2H7ZD","2026-10-30"],"teal-dune-12":["B8N3RW","2026-11-03"]};
+var SAMPLES=[["amber-heron-23","M4T-9KX"],["pearl-willow-58","q2h 7zd"],["jade-falcon-42",""],["teal-dune-12","B8N-3RX"]], si=0, fails={};
+function fmt(iso,style){return new Date(iso+"T12:00:00").toLocaleDateString(L,style==="long"?{day:"numeric",month:"long",year:"numeric"}:{day:"numeric",month:"short",year:"numeric"});}
+function now(){return new Date().toLocaleTimeString(L,{hour:"2-digit",minute:"2-digit"});}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function workdays(){var d=new Date(START+"T12:00:00"),out=[];while(out.length<21){var w=d.getDay();if(w>0&&w<6)out.push(d.toISOString().slice(0,10));d.setDate(d.getDate()+1);}return out;}
+var DAYS=workdays();
+function rows(){return [].map.call(document.querySelectorAll("#rows tr"),function(tr){var c=tr.cells,st=c[3].querySelector(".st");
+ return {user:c[0].textContent.trim(),joined:c[1].textContent.trim(),dept:c[2].textContent.trim(),status:st.className.replace("st ",""),statusText:st.textContent,n:parseInt(c[4].textContent,10)||0};});}
+function log(text){var li=document.createElement("li"),tm=document.createElement("time");tm.textContent=now();li.appendChild(tm);li.appendChild(document.createTextNode(text));
+ var ul=$("log"),none=$("lognone");if(none)none.remove();ul.insertBefore(li,ul.firstChild);}
+function download(name,lines){var a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+lines.join("\r\n")],{type:"text/csv"}));a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);}
+function csvline(a){return a.map(function(v){v=String(v);return /[;"\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}).join(";");}
+
+function check(userRaw,codeRaw){
+ var user=userRaw.trim().toLowerCase().replace(/[\s_]+/g,"-"), code=codeRaw.toUpperCase().replace(/[^A-Z0-9]/g,"");
+ if(!user)return null;
+ var cur=rows().filter(function(r){return r.user===user;})[0];
+ if(cur)return {user:user,cls:"behind",text:H.r_open.replace("{n}",cur.n)};
+ if(!code)return null;
+ if(!CERTS[user])return {user:user,cls:"none",text:H.r_unknown};
+ if((fails[user]||0)>=5)return {user:user,cls:"none",text:H.r_blocked};
+ if(CERTS[user][0]!==code){fails[user]=(fails[user]||0)+1;return {user:user,cls:"none",text:H.r_wrong};}
+ return {user:user,cls:"ok",text:H.r_valid.replace("{date}",fmt(CERTS[user][1],"long"))};}
+$("certform").addEventListener("submit",function(e){e.preventDefault();var r=check($("cuser").value,$("ccode").value);
+ if(!r){$("csay").textContent=H.r_empty;return;}$("csay").textContent="";
+ var tr=document.createElement("tr");tr.className="new";tr.innerHTML="<td>"+esc(r.user)+"</td><td><span class='st "+r.cls+"'>"+esc(r.text)+"</span></td><td>"+now()+"</td>";
+ $("ctable").hidden=false;$("crows").insertBefore(tr,$("crows").firstChild);
+ log(H.log_check.replace("{user}",r.user).replace("{result}",r.text));});
+$("cfill").addEventListener("click",function(){var s=SAMPLES[si++%SAMPLES.length];$("cuser").value=s[0];$("ccode").value=s[1];$("ccode").focus();});
+
+function counts(rs){var c={ok:0,behind:0,none:0};rs.forEach(function(r){c[r.status]++;});
+ return H.rep_counts.replace("{ok}",c.ok).replace("{behind}",c.behind).replace("{none}",c.none);}
+var HASH="7c41e09a 5f3b2d68 b1e0c4f7 92ad3e15";
+$("repcsv").addEventListener("click",function(){var rs=rows(),head=H.rep_cols.slice();
+ for(var i=1;i<=21;i++)head.push(H.rep_lesson.replace("{n}",i));
+ var lines=[csvline([H.rep_title+" · "+T.company+" · "+T.course]),csvline([H.rep_group.replace("{date}",START).replace("{n}",rs.length)]),csvline([H.rep_created.replace("{date}",TODAY)]),"",csvline(head)];
+ rs.forEach(function(r){var a=[r.user,r.dept,r.joined,r.statusText,H.rep_not_yet,r.n+" / 21"];for(var i=0;i<21;i++)a.push(i<r.n?DAYS[i]:"");lines.push(csvline(a));});
+ lines.push("",csvline([H.rep_checksum.replace("{hash}",HASH)]),csvline([H.rep_demo]));download("demo-progress-report.csv",lines);});
+$("reppdf").addEventListener("click",function(){var rs=rows();
+ var body="<table><thead><tr>"+H.rep_cols.map(function(c){return "<th>"+esc(c)+"</th>";}).join("")+"</tr></thead><tbody>"+
+  rs.map(function(r){return "<tr><td class=m>"+esc(r.user)+"</td><td>"+esc(r.dept)+"</td><td>"+esc(r.joined)+"</td><td>"+esc(r.statusText)+"</td><td>"+esc(H.rep_not_yet)+"</td><td>"+r.n+" / 21</td></tr>";}).join("")+"</tbody></table>";
+ var html="<!doctype html><html lang='"+L+"'><head><meta charset='utf-8'><title>"+esc(H.rep_title)+"</title><style>body{font:11pt/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#0b2540;margin:18mm}h1{font-size:18pt;margin:0}p{margin:4px 0}"+
+  "table{width:100%;border-collapse:collapse;margin-top:14px;font-size:9.5pt}th{text-align:left;border-bottom:1px solid #0b2540;padding:5px}td{border-bottom:1px solid #ccd5dd;padding:5px}.m{font-family:Menlo,monospace}small{color:#4a5d70}.k{font-weight:700}</style></head><body>"+
+  "<p><small>"+esc(T.company)+"</small></p><h1>"+esc(H.rep_title)+": "+esc(T.course)+"</h1><p>"+esc(H.rep_group.replace("{date}",fmt(START,"long")).replace("{n}",rs.length))+" · "+esc(H.rep_created.replace("{date}",fmt(TODAY,"long")))+"</p>"+
+  "<p class=k>"+esc(counts(rs))+"</p>"+body+"<p style='margin-top:14px'><small>"+esc(H.rep_checksum.replace("{hash}",HASH))+"</small></p><p><small>"+esc(H.rep_demo)+"</small></p></body></html>";
+ var f=document.createElement("iframe");f.style.cssText="position:fixed;width:0;height:0;border:0;right:0;bottom:0";f.setAttribute("aria-hidden","true");document.body.appendChild(f);
+ var w=f.contentWindow;w.document.open();w.document.write(html);w.document.close();
+ setTimeout(function(){w.focus();w.print();setTimeout(function(){f.remove();},60000);},250);});
+
+function fillWho(){var sel=$("dwho"),keep=sel.value;sel.innerHTML="<option value=''>"+esc(H.detail_all)+"</option>"+rows().map(function(r){return "<option>"+esc(r.user)+"</option>";}).join("");sel.value=keep;}
+fillWho();[].forEach.call(document.querySelectorAll("[data-add]"),function(b){b.addEventListener("click",fillWho);});
+function attempts(user,i){var h=0;for(var k=0;k<user.length;k++)h=(h*31+user.charCodeAt(k))%997;return (h+i*7)%5===0?2:1;}
+$("detform").addEventListener("submit",function(e){e.preventDefault();var reason=$("dreason").value.trim(),who=$("dwho").value;
+ if(!reason){$("rsay").textContent=H.detail_need;$("dreason").focus();return;}
+ var rs=rows().filter(function(r){return !who||r.user===who;}),t=now();
+ var lines=[csvline([H.det_title+" · "+T.company+" · "+T.course]),csvline([H.det_head.replace("{time}",fmt(TODAY,"short")+" "+t).replace("{reason}",reason)]),"",csvline(H.det_cols)];
+ rs.forEach(function(r){for(var i=1;i<=r.n;i++)lines.push(csvline([r.user,i+" · "+T.lesson_titles[i-1],i===1?H.det_l1:i===6?H.det_l6:H.det_right,attempts(r.user,i)]));});
+ lines.push("",csvline([H.rep_demo]));download("demo-detailed-report.csv",lines);
+ log(H.log_detail.replace("{who}",who||H.detail_all).replace("{reason}",reason));$("rsay").textContent=H.detail_done;$("dreason").value="";});
 })();
 """
 
@@ -422,7 +497,7 @@ def hr_main(lang: str) -> str:
     t = TEXT[lang]
     h, x, d = t["hr"], t["learner"], t["demo"]
     nav = (f'<a class="on" href="#ov">{h["nav"][0]}</a><a href="#ro">{h["nav"][1]}</a><a href="#ac">{h["nav"][2]}</a>'
-           + soon(t, h["nav"][3], "span") + soon(t, h["nav"][4], "span"))
+           + f'<a href="#ce">{h["nav"][3]}</a><a href="#re">{h["nav"][4]}</a>')
     stats = "".join(f'<div><b>{n}</b><span>{a}</span><small>{s.replace("{date}", date("2027-02-01"))}</small></div>' for n, a, s in h["stats"])
     joined = {"link": h["joined_link"], "list_changed": h["joined_list_changed"], "list_start": h["joined_list_start"]}
 
@@ -475,6 +550,39 @@ def hr_main(lang: str) -> str:
       </tbody></table></div>
       <p class="a-small" style="margin-top:14px">{h["privacy_note"]}</p>
     </div>
+    <div class="hr-sec" id="ce">
+      <h3>{h["cert_h"]}</h3>
+      <div class="hr-split"><div>
+        <p style="margin:0;color:#2c4157;font-size:14.5px">{h["cert_p"]}</p>
+        <form class="hr-form" id="certform" autocomplete="off"><input class="mono" id="cuser" placeholder="{h["cert_user"]}" aria-label="{h["cert_user"]}" spellcheck="false">
+          <input class="mono code" id="ccode" placeholder="{h["cert_code"]}" aria-label="{h["cert_code"]}" spellcheck="false" maxlength="9">
+          <button type="submit" class="main">{h["cert_btn"]}</button><button type="button" id="cfill">{h["cert_fill"]}</button></form>
+        <p class="hr-say" id="csay" role="status"></p>
+        <div class="hr-scroll"><table class="hr-table" id="ctable" hidden><thead><tr>{"".join(f"<th>{c}</th>" for c in h["cert_cols"])}</tr></thead><tbody id="crows"></tbody></table></div>
+        <p class="a-small" style="margin-top:12px">{h["r_note"]}</p>
+      </div>
+      <div><p class="a-small" style="margin:0 0 8px">{h["cert_sample"]}</p>
+        <div class="hr-cert">{RABBIT.format(s=26)}<div>{d["company"]}</div><div class="w">{h["cert_word"]}</div><div class="c">{d["course"]}</div>
+          <div>{h["cert_done"].replace("{date}", date("2026-11-02", "long"))}</div>
+          <dl><div><dt>{h["cert_user"]}</dt><dd class="m">amber-heron-23</dd></div><div><dt>{h["cert_code"]}</dt><dd class="m">M4T-9KX</dd></div></dl>
+          <div class="n">{h["cert_name"]}:</div></div></div></div>
+    </div>
+    <div class="hr-sec" id="re">
+      <h3>{h["rep_h"]}</h3>
+      <p style="margin:0;max-width:52rem;color:#2c4157;font-size:14.5px">{h["rep_p"]}</p>
+      <div class="hr-two" style="margin-top:14px">
+        <div class="hr-card"><h4>{h["prog_h"]}</h4><p>{h["prog_p"]}</p>
+          <div class="hr-btns"><button type="button" class="main" id="reppdf">{h["prog_pdf"]}</button><button type="button" id="repcsv">{h["prog_csv"]}</button></div></div>
+        <div class="hr-card"><h4>{h["detail_h"]}</h4><p>{h["detail_p"]}</p>
+          <form class="hr-form" id="detform" autocomplete="off"><select id="dwho" aria-label="{h["detail_who"]}"></select>
+            <input class="wide" id="dreason" placeholder="{h["detail_reason"]}" aria-label="{h["detail_reason"]}" maxlength="200">
+            <button type="submit">{h["detail_btn"]}</button></form></div>
+      </div>
+      <p class="hr-say" id="rsay" role="status"></p>
+      <h4 style="margin:18px 0 0;font-size:1rem">{h["log_h"]}</h4>
+      <p class="a-small" style="margin-top:4px">{h["log_p"]}</p>
+      <ul class="hr-log" id="log"><li id="lognone">{h["log_empty"]}</li></ul>
+    </div>
   </div>
   <p class="switch"><a class="pill quiet" href="{file("learner", lang)}">{h["other"]} ›</a> <a class="pill quiet" href="{file("page", lang)}">{t["page"]["back"]}</a></p>
 </div>
@@ -508,7 +616,7 @@ This file describes the training program in detail. The whole site, with the wor
 - Main goal: using AI the right way at work. Lessons 1 to 5 build attention and calm; rules and responsibility take two lessons.
 - Attention checks: lessons alternate short parts and questions; a wrong answer is explained and answered again; videos cannot be skipped ahead.
 - Written for skeptics too: {p["skeptics"]}
-- Status: design and course outline finished, software in development. The demos show the planned behaviour with sample data; features marked "soon" in them do not work yet.
+- Status: design and course outline finished, software in development. The demos show the planned behaviour with sample data; features marked "soon" in them do not work yet. The HR demo already shows the certificate check (username plus a short check code from the certificate), the progress report (PDF and CSV) and the detailed report with answers, which needs a reason and is logged.
 
 ## Data protection
 

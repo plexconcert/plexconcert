@@ -356,7 +356,7 @@ def page(kind: str, lang: str) -> str:
         js = tr.LEARNER_JS.replace("__S__", json.dumps({"lang": lang, "demo": t["demo"], "learner": t["learner"]}, ensure_ascii=False))
         js = js.replace("__RABBIT__", json.dumps(tr.RABBIT.format(s=30)))
     else:
-        js = tr.HR_JS.replace("__S__", json.dumps({"hr": t["hr"], "demo": t["demo"], "learner": {"departments": t["learner"]["departments"]}}, ensure_ascii=False))
+        js = tr.HR_JS.replace("__S__", json.dumps({"lang": lang, "hr": t["hr"], "demo": t["demo"], "learner": {"departments": t["learner"]["departments"]}}, ensure_ascii=False))
     return frame(kind, lang, t[kind]["title"], t[kind]["desc"], nav, main, tr.DATES_JS + "<script>" + js + "</script>")
 
 
