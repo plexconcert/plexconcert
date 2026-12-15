@@ -19,7 +19,7 @@
       "Equipes e coaching",
       "Contato"
     ],
-    "kicker": "Treinamento em IA para equipes",
+    "kicker": "Treinamento em IA para equipes · com calma e confiança",
     "h1": "O uso certo da IA.<br><b>Dez minutos por dia.</b>",
     "sub": "Um programa de treinamento de quatro semanas para a sua equipe toda. 21 lições curtas: primeiro foco e calma, depois a IA passo a passo, até fazer parte do trabalho do dia a dia. O app nunca precisa saber quem são as suas pessoas.",
     "cta1": "Pergunte sobre um piloto",
@@ -56,8 +56,8 @@
     "training_sub": "Cada pessoa entra com um nome de usuário gerado, como jade-falcon-42, então o app nunca fica sabendo o nome dela.",
     "training_rows": [
       [
-        "Ansiedade com IA",
-        "Muitas pessoas se preocupam com a IA: ser substituídas, errar, ficar para trás. O programa leva isso a sério. Começa com calma e foco e depois mostra com clareza o que a IA pode e não pode fazer, para que cada pessoa tire suas próprias conclusões."
+        "Da preocupação ao próprio julgamento",
+        "Ser substituído, errar, ficar para trás: as preocupações são reais. O programa começa com calma e foco e depois mostra com clareza o que a IA pode e não pode fazer, para que cada pessoa decida por si mesma."
       ],
       [
         "As suas pessoas",
@@ -102,7 +102,7 @@
         "Com o programa de treinamento em IA como piloto, um treinamento de equipe ou coaching executivo. Depois você tem o que o RH precisa."
       ]
     ],
-    "said": "Menos ruído na cabeça,<br>mais espaço para o trabalho.",
+    "said": "Duvidar é um bom começo.<br>Conferir a IA faz parte de usá-la bem.",
     "price_kicker": "Preço",
     "amount": "Sob consulta",
     "incl": [
@@ -164,7 +164,7 @@
       "Programa de treinamento em IA",
       "Treinamento de equipes",
       "Coaching executivo",
-      "Ansiedade com IA",
+      "Confiança com IA",
       "Ainda não sei"
     ],
     "f_send": "Enviar pedido",

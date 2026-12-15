@@ -19,7 +19,7 @@
       "Equipos y coaching",
       "Contacto"
     ],
-    "kicker": "Formación en IA para equipos",
+    "kicker": "Formación en IA para equipos · con calma y confianza",
     "h1": "Usar la IA de forma correcta.<br><b>Diez minutos al día.</b>",
     "sub": "Un programa de formación de cuatro semanas para todo su equipo. 21 lecciones breves: primero concentración y calma, después la IA paso a paso, hasta que forme parte del trabajo diario. La app nunca necesita saber quiénes son sus empleados.",
     "cta1": "Consultar por un piloto",
@@ -56,8 +56,8 @@
     "training_sub": "Cada persona entra con un nombre de usuario generado, como jade-falcon-42, así la app nunca conoce su nombre.",
     "training_rows": [
       [
-        "Ansiedad ante la IA",
-        "Mucha gente se preocupa por la IA: ser reemplazada, equivocarse, quedarse atrás. El programa lo toma en serio. Empieza con calma y foco, y luego muestra con claridad lo que la IA puede y no puede hacer, para que cada persona juzgue por sí misma."
+        "De la preocupación al criterio propio",
+        "Ser reemplazado, equivocarse, quedarse atrás: las preocupaciones son reales. El programa empieza con calma y foco, y luego muestra con claridad lo que la IA puede y no puede hacer, para que cada persona decida por sí misma."
       ],
       [
         "Su gente",
@@ -102,7 +102,7 @@
         "Con el programa de formación en IA como piloto, una formación de equipo o coaching ejecutivo. Después tiene lo que necesita Recursos Humanos."
       ]
     ],
-    "said": "Menos ruido en la cabeza,<br>más espacio para el trabajo.",
+    "said": "Dudar es un buen comienzo.<br>Comprobar la IA es parte de usarla bien.",
     "price_kicker": "Precio",
     "amount": "A consultar",
     "incl": [
@@ -164,7 +164,7 @@
       "Programa de formación en IA",
       "Formación de equipos",
       "Coaching ejecutivo",
-      "Ansiedad ante la IA",
+      "Confianza con la IA",
       "Todavía no sé"
     ],
     "f_send": "Enviar solicitud",

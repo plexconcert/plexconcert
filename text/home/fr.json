@@ -19,7 +19,7 @@
       "Équipes et coaching",
       "Contact"
     ],
-    "kicker": "Formation IA pour les équipes",
+    "kicker": "Formation IA pour les équipes · calme et confiance",
     "h1": "Le bon usage de l'IA.<br><b>Dix minutes par jour.</b>",
     "sub": "Un programme de formation de quatre semaines pour toute votre équipe. 21 courtes leçons : d'abord la concentration et le calme, puis l'IA pas à pas, jusqu'à ce qu'elle fasse partie du travail quotidien. L'application n'a jamais besoin de savoir qui sont vos collaborateurs.",
     "cta1": "Demander un pilote",
@@ -56,8 +56,8 @@
     "training_sub": "Chacun se connecte avec un nom d'utilisateur généré, comme jade-falcon-42. L'application ne connaît donc jamais son nom.",
     "training_rows": [
       [
-        "Peur de l'IA",
-        "Beaucoup de gens s'inquiètent de l'IA : être remplacés, se tromper, être dépassés. Le programme prend cela au sérieux. Il commence par le calme et la concentration, puis montre clairement ce que l'IA peut faire et ce qu'elle ne peut pas faire. Chacun peut ainsi se faire son propre avis."
+        "De l'inquiétude au jugement",
+        "Être remplacé, se tromper, être dépassé : les inquiétudes sont réelles. Le programme commence par le calme et la concentration, puis montre clairement ce que l'IA peut faire et ce qu'elle ne peut pas faire. Chacun peut ainsi décider par soi-même."
       ],
       [
         "Vos collaborateurs",
@@ -102,7 +102,7 @@
         "Avec le programme de formation à l'IA en pilote, une formation d'équipe ou du coaching de dirigeants. Ensuite, vous avez ce dont les RH ont besoin."
       ]
     ],
-    "said": "Moins de bruit dans la tête,<br>plus de place pour le travail.",
+    "said": "Douter est un bon début.<br>Vérifier l'IA fait partie du bon usage.",
     "price_kicker": "Prix",
     "amount": "Sur demande",
     "incl": [
@@ -164,7 +164,7 @@
       "Programme de formation à l'IA",
       "Formation d'équipe",
       "Coaching de dirigeants",
-      "Peur de l'IA",
+      "Confiance avec l'IA",
       "Pas encore sûr"
     ],
     "f_send": "Envoyer la demande",

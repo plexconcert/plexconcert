@@ -19,7 +19,7 @@
       "Teamtraining & Coaching",
       "Kontakt"
     ],
-    "kicker": "KI-Training für Teams",
+    "kicker": "KI-Training für Teams · ruhig und sicher",
     "h1": "Der richtige Umgang mit KI.<br><b>Zehn Minuten am Tag.</b>",
     "sub": "Ein vierwöchiges Trainingsprogramm für Ihr ganzes Team. 21 kurze Lektionen: zuerst Fokus und Ruhe, dann KI Schritt für Schritt, bis sie zum Arbeitsalltag gehört. Die App muss nie wissen, wer Ihre Mitarbeitenden sind.",
     "cta1": "Pilotprojekt anfragen",
@@ -56,8 +56,8 @@
     "training_sub": "Alle melden sich mit einem generierten Benutzernamen wie jade-falcon-42 an, deshalb erfährt die App nie ihren Namen.",
     "training_rows": [
       [
-        "Angst vor KI",
-        "Viele machen sich Sorgen wegen KI: ersetzt zu werden, Fehler zu machen, den Anschluss zu verlieren. Das Programm nimmt das ernst. Es beginnt mit Ruhe und Fokus und zeigt dann klar, was KI kann und was nicht. So kann sich jede Person selbst ein Urteil bilden."
+        "Von der Sorge zum eigenen Urteil",
+        "Ersetzt werden, Fehler machen, den Anschluss verlieren: Die Sorgen sind echt. Das Programm beginnt mit Ruhe und Fokus und zeigt dann klar, was KI kann und was nicht. So kann jede Person selbst entscheiden."
       ],
       [
         "Ihre Leute",
@@ -102,7 +102,7 @@
         "Mit dem KI-Trainingsprogramm als Pilot, einem Teamtraining oder Executive Coaching. Danach haben Sie, was die Personalabteilung braucht."
       ]
     ],
-    "said": "Weniger Lärm im Kopf,<br>mehr Raum für die Arbeit.",
+    "said": "Zweifel sind ein guter Anfang.<br>KI zu prüfen gehört zum guten Umgang mit ihr.",
     "price_kicker": "Preis",
     "amount": "Auf Anfrage",
     "incl": [
@@ -164,7 +164,7 @@
       "KI-Trainingsprogramm",
       "Teamtraining",
       "Executive Coaching",
-      "Angst vor KI",
+      "Sicher mit KI",
       "Noch offen"
     ],
     "f_send": "Anfrage senden",
