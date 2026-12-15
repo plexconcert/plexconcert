@@ -56,10 +56,21 @@ ADDR = {sym(k, lang): address(k, lang) for k in KINDS for lang in LANGS}
 ADDR.update({"training-llms.txt": "training/llms.txt", "llms.txt": "llms.txt", "site.css": "site.css",
              "favicon.svg": "favicon.svg"})
 
-# the mark: the PC logo, shared with PlebCoach (andreas.com.py), copied to assets/pc-logo.svg
-_LOGO = (HERE / "assets" / "pc-logo.svg").read_text(encoding="utf-8")
-MARK = (_LOGO.replace("\n", "").replace('xmlns="http://www.w3.org/2000/svg" ', 'class="pc-mark" ')
-        .replace('role="img" aria-label="PlebCoach logo"', 'aria-hidden="true"'))
+# the mark: four connected dots around one that glows, as in the animation. This is the site's first logo, which the
+# owner chose again on 2026-12-15 over a coin-like PC logo (assets/pc-logo.svg) and over dotted letters.
+def mark(cls: str = "pc-mark") -> str:
+    outer = [(10, 45), (24, 12), (50, 18), (55, 49)]
+    ring = "M" + "L".join(f"{x} {y}" for x, y in outer) + "Z"
+    spokes = "".join(f"M33 34L{x} {y}" for x, y in outer)
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r="5"/>' for x, y in outer)
+    return (f'<svg class="{cls}" viewBox="0 0 64 64" aria-hidden="true">'
+            f'<path d="{ring}" fill="none" stroke="#7d92a8" stroke-width="2.4" stroke-linejoin="round"/>'
+            f'<path d="{spokes}" fill="none" stroke="#f6861f" stroke-width="2.4" opacity=".75"/>'
+            '<circle class="h" cx="33" cy="34" r="15" fill="#f6861f" opacity=".22"/>'
+            f'<g fill="#7d92a8">{dots}</g><circle cx="33" cy="34" r="8" fill="#f6861f"/></svg>')
+
+
+MARK = mark()
 FAVICON = MARK.replace('class="pc-mark" ', 'xmlns="http://www.w3.org/2000/svg" ')
 
 CSS = """
@@ -69,7 +80,11 @@ CSS = """
 .pc-hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .pc-hero .wrap{position:relative;z-index:2;width:100%;padding-top:clamp(4rem,10vw,7rem);padding-bottom:clamp(4rem,10vw,7rem);pointer-events:none}
 .pc-hero .wrap a{pointer-events:auto}
-.pc-word{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1;letter-spacing:-.02em;color:#fff;margin:0 0 clamp(1.4rem,3vw,2.2rem)}.pc-word span{color:var(--orange)}
+.pc-word{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1;letter-spacing:-.02em;color:#fff;margin:0 0 clamp(1.4rem,3vw,2.2rem)}.pc-word{display:flex;align-items:center;gap:.4em}.pc-word b{font-weight:600}.pc-word span{color:var(--orange)}
+.pc-word .pc-mark{width:clamp(3.2rem,5.6vw,4.5rem);height:auto;overflow:visible}
+/* the glowing dot of the hero mark breathes, like the teams in the animation */
+@media(prefers-reduced-motion:no-preference){.pc-live .h{animation:pc-glow 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ @keyframes pc-glow{0%,100%{opacity:.14;transform:scale(.8)}50%{opacity:.38;transform:scale(1.35)}}}
 .pc-hero .kicker{color:var(--mint);margin:0 0 1rem}
 .pc-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6.4vw,4.6rem);line-height:1.04;letter-spacing:-.025em;margin:0;max-width:21ch}
 .pc-hero h1 b{font-weight:600;color:#fff}
@@ -206,7 +221,7 @@ def home_main(lang: str) -> str:
     chips = "".join(f'<label><input type="checkbox" value="{f}"><span>{f}</span></label>' for f in h["f_formats"])
     return f"""<main id="top">
 <div class="pc-hero"><canvas id="plex-canvas" aria-hidden="true"></canvas><div class="wrap">
-  <p class="pc-word">Plex<span>Concert</span></p>
+  <p class="pc-word">{mark("pc-mark pc-live")}<b>Plex<span>Concert</span></b></p>
   <p class="kicker">{h["kicker"]}</p>
   <h1>{h["h1"]}</h1>
   <p class="sub">{h["sub"]}</p>

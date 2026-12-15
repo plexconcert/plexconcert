@@ -31,6 +31,10 @@ Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `tr
 - The training program lives only here; andreas.com.py's company page links to it.
 - Five languages: en, de, es, fr, pt (Brazilian Portuguese).
 
+- Logo (2026-12-15): four connected dots around one that glows, drawn by `mark()` in `build.py`; the glow breathes
+  on the home page. The owner tried a coin-like PC logo (kept in `assets/pc-logo.svg`) and dotted letters: not wanted.
+- The training app will be hosted in Switzerland (2026-12-15).
+
 ## Before going live
 
 1. **Legal notice and privacy policy.** The privacy page says both "follow". A company site in the EU needs a
