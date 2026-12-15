@@ -72,7 +72,7 @@ CSS = """
 .dgrid>.dbar{grid-column:1/-1}
 .phone{border:1px solid rgba(11,37,64,.14);border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(6,24,43,.13);background:#fff;min-height:760px;display:flex;flex-direction:column;font-size:16px;line-height:1.5}
 .explain{position:sticky;top:5rem}.explain h2{font-size:clamp(1.5rem,3vw,2rem);margin:.6rem 0 .6rem}.explain p{opacity:.8;max-width:34rem}
-.dots{display:flex;gap:.35rem;margin-top:1.5rem}.dots i{width:.55rem;height:.55rem;border-radius:50%;background:rgba(11,37,64,.15)}.dots i.on{background:var(--orange)}
+.dsteps{position:sticky;top:56px;z-index:5;background:#fff;padding:.7rem 0 .75rem;margin-top:1rem}.dsteps p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1rem;margin:0 0 .45rem;font-size:.95rem}.dsteps div{display:flex;gap:.3rem}.dsteps i{flex:1;height:.4rem;border-radius:99px;background:rgba(11,37,64,.15)}.dsteps i.on{background:var(--orange)}.dsteps+.dgrid{margin-top:.5rem}.dsteps+.dgrid .explain{top:9rem}
 .switch{margin-top:2rem}
 .a-head{display:flex;align-items:center;gap:10px;padding:16px 24px 0}.a-head b{font-weight:650}.a-head span{opacity:.6;font-weight:400}
 .a-top{background:var(--ice);padding:16px 24px 24px}.a-body{padding:16px 24px 0;flex:1}.a-foot{padding:16px 24px 22px;display:flex;flex-direction:column;gap:10px}
@@ -335,11 +335,14 @@ done:function(){return head()+'<div class="a-top"><p class="a-kick">'+f(T.lesson
  '<div class="a-body"><dl class="a-dl"><div><dt>'+T.f_finish+'</dt><dd>'+FINISH+'</dd></div></dl></div>'+
  '<div class="a-foot">'+soon(T.certificate)+'<button type="button" class="a-btn" data-act="toplan">'+T.back_plan+'</button></div>';}
 };
-function explain(){var k=st.screen, e=T.explain[k], i=ORDER.indexOf(k==="signin"?"join":k);
- ex.innerHTML='<span class="tag-demo">'+D.bar_label+'</span><h2>'+e[0]+'</h2><p>'+e[1]+'</p><div class="dots" aria-hidden="true">'+ORDER.map(function(s,j){return '<i class="'+(j<=i?"on":"")+'"></i>';}).join("")+'</div>';}
+function explain(){var k=st.screen, e=T.explain[k], i=ORDER.indexOf(k==="signin"?"join":k), all=ORDER.length, left;
+ if(k==="plan"&&st.res==="right")i=all-1;
+ left=all-1-i;
+ document.getElementById("dsteps").innerHTML='<p><b>'+f(T.demo_step,{n:i+1,all:all})+'</b><span>'+(left>1?f(T.demo_left,{n:left}):left?T.demo_left_1:T.demo_last)+'</span></p><div aria-hidden="true">'+ORDER.map(function(s,j){return '<i class="'+(j<=i?"on":"")+'"></i>';}).join("")+'</div>';
+ ex.innerHTML='<span class="tag-demo">'+D.bar_label+'</span><h2>'+e[0]+'</h2><p>'+e[1]+'</p>';}
 function render(){app.innerHTML=screens[st.screen]();explain();if(st.screen==="video")paint();}
 function go(s){if(s!=="video")stop();st.screen=s;if(s==="video"){st.msg="";st.warn=false;}render();app.scrollTop=0;
- var r=app.getBoundingClientRect();if(r.top<0)window.scrollTo({top:window.scrollY+r.top-90,behavior:"smooth"});}
+ var r=app.getBoundingClientRect();if(r.top<110)window.scrollTo({top:window.scrollY+r.top-130,behavior:"smooth"});}
 function mmss(t){return Math.floor(t/60)+":"+String(t%60).padStart(2,"0");}
 function paint(){var ended=st.max>=LEN, el=function(id){return document.getElementById(id);};
  if(!el("p"))return;
@@ -380,6 +383,7 @@ def learner_main(lang: str) -> str:
   <p>{x["sub"]}</p>
 </div></div>
 <div class="wrap">
+  <div class="dsteps" id="dsteps" role="status"></div>
   <div class="dgrid">
     {demo_bar(t, True)}
     <div class="phone" id="app" aria-live="polite"></div>

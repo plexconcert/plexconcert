@@ -138,7 +138,7 @@
     "today": "Today",
     "start_lesson": "Start lesson {n}",
     "lesson_of": "Lesson {n} of 21",
-    "step_of": "Step {n} of 5",
+    "step_of": "Step {n} of 5", "demo_step": "Demo: step {n} of {all}", "demo_left": "{n} steps left", "demo_left_1": "1 step left", "demo_last": "last step",
     "back_plan": "Back to the lesson plan",
     "play": "Play",
     "pause": "Pause",
