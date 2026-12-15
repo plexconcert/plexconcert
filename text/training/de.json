@@ -3,13 +3,13 @@
   "menu_name": "Deutsch",
   "page": {
     "title": "PlexConcert: das Trainingsprogramm für Teams",
-    "desc": "Ein vierwöchiges Trainingsprogramm für Teams: 21 Lektionen von 10 bis 15 Minuten, zuerst Fokus und Ruhe, dann der richtige Umgang mit KI. Die Teilnehmenden melden sich mit generierten Benutzernamen an, deshalb speichert die App keine Namen oder E-Mail-Adressen. In Vorbereitung, Pilotprojekte auf Anfrage.",
+    "desc": "Ein vierwöchiges Trainingsprogramm für Teams: 21 Lektionen von etwa 10 Minuten, zuerst Fokus und Ruhe, dann der richtige Umgang mit KI. Die Teilnehmenden melden sich mit generierten Benutzernamen an, deshalb speichert die App keine Namen oder E-Mail-Adressen. In Vorbereitung, Pilotprojekte auf Anfrage.",
     "nav": ["Datenschutz", "Lektionen", "Ablauf", "Demo", "Fragen"],
     "h1": "Zehn Minuten am Tag.<br>Einundzwanzig Lektionen.",
     "sub": "Ein Trainingsprogramm für Teams: zuerst Fokus und Ruhe, dann der richtige Umgang mit KI. So gebaut, dass es nie wissen muss, wer Ihre Mitarbeitenden sind.",
     "cta": "Pilotprojekt anfragen",
     "cta_hint": "Teil des Angebots <a href=\"{business}\">für Unternehmen</a>.",
-    "facts": [["Lektionen", "21", "je 10 bis 15 Minuten"], ["Dauer", "Etwa 4 Wochen", "eine Lektion pro Arbeitstag"], ["Anmeldung", "Generierter Benutzername", "kein Name, keine E-Mail-Adresse"], ["Status", "In Vorbereitung", "Pilotprojekte auf Anfrage"]],
+    "facts": [["Lektionen", "21", "je etwa 10 Minuten"], ["Dauer", "Etwa 4 Wochen", "eine Lektion pro Arbeitstag"], ["Anmeldung", "Generierter Benutzername", "kein Name, keine E-Mail-Adresse"], ["Status", "In Vorbereitung", "Pilotprojekte auf Anfrage"]],
     "privacy_kicker": "Starker Datenschutz",
     "privacy_h2": "Es erfährt nie,<br>wer Ihre Mitarbeitenden sind.",
     "privacy_sub": "Die meisten Trainingstools beginnen mit einer Liste von Namen und E-Mail-Adressen. Dieses beginnt ohne.",
@@ -92,7 +92,7 @@
       "plan": ["Der Lektionsplan", "Jeden Arbeitstag wird eine Lektion freigeschaltet. Verpasste Lektionen bleiben offen, damit niemand dauerhaft zurückfällt. Die Frist ist für alle in der Gruppe gleich."],
       "video": ["Kein Vorspulen", "Das Video lässt sich anhalten und zurückspulen, aber erst vorspulen, wenn es ganz angesehen wurde. Erst dann erscheint Weiter. Der Server prüft das ebenfalls."],
       "question": ["Fragen zwischen den Teilen", "Auf jeden Teil folgt eine Frage. Nach einer falschen Antwort folgen eine Erklärung und ein neuer Versuch, bis die Antwort stimmt. Jeder Versuch wird gespeichert."],
-      "done": ["So funktioniert jede Lektion", "Kurze Teile und Fragen wechseln sich ab, insgesamt 10 bis 15 Minuten. Nach Lektion 21 lässt sich das Zertifikat herunterladen, mit einem kurzen Prüfcode für die Personalabteilung."]
+      "done": ["So funktioniert jede Lektion", "Kurze Teile und Fragen wechseln sich ab, insgesamt etwa 10 Minuten. Nach Lektion 21 lässt sich das Zertifikat herunterladen, mit einem kurzen Prüfcode für die Personalabteilung."]
     },
     "join_kicker": "Beitrittscode K7Q-4MP · {course}",
     "join_h1": "Wählen Sie Ihren Benutzernamen",
@@ -123,7 +123,7 @@
     "intro_h1": "KI <b>richtig</b> nutzen",
     "intro_p": "Ja, der Kurs ist Pflicht, deshalb ist er kurz. Jede Lektion gibt Ihnen eine Sache mit, die Sie heute nutzen können. Zweifel an KI? Gut: KI zu prüfen gehört dazu.",
     "f_lessons": "Lektionen",
-    "f_lessons_v": "21, je 10–15 Minuten",
+    "f_lessons_v": "21, je etwa 10 Minuten",
     "f_pace": "Tempo",
     "f_pace_v": "Jeden Arbeitstag eine neue Lektion",
     "f_finish": "Abschluss bis",

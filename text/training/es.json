@@ -3,13 +3,13 @@
   "menu_name": "Español",
   "page": {
     "title": "PlexConcert: el programa de formación para equipos",
-    "desc": "Un programa de formación de cuatro semanas para equipos: 21 lecciones de 10 a 15 minutos, primero concentración y calma, después el uso correcto de la IA. Los participantes inician sesión con nombres de usuario generados, así que la aplicación no guarda nombres ni direcciones de correo electrónico. En preparación; pilotos a petición.",
+    "desc": "Un programa de formación de cuatro semanas para equipos: 21 lecciones de unos 10 minutos, primero concentración y calma, después el uso correcto de la IA. Los participantes inician sesión con nombres de usuario generados, así que la aplicación no guarda nombres ni direcciones de correo electrónico. En preparación; pilotos a petición.",
     "nav": ["Protección de datos", "Lecciones", "Cómo funciona", "Demo", "Preguntas"],
     "h1": "Diez minutos al día.<br>Veintiuna lecciones.",
     "sub": "Un programa de formación para equipos: primero concentración y calma, después el uso correcto de la IA. Diseñado para no necesitar nunca saber quiénes son sus empleados.",
     "cta": "Consultar por un piloto",
     "cta_hint": "Parte de la oferta <a href=\"{business}\">para empresas</a>.",
-    "facts": [["Lecciones", "21", "de 10 a 15 minutos cada una"], ["Duración", "Unas 4 semanas", "una lección por día laborable"], ["Acceso", "Usuario generado", "sin nombre ni correo electrónico"], ["Estado", "En preparación", "pilotos a petición"]],
+    "facts": [["Lecciones", "21", "unos 10 minutos cada una"], ["Duración", "Unas 4 semanas", "una lección por día laborable"], ["Acceso", "Usuario generado", "sin nombre ni correo electrónico"], ["Estado", "En preparación", "pilotos a petición"]],
     "privacy_kicker": "Protección de datos sólida",
     "privacy_h2": "Nunca sabe<br>quiénes son sus empleados.",
     "privacy_sub": "La mayoría de las herramientas de formación empiezan con una lista de nombres y direcciones de correo electrónico. Esta empieza sin ninguna.",
@@ -92,7 +92,7 @@
       "plan": ["El plan de lecciones", "Cada día laborable se desbloquea una lección. Las lecciones perdidas siguen abiertas, así que nadie se queda atrás para siempre. El plazo es el mismo para todo el grupo."],
       "video": ["Sin adelantar", "El video se puede pausar y rebobinar, pero no adelantar hasta haberlo visto. Solo entonces aparece Continuar. El servidor también lo comprueba."],
       "question": ["Preguntas entre las partes", "Después de cada parte hay una pregunta. Una respuesta incorrecta se explica y se vuelve a intentar hasta acertar. Cada intento se guarda."],
-      "done": ["Cómo funciona cada lección", "Se alternan partes cortas y preguntas, de 10 a 15 minutos en total. Después de la lección 21 se puede descargar el certificado, con un código de verificación corto para Recursos Humanos."]
+      "done": ["Cómo funciona cada lección", "Se alternan partes cortas y preguntas, unos 10 minutos en total. Después de la lección 21 se puede descargar el certificado, con un código de verificación corto para Recursos Humanos."]
     },
     "join_kicker": "Código de acceso K7Q-4MP · {course}",
     "join_h1": "Elija su nombre de usuario",
@@ -123,7 +123,7 @@
     "intro_h1": "Usar la IA <b>de forma correcta</b>",
     "intro_p": "Sí, es obligatorio, por eso es breve. Cada lección le da una cosa para usar hoy. ¿Tiene dudas sobre la IA? Bien: comprobar la IA forma parte del curso.",
     "f_lessons": "Lecciones",
-    "f_lessons_v": "21, de 10 a 15 minutos cada una",
+    "f_lessons_v": "21, unos 10 minutos cada una",
     "f_pace": "Ritmo",
     "f_pace_v": "Una lección nueva cada día laborable",
     "f_finish": "Fecha límite",

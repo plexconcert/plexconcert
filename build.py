@@ -357,7 +357,7 @@ def llms() -> str:
     langs = ", ".join(f"[{HOME[c]['menu_name']}]({SITE}{'' if c == 'en' else c + '/'})" for c in LANGS)
     return f"""# PlexConcert
 
-> PlexConcert is the company practice of Andreas, coach and hypnotist. It offers three things: team training, executive coaching and an AI training program for teams. The AI training program: four weeks, 21 lessons of 10 to 15 minutes a day, focus and calm first, then using AI the right way; learners sign in with generated usernames, so no names are stored. The program is in preparation and starts as a pilot. Team training "Calm and curious in change" (60 to 90 minutes, up to 12 people) and one-to-one executive coaching work with the program or on their own, online or in person, in English or German. Price on request after a short call.
+> PlexConcert is the company practice of Andreas, coach and hypnotist. It offers three things: team training, executive coaching and an AI training program for teams. The AI training program: four weeks, 21 lessons of about 10 minutes a day, focus and calm first, then using AI the right way; learners sign in with generated usernames, so no names are stored. The program is in preparation and starts as a pilot. Team training "Calm and curious in change" (60 to 90 minutes, up to 12 people) and one-to-one executive coaching work with the program or on their own, online or in person, in English or German. Price on request after a short call.
 
 ## Offer
 

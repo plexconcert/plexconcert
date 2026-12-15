@@ -4,7 +4,7 @@ Imported by build.py, which puts each page into the site frame. For each languag
 the program page, a clickable learner demo and an HR demo. Texts: text/training/<lang>.json, same keys in
 every language (en.json is the source; es, fr and pt have no native review yet).
 
-The program: 21 lessons of 10 to 15 minutes, focus and calm first, then using AI the right way, delivered by
+The program: 21 lessons of about 10 minutes, focus and calm first, then using AI the right way, delivered by
 the training app designed in ../ai_training (spec: docs/superpowers/specs/2026-12-12-training-delivery-design.md,
 curriculum: content/curricula/ai-at-work.md). The app is not built yet: the page says "in preparation", and both
 demos run in demo mode, with sample data, a demo bar, and every feature that does not work greyed out with
@@ -610,13 +610,13 @@ def llms() -> str:
     langs = ", ".join(f"[{TEXT[c]['menu_name']}]({site}{'' if c == 'en' else c + '/'}training/)" for c in LANGS)
     return f"""# Ten minutes a day: the training program for teams
 
-> A four-week training program for companies by PlexConcert (Andreas): 21 lessons of 10 to 15 minutes, one per working day, on focus and calm first and then on using AI the right way. Learners sign in with generated usernames such as jade-falcon-42, so the app stores no names or email addresses. Status: in preparation; the app is designed but not built yet, and first companies can start as a pilot. Price on request.
+> A four-week training program for companies by PlexConcert (Andreas): 21 lessons of about 10 minutes, one per working day, on focus and calm first and then on using AI the right way. Learners sign in with generated usernames such as jade-falcon-42, so the app stores no names or email addresses. Status: in preparation; the app is designed but not built yet, and first companies can start as a pilot. Price on request.
 
 This file describes the training program in detail. The whole site, with team training and executive coaching: {site}llms.txt.
 
 ## Facts
 
-- Format: 21 lessons, 10 to 15 minutes each, about 4.5 hours in total; one lesson unlocks per working day, missed lessons stay open.
+- Format: 21 lessons, about 10 minutes each, about 3 hours in total; one lesson unlocks per working day, missed lessons stay open.
 - Main goal: using AI the right way at work. Lessons 1 to 5 build attention and calm; rules and responsibility take two lessons.
 - Attention checks: lessons alternate short parts and questions; a wrong answer is explained and answered again; videos cannot be skipped ahead.
 - Written for skeptics too: {p["skeptics"]}

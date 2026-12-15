@@ -3,13 +3,13 @@
   "menu_name": "English",
   "page": {
     "title": "PlexConcert: the training program for teams",
-    "desc": "A four-week training program for teams: 21 lessons of 10 to 15 minutes, focus and calm first, then using AI the right way. Learners sign in with generated usernames, so the app stores no names or email addresses. In preparation; pilots on request.",
+    "desc": "A four-week training program for teams: 21 lessons of about 10 minutes, focus and calm first, then using AI the right way. Learners sign in with generated usernames, so the app stores no names or email addresses. In preparation; pilots on request.",
     "nav": ["Data protection", "Lessons", "How it works", "Demo", "Questions"],
     "h1": "Ten minutes a day.<br>Twenty-one lessons.",
     "sub": "A training program for teams: focus and calm first, then using AI the right way. Built so that it never needs to know who your employees are.",
     "cta": "Ask about a pilot",
     "cta_hint": "Part of the offer <a href=\"{business}\">for companies</a>.",
-    "facts": [["Lessons", "21", "10 to 15 minutes each"], ["Length", "About 4 weeks", "one lesson per working day"], ["Sign-in", "Generated username", "no name, no email address"], ["Status", "In preparation", "pilots on request"]],
+    "facts": [["Lessons", "21", "about 10 minutes each"], ["Length", "About 4 weeks", "one lesson per working day"], ["Sign-in", "Generated username", "no name, no email address"], ["Status", "In preparation", "pilots on request"]],
     "privacy_kicker": "Strong data protection",
     "privacy_h2": "It never learns<br>who your employees are.",
     "privacy_sub": "Most training tools start with a list of names and email addresses. This one starts with none.",
@@ -92,7 +92,7 @@
       "plan": ["The lesson plan", "One lesson unlocks each working day. Missed lessons stay open, so nobody falls behind for good. The deadline is the same for everyone in the group."],
       "video": ["No skipping ahead", "The video can be paused and rewound, but not skipped ahead until it has been watched. Only then does Continue appear. The server checks this too."],
       "question": ["Questions between the parts", "Every part is followed by a question. A wrong answer is explained and tried again until it is right. Every attempt is saved."],
-      "done": ["How every lesson works", "Short parts and questions take turns, 10 to 15 minutes in all. After lesson 21 the certificate can be downloaded, with a short check code for HR."]
+      "done": ["How every lesson works", "Short parts and questions take turns, about 10 minutes in all. After lesson 21 the certificate can be downloaded, with a short check code for HR."]
     },
     "join_kicker": "Join code K7Q-4MP · {course}",
     "join_h1": "Pick your username",
@@ -123,7 +123,7 @@
     "intro_h1": "Using AI <b>the right way</b>",
     "intro_p": "Yes, it's mandatory, so it's short. Each lesson gives you one thing to use today. Doubtful about AI? Good: checking AI is part of it.",
     "f_lessons": "Lessons",
-    "f_lessons_v": "21, 10–15 minutes each",
+    "f_lessons_v": "21, about 10 minutes each",
     "f_pace": "Pace",
     "f_pace_v": "One new lesson each working day",
     "f_finish": "Finish by",

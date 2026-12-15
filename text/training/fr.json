@@ -3,13 +3,13 @@
   "menu_name": "Français",
   "page": {
     "title": "PlexConcert: le programme de formation pour les équipes",
-    "desc": "Un programme de formation de quatre semaines pour les équipes : 21 leçons de 10 à 15 minutes, d'abord la concentration et le calme, puis le bon usage de l'IA. Les apprenants se connectent avec des noms d'utilisateur générés, l'application ne stocke donc ni noms ni adresses e-mail. En préparation, pilotes sur demande.",
+    "desc": "Un programme de formation de quatre semaines pour les équipes : 21 leçons d'environ 10 minutes, d'abord la concentration et le calme, puis le bon usage de l'IA. Les apprenants se connectent avec des noms d'utilisateur générés, l'application ne stocke donc ni noms ni adresses e-mail. En préparation, pilotes sur demande.",
     "nav": ["Données", "Leçons", "Fonctionnement", "Démo", "Questions"],
     "h1": "Dix minutes par jour.<br>Vingt et une leçons.",
     "sub": "Un programme de formation pour les équipes : d'abord la concentration et le calme, puis le bon usage de l'IA. Conçu pour ne jamais avoir besoin de savoir qui sont vos collaborateurs.",
     "cta": "Demander un pilote",
     "cta_hint": "Fait partie de l'offre <a href=\"{business}\">pour les entreprises</a>.",
-    "facts": [["Leçons", "21", "10 à 15 minutes chacune"], ["Durée", "Environ 4 semaines", "une leçon par jour ouvré"], ["Connexion", "Nom d'utilisateur généré", "ni nom, ni adresse e-mail"], ["Statut", "En préparation", "pilotes sur demande"]],
+    "facts": [["Leçons", "21", "environ 10 minutes chacune"], ["Durée", "Environ 4 semaines", "une leçon par jour ouvré"], ["Connexion", "Nom d'utilisateur généré", "ni nom, ni adresse e-mail"], ["Statut", "En préparation", "pilotes sur demande"]],
     "privacy_kicker": "Protection des données renforcée",
     "privacy_h2": "Elle ne sait jamais<br>qui sont vos collaborateurs.",
     "privacy_sub": "La plupart des outils de formation commencent par une liste de noms et d'adresses e-mail. Celui-ci commence sans aucune.",
@@ -92,7 +92,7 @@
       "plan": ["Le plan des leçons", "Une leçon se débloque chaque jour ouvré. Les leçons manquées restent ouvertes, personne ne prend donc un retard définitif. L'échéance est la même pour tout le groupe."],
       "video": ["Impossible d'avancer", "La vidéo peut être mise en pause et reculée, mais pas avancée tant qu'elle n'a pas été regardée. Ce n'est qu'ensuite que Continuer apparaît. Le serveur le vérifie aussi."],
       "question": ["Des questions entre les parties", "Chaque partie est suivie d'une question. Une mauvaise réponse est expliquée et on réessaie jusqu'à trouver la bonne. Chaque tentative est enregistrée."],
-      "done": ["Le déroulé de chaque leçon", "Courtes parties et questions alternent, 10 à 15 minutes en tout. Après la leçon 21, le certificat peut être téléchargé, avec un code de vérification court pour les RH."]
+      "done": ["Le déroulé de chaque leçon", "Courtes parties et questions alternent, environ 10 minutes en tout. Après la leçon 21, le certificat peut être téléchargé, avec un code de vérification court pour les RH."]
     },
     "join_kicker": "Code K7Q-4MP · {course}",
     "join_h1": "Choisissez votre nom d'utilisateur",
@@ -123,7 +123,7 @@
     "intro_h1": "Le <b>bon usage</b> de l'IA",
     "intro_p": "Oui, c'est obligatoire, donc c'est court. Chaque leçon vous donne une chose à utiliser aujourd'hui. Des doutes sur l'IA ? Tant mieux : vérifier l'IA en fait partie.",
     "f_lessons": "Leçons",
-    "f_lessons_v": "21, de 10 à 15 minutes chacune",
+    "f_lessons_v": "21, d'environ 10 minutes chacune",
     "f_pace": "Rythme",
     "f_pace_v": "Une nouvelle leçon chaque jour ouvré",
     "f_finish": "À terminer avant le",
