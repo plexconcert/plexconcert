@@ -3,7 +3,8 @@
  *
  * Dots wander freely. Periodically a small "team" gathers into a visible
  * retreat circle, confined within it, shining with a warm aura. Then they
- * disperse back into the open. Two overlapping team cycles.
+ * disperse back into the open. One team at a time: its glow has faded before
+ * the next one gathers.
  */
 
 (function () {
@@ -155,10 +156,10 @@
       // Smooth glow interpolation — slow for gradual magnetic glow
       // Effective target is whichever is higher: team glow or residual glow
       const effectiveGlow = Math.max(this.targetGlow, this.residualGlow);
-      this.glow += (effectiveGlow - this.glow) * 0.008;
+      this.glow += (effectiveGlow - this.glow) * (1 - Math.pow(0.992, step));
       // Slowly decay residual glow (particles "wear off" after leaving)
       if (this.residualGlow > 0) {
-        this.residualGlow *= 0.996; // slow exponential decay
+        this.residualGlow *= Math.pow(0.996, step); // slow exponential decay
         if (this.residualGlow < 0.01) this.residualGlow = 0;
       }
     }
@@ -280,7 +281,9 @@
 
       // Pick a quadrant that's different from last time
       // Quadrants: 0=TL, 1=TR, 2=BL, 3=BR
-      const available = [0, 1, 2, 3].filter(q => q !== this.lastQuadrant);
+      // The first team forms on the right, beside the headline instead of behind it
+      const first = this.lastQuadrant < 0;
+      const available = first ? [1, 3] : [0, 1, 2, 3].filter(q => q !== this.lastQuadrant);
       const quadrant = available[Math.floor(Math.random() * available.length)];
       this.lastQuadrant = quadrant;
 
@@ -292,6 +295,11 @@
 
       this.anchorX = qLeft + Math.random() * (qRight - qLeft);
       this.anchorY = qTop + Math.random() * (qBot - qTop);
+      if (first && width < 700) {  // phones: the free space above the name, clear of text and buttons
+        this.lastQuadrant = 1;
+        this.anchorX = width * 0.7;
+        this.anchorY = 80;
+      }
 
       const sorted = allDots
         .map((d, i) => ({ i, d: dist(d.x, d.y, this.anchorX, this.anchorY) }))
@@ -391,14 +399,47 @@
     for (let i = 0; i < DOT_COUNT; i++) {
       dots.push(new Dot(i));
     }
-    teams = [
-      new TeamSlot(TEAM_CYCLE - 2),          // first effect visible ~2s after load
-      new TeamSlot(TEAM_CYCLE / 2 - 2),      // second slot keeps same 12s offset
-    ];
+    // a single slot, so never more than one team is lit (owner, 2026-12-16)
+    teams = [new TeamSlot(0)];
+    warmUp();
   }
 
+  // Move everything one frame on, without drawing
+  function advance(time, gBreath) {
+    for (const dot of dots) {
+      dot.targetGlow = 0;
+      dot.targetConfinement = 0;
+    }
+    for (const team of teams) {
+      team.update(time, dots);
+    }
+    for (const dot of dots) {
+      dot.update(time, gBreath);
+    }
+  }
+
+  // The page opens with the first team already a quarter lit, so it catches the eye at once (owner, 2026-12-16)
+  function warmUp() {
+    const FULL_GLOW = 0.8;
+    const team = teams[0];
+    let glow = 0;
+    while (glow < FULL_GLOW * 0.25 && clock < TEAM_CYCLE * 0.3) {
+      clock += 1 / 60;
+      advance(clock, globalBreath(clock));
+      glow = team.members.reduce((sum, i) => sum + dots[i].glow, 0) / team.members.length;
+    }
+  }
+
+  // The animation's own clock: it stands still while the tab is hidden, so a team is never caught half-way
+  let clock = 0, lastStamp = null;
+  let step = 1;  // time since the last frame in 1/60 s, so glow fades equally fast on every screen
+
   function draw(timestamp) {
-    const time = timestamp / 1000;
+    const dt = lastStamp === null ? 1 / 60 : clamp((timestamp - lastStamp) / 1000, 0, 0.1);
+    clock += dt;
+    step = dt * 60;
+    lastStamp = timestamp;
+    const time = clock;
 
     ctx.clearRect(0, 0, width, height);
 
@@ -409,21 +450,7 @@
     const connDist = CONNECTION_DIST * (0.92 + gBreath * 0.16);   // ±8% range
     const connDistFar = CONNECTION_DIST_FAR * (0.92 + gBreath * 0.16);
 
-    // Reset targets
-    for (const dot of dots) {
-      dot.targetGlow = 0;
-      dot.targetConfinement = 0;
-    }
-
-    // Update teams
-    for (const team of teams) {
-      team.update(time, dots);
-    }
-
-    // Update dots (pass global breath)
-    for (const dot of dots) {
-      dot.update(time, gBreath);
-    }
+    advance(time, gBreath);
 
     // --- Draw retreat auras (behind everything) ---
     for (const team of teams) {
@@ -536,9 +563,8 @@
   });
 
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) {
-      cancelAnimationFrame(animationId);
-    } else {
+    cancelAnimationFrame(animationId);  // also before starting, so two loops never run at once
+    if (!document.hidden) {
       animationId = requestAnimationFrame(draw);
     }
   });

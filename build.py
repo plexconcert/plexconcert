@@ -5,7 +5,7 @@
 
 PlexConcert is the owner's professional page: team training, executive coaching and the four-week AI training
 program, for companies. Same style as andreas.com.py (its company page's CSS is assets/base.css, its fonts are
-assets/fonts/), and the hero keeps the original PlexConcert animation unchanged (assets/js/plex-animation.js,
+assets/fonts/), and the hero keeps the original PlexConcert animation, one team lit at a time (assets/js/plex-animation.js,
 copied byte for byte from ~/Desktop/dev/website, the old site).
 
 Owner's choices: offer = team training, executive coaching, AI training program (no retreats; renamed 2026-12-15); the old site's numbers

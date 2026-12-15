@@ -2,7 +2,7 @@
 
 The owner's professional site, www.plexconcert.com: team training, executive coaching and the AI
 four-week training program, for companies. Same style as andreas.com.py; the hero keeps the original
-PlexConcert animation (`assets/js/plex-animation.js`, unchanged from `~/Desktop/dev/website`, the old site).
+PlexConcert animation (`assets/js/plex-animation.js`, from `~/Desktop/dev/website`, the old site; since 2026-12-16 only one team is lit at a time).
 
 ## Build and preview
 
