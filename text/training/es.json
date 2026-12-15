@@ -5,7 +5,7 @@
     "title": "PlexConcert: el programa de formación para equipos",
     "desc": "Un programa de formación de cuatro semanas para equipos: 21 lecciones de unos 10 minutos, primero concentración y calma, después el uso correcto de la IA. Los participantes inician sesión con nombres de usuario generados, así que la aplicación no guarda nombres ni direcciones de correo electrónico. En preparación; pilotos a petición.",
     "nav": ["Protección de datos", "Lecciones", "Cómo funciona", "Demo", "Preguntas"],
-    "h1": "Diez minutos al día.<br>Veintiuna lecciones.",
+    "h1": "Cuatro semanas.<br>Veintiuna lecciones.",
     "sub": "Un programa de formación para equipos: primero concentración y calma, después el uso correcto de la IA. Diseñado para no necesitar nunca saber quiénes son sus empleados.",
     "cta": "Consultar por un piloto",
     "cta_hint": "Parte de la oferta <a href=\"{business}\">para empresas</a>.",

@@ -608,7 +608,7 @@ def llms() -> str:
     faq = "\n".join(f"- {q} {a}" for q, a in p["faq"])
     site = "https://www.plexconcert.com/"
     langs = ", ".join(f"[{TEXT[c]['menu_name']}]({site}{'' if c == 'en' else c + '/'}training/)" for c in LANGS)
-    return f"""# Ten minutes a day: the training program for teams
+    return f"""# Four weeks, 21 lessons: the AI training program for teams
 
 > A four-week training program for companies by PlexConcert (Andreas): 21 lessons of about 10 minutes, one per working day, on focus and calm first and then on using AI the right way. Learners sign in with generated usernames such as jade-falcon-42, so the app stores no names or email addresses. Status: in preparation; the app is designed but not built yet, and first companies can start as a pilot. Price on request.
 
