@@ -209,7 +209,7 @@
       ]
     ],
     "site_h2": "This website",
-    "site_p": "No tracking, no analytics, no cookies. Fonts and pictures come from this site itself; nothing is loaded from other servers. Your browser only remembers the language you picked. The site is hosted on GitHub Pages (GitHub, part of Microsoft); like any web host, its servers see your IP address when you visit. The demos of the training program run entirely in your browser and send nothing.",
+    "site_p": "No tracking, no analytics, no cookies. Fonts and pictures come from this site itself; nothing is loaded from other servers. The site is hosted on GitHub Pages (GitHub, part of Microsoft); like any web host, its servers see your IP address when you visit. The demos of the training program run entirely in your browser and send nothing.",
     "app_h2": "The training program",
     "app_p": "The training app stores no names or email addresses of learners; they sign in with generated usernames. It runs on one server in the EU. Its own privacy information comes with the app.",
     "later_h2": "Still to come",

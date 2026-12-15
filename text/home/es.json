@@ -209,7 +209,7 @@
       ]
     ],
     "site_h2": "Este sitio web",
-    "site_p": "Sin seguimiento, sin analítica, sin cookies. Las fuentes y las imágenes vienen de este mismo sitio; no se carga nada desde otros servidores. Su navegador solo recuerda el idioma que eligió. El sitio está alojado en GitHub Pages (GitHub, parte de Microsoft); como cualquier servicio de alojamiento, sus servidores ven su dirección IP cuando usted lo visita. Las demos del programa de formación funcionan por completo en su navegador y no envían nada.",
+    "site_p": "Sin seguimiento, sin analítica, sin cookies. Las fuentes y las imágenes vienen de este mismo sitio; no se carga nada desde otros servidores. El sitio está alojado en GitHub Pages (GitHub, parte de Microsoft); como cualquier servicio de alojamiento, sus servidores ven su dirección IP cuando usted lo visita. Las demos del programa de formación funcionan por completo en su navegador y no envían nada.",
     "app_h2": "El programa de formación",
     "app_p": "La app de formación no guarda nombres ni direcciones de correo de los participantes; inician sesión con nombres de usuario generados. Funciona en un único servidor en la UE. Su propia información de privacidad viene con la app.",
     "later_h2": "Próximamente",

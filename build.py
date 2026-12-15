@@ -64,11 +64,12 @@ FAVICON = MARK.replace('class="pc-mark" ', 'xmlns="http://www.w3.org/2000/svg" '
 
 CSS = """
 .pc-mark{width:1.8rem;height:1.8rem;flex:none}
-.brand b{font-weight:700}.brand i{font-style:normal;font-weight:400;opacity:.6}
+.brand .pc-name{display:inline;opacity:1;font-weight:500}.brand .pc-name b{font-weight:750}
 .pc-hero{position:relative;overflow:hidden;background:var(--night);color:#f2f6f9;min-height:min(46rem,92vh);display:flex;align-items:center}
 .pc-hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .pc-hero .wrap{position:relative;z-index:2;width:100%;padding-top:clamp(4rem,10vw,7rem);padding-bottom:clamp(4rem,10vw,7rem);pointer-events:none}
 .pc-hero .wrap a{pointer-events:auto}
+.pc-word{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1;letter-spacing:-.02em;color:#fff;margin:0 0 clamp(1.4rem,3vw,2.2rem)}.pc-word span{color:var(--orange)}
 .pc-hero .kicker{color:var(--mint);margin:0 0 1rem}
 .pc-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6.4vw,4.6rem);line-height:1.04;letter-spacing:-.025em;margin:0;max-width:21ch}
 .pc-hero h1 b{font-weight:600;color:#fff}
@@ -94,6 +95,24 @@ CSS = """
 .pc-four{grid-template-columns:repeat(4,1fr)}.pc-two{grid-template-columns:1fr 1fr}
 .pc-n{font-size:.8rem;font-weight:650;color:var(--teal);opacity:1 !important}
 .pc-cards .pill{margin-top:auto}
+/* spacing: footer mark, demo links, labels above headings, dark sections */
+footer .signoff{padding-top:clamp(3rem,6vw,4.5rem)}
+.switch{display:flex;flex-wrap:wrap;gap:.7rem}
+.explain .tag-demo{margin-bottom:.9rem}.explain h2{margin-top:.2rem}.head .kicker:has(.tag-demo){margin-bottom:1.1rem}
+.on-dark.signal .three{padding-bottom:0}.tr-note{margin-top:2rem}
+.tr-parts{margin-top:1.75rem}
+.hr-card .hr-form select,.hr-card .hr-form input.wide{flex:1 1 100%}
+.pc-priv h2 small{font-family:var(--sans)}
+#demo .pc-cards>div:not(.hl){box-shadow:inset 0 0 0 1px rgba(11,37,64,.14)}
+.pc-cards>div>p:has(+.pill){margin-bottom:.9rem}
+@media(max-width:600px){.pc-about{flex-direction:column;align-items:flex-start}}
+.pc-hero .sub,.sub,.pc-cards p{text-wrap:pretty}.pc-cards p{overflow-wrap:break-word}
+/* long words and long button labels in German, Spanish, French and Portuguese must not push a page sideways */
+.pc-cards>*,.tr-demos>*,.hr-two>*,.hr-stats>*,.side>*,.hr-split>*{min-width:0}
+.side>h2{font-size:clamp(1.9rem,3.2vw,2.6rem)}
+@media(max-width:480px){.pill{white-space:normal;text-align:center;max-width:100%}.hr-card h4{flex-wrap:wrap;gap:.3rem}.hr-btns button,.hr-form button{max-width:100%}
+ .hr-form input,.hr-form input.code,.hr-form select{flex:1 1 100%}.hr-sec,.hr-sum{padding-left:16px;padding-right:16px}h1,h2{overflow-wrap:break-word}}
+@media(max-width:360px){.dhero h1,.hero h1,.pc-hero h1{font-size:2.1rem}h2,.head h2{font-size:1.8rem}.hr-stats{grid-template-columns:1fr !important}}
 @media(max-width:1000px){.pc-four{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){.pc-facts{grid-template-columns:1fr 1fr}.pc-cards,.pc-four,.pc-two{grid-template-columns:1fr}}
 """
@@ -130,7 +149,7 @@ def frame(kind: str, lang: str, title: str, desc: str, nav: str, main: str, scri
 </head>
 <body>
 <header class="bar"><div class="wrap">
-  <a class="brand" href="{home}">{MARK}<b>Plex</b><i>Concert</i></a>
+  <a class="brand" href="{home}">{MARK}<span class="pc-name"><b>Plex</b>Concert</span></a>
   <nav>{nav}</nav>
   {menu(kind, lang)}
   <a class="pill sm" href="{home}#contact">{s["cta"]}</a>
@@ -187,6 +206,7 @@ def home_main(lang: str) -> str:
     chips = "".join(f'<label><input type="checkbox" value="{f}"><span>{f}</span></label>' for f in h["f_formats"])
     return f"""<main id="top">
 <div class="pc-hero"><canvas id="plex-canvas" aria-hidden="true"></canvas><div class="wrap">
+  <p class="pc-word">Plex<span>Concert</span></p>
   <p class="kicker">{h["kicker"]}</p>
   <h1>{h["h1"]}</h1>
   <p class="sub">{h["sub"]}</p>
@@ -338,6 +358,7 @@ def llms() -> str:
 def link(html: str, name: str) -> str:
     """Turn symbolic file names into addresses relative to the page."""
     up = "../" * ADDR[name].count("/")
+    html = re.sub(r"(?<=\S)<br>", " <br>", html)  # some line breaks are hidden on phones; keep the space between words
     for key in sorted(ADDR, key=len, reverse=True):
         html = re.sub(rf'(href|src)="{re.escape(key)}(?=["#])', lambda m: f'{m[1]}="{(up + ADDR[key]) or "./"}', html)
     return html
@@ -351,7 +372,7 @@ def page(kind: str, lang: str) -> str:
         nav = "".join(f'<a href="#{i}">{w}</a>' for i, w in zip(ids, nav_home))
         return frame(kind, lang, HOME[lang]["home"]["title"], HOME[lang]["home"]["desc"], nav, home_main(lang), home_scripts(lang))
     if kind == "privacy":
-        nav = f'<a href="{sym("home", lang)}#offer">{nav_home[0]}</a><a href="{sym("page", lang)}">{nav_home[1]}</a>'
+        nav = f'<a href="{sym("home", lang)}#training">{nav_home[0]}</a><a href="{sym("home", lang)}#offer">{nav_home[3]}</a>'
         p = HOME[lang]["privacy"]
         return frame(kind, lang, p["title"], p["desc"], nav, privacy_main(lang))
     if kind == "page":
