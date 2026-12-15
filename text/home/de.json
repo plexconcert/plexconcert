@@ -11,12 +11,12 @@
   },
   "home": {
     "title": "PlexConcert: KI-Training für Teams, zehn Minuten am Tag",
-    "desc": "Ein vierwöchiges Trainingsprogramm für Unternehmen: 21 kurze Lektionen, zuerst Fokus und Ruhe, dann der richtige Umgang mit KI. Es werden keine Namen gespeichert. Dazu ein Team-Workshop und Coaching für Führungskräfte. Pilotprojekte auf Anfrage.",
+    "desc": "Teamtraining, Executive Coaching und ein vierwöchiges KI-Trainingsprogramm für Unternehmen: 21 kurze Lektionen, zuerst Fokus und Ruhe, dann der richtige Umgang mit KI. Es werden keine Namen gespeichert. Pilotprojekte auf Anfrage.",
     "nav": [
       "Training",
       "Lektionen",
       "Demo",
-      "Workshop & Coaching",
+      "Teamtraining & Coaching",
       "Kontakt"
     ],
     "kicker": "KI-Training für Teams",
@@ -51,7 +51,7 @@
         ""
       ]
     ],
-    "training_kicker": "Trainingsprogramm · in Vorbereitung",
+    "training_kicker": "KI-Trainingsprogramm · in Vorbereitung",
     "training_h2": "Läuft von selbst.<br>Kennt keine Namen.",
     "training_sub": "Alle melden sich mit einem generierten Benutzernamen wie jade-falcon-42 an, deshalb erfährt die App nie ihren Namen.",
     "training_rows": [
@@ -75,15 +75,15 @@
     "training_more": "So funktioniert das Programm",
     "learn_h2": "Was Ihr Team lernt.",
     "learn_sub": "Zuerst Fokus, denn ein guter Umgang mit KI beginnt bei der Aufmerksamkeit. Regeln und Verantwortung nehmen zwei Lektionen ein. Der Rest ist Übung mit echter Arbeit.",
-    "offer_h2": "Rund um das Programm.<br>Mit Ihrem Team im Raum.",
-    "offer_sub": "Optional: ein Live-Start für das Team und Begleitung für die, die den Wandel führen.",
+    "offer_h2": "Teamtraining und Executive Coaching.<br>Mit dem Programm oder für sich.",
+    "offer_sub": "Live, mit Ihrem Team im Raum oder online, und eins zu eins für die, die den Wandel führen.",
     "offer": [
       [
-        "Team-Workshop",
+        "Teamtraining",
         "„Ruhig und neugierig im Wandel“, 60 bis 90 Minuten für bis zu 12 Personen. Ein guter Start für das Programm, oder für sich allein für Teams, auf die neue Werkzeuge, neue Pläne und KI zukommen."
       ],
       [
-        "Coaching für Führungskräfte",
+        "Executive Coaching",
         "Eins zu eins, für die, die den Druck tragen. Klarerer Fokus, ruhigere Entscheidungen, ein freier Kopf vor schwierigen Gesprächen. In einem Tempo, das in einen vollen Kalender passt."
       ]
     ],
@@ -99,7 +99,7 @@
       ],
       [
         "Wir starten",
-        "Mit dem Programm als Pilot, einem Workshop oder Coaching. Danach haben Sie, was die Personalabteilung braucht."
+        "Mit dem KI-Trainingsprogramm als Pilot, einem Teamtraining oder Executive Coaching. Danach haben Sie, was die Personalabteilung braucht."
       ]
     ],
     "said": "Weniger Lärm im Kopf,<br>mehr Raum für die Arbeit.",
@@ -109,10 +109,10 @@
       "Der Preis hängt von der Größe Ihres Teams und den gewählten Formaten ab. Ich nenne ihn nach unserem Gespräch.",
       "Sie erhalten eine Rechnung für Ihr Unternehmen.",
       "Das Trainingsprogramm startet als Pilot: Fragen Sie mich, was schon möglich ist.",
-      "Workshop und Coaching online oder vor Ort, auf Deutsch oder Englisch."
+      "Teamtraining und Executive Coaching online oder vor Ort, auf Deutsch oder Englisch."
     ],
     "about_h2": "Hinter PlexConcert",
-    "about_p": "PlexConcert ist das Angebot von Andreas für Unternehmen. Ich bin Coach und Hypnotiseur. Das Trainingsprogramm verbindet beide Seiten meiner Arbeit: ruhige Aufmerksamkeit und einen Umgang mit KI mit klarem Kopf. Ich arbeite auch direkt mit Teams und Führungskräften, online und vor Ort.",
+    "about_p": "PlexConcert ist das Angebot von Andreas für Unternehmen. Ich bin Coach und Hypnotiseur. Das Trainingsprogramm verbindet beide Seiten meiner Arbeit: ruhige Aufmerksamkeit und einen Umgang mit KI mit klarem Kopf. Teamtraining und Executive Coaching gebe ich auch direkt, online und vor Ort.",
     "q_h2": "Gute Fragen.",
     "faq": [
       [
@@ -133,7 +133,7 @@
       ],
       [
         "Wie viele können teilnehmen?",
-        "Das Trainingsprogramm ist für ein ganzes Team gemacht, von wenigen Leuten bis zum ganzen Unternehmen. Der Workshop funktioniert am besten mit bis zu 12 Personen pro Gruppe."
+        "Das KI-Trainingsprogramm ist für ein ganzes Team gemacht, von wenigen Leuten bis zum ganzen Unternehmen. Teamtraining funktioniert am besten mit bis zu 12 Personen pro Gruppe."
       ],
       [
         "Ist das Therapie?",
@@ -145,7 +145,7 @@
       ],
       [
         "Geht das online?",
-        "Ja. Das Programm läuft im Browser. Workshop und Coaching laufen live online genauso wie im selben Raum."
+        "Ja. Das KI-Trainingsprogramm läuft im Browser. Teamtraining und Executive Coaching laufen live online genauso wie im selben Raum."
       ],
       [
         "Was kostet es?",
@@ -161,9 +161,9 @@
     "f_msg": "Was ist in Ihrem Team gerade los, und was möchten Sie verändern?",
     "f_formats_label": "Interesse an",
     "f_formats": [
-      "Trainingsprogramm",
-      "Workshop",
-      "Coaching",
+      "KI-Trainingsprogramm",
+      "Teamtraining",
+      "Executive Coaching",
       "Angst vor KI",
       "Noch offen"
     ],

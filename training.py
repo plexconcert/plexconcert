@@ -608,7 +608,7 @@ def llms() -> str:
 
 > A four-week training program for companies by PlexConcert (Andreas): 21 lessons of 10 to 15 minutes, one per working day, on focus and calm first and then on using AI the right way. Learners sign in with generated usernames such as jade-falcon-42, so the app stores no names or email addresses. Status: in preparation; the app is designed but not built yet, and first companies can start as a pilot. Price on request.
 
-This file describes the training program in detail. The whole site, with the workshop and coaching for leaders: {site}llms.txt.
+This file describes the training program in detail. The whole site, with team training and executive coaching: {site}llms.txt.
 
 ## Facts
 
@@ -639,7 +639,7 @@ This file describes the training program in detail. The whole site, with the wor
 
 - The program page: {langs}
 - [Demo, learner side]({site}training/learner/) and [demo, HR side]({site}training/hr/), sample data only
-- [PlexConcert]({site}): workshop, coaching for leaders and this program; request form
+- [PlexConcert]({site}): team training, executive coaching and this AI training program; request form
 - [Contact channels and privacy]({site}privacy/)
 """
 

@@ -11,12 +11,12 @@
   },
   "home": {
     "title": "PlexConcert: treinamento em IA para equipes, dez minutos por dia",
-    "desc": "Um programa de treinamento de quatro semanas para empresas: 21 lições curtas, primeiro foco e calma, depois o uso certo da IA. Nenhum nome é guardado. Além disso, um workshop para equipes e coaching para líderes. Pilotos sob consulta.",
+    "desc": "Treinamento de equipes, coaching executivo e um programa de treinamento em IA de quatro semanas para empresas: 21 lições curtas, primeiro foco e calma, depois o uso certo da IA. Nenhum nome é guardado. Pilotos sob consulta.",
     "nav": [
       "Treinamento",
       "Lições",
       "Demo",
-      "Workshop e coaching",
+      "Equipes e coaching",
       "Contato"
     ],
     "kicker": "Treinamento em IA para equipes",
@@ -51,7 +51,7 @@
         ""
       ]
     ],
-    "training_kicker": "Programa de treinamento · em preparação",
+    "training_kicker": "Programa de treinamento em IA · em preparação",
     "training_h2": "Anda sozinho.<br>Não conhece nomes.",
     "training_sub": "Cada pessoa entra com um nome de usuário gerado, como jade-falcon-42, então o app nunca fica sabendo o nome dela.",
     "training_rows": [
@@ -75,15 +75,15 @@
     "training_more": "Como o programa funciona",
     "learn_h2": "O que a sua equipe aprende.",
     "learn_sub": "Primeiro foco, porque usar bem a IA começa pela atenção. Regras e responsabilidade ocupam duas lições. O resto é prática com trabalho de verdade.",
-    "offer_h2": "Em torno do programa.<br>Com a sua equipe na sala.",
-    "offer_sub": "Opcional: um começo ao vivo para a equipe e apoio para as pessoas que lideram a mudança.",
+    "offer_h2": "Treinamento de equipes e coaching executivo.<br>Com o programa ou sozinhos.",
+    "offer_sub": "Ao vivo, com a sua equipe na sala ou online, e individual para as pessoas que lideram a mudança.",
     "offer": [
       [
-        "Workshop para equipes",
+        "Treinamento de equipes",
         "“Calmos e curiosos na mudança”, de 60 a 90 minutos para até 12 pessoas. Um bom começo para o programa, ou sozinho, para equipes diante de novas ferramentas, novos planos e IA."
       ],
       [
-        "Coaching para líderes",
+        "Coaching executivo",
         "Individual, para as pessoas que carregam a pressão. Mais foco, decisões mais calmas, a cabeça clara antes das conversas difíceis. Num ritmo que cabe numa agenda cheia."
       ]
     ],
@@ -99,7 +99,7 @@
       ],
       [
         "Começamos",
-        "Com o programa como piloto, um workshop ou coaching. Depois você tem o que o RH precisa."
+        "Com o programa de treinamento em IA como piloto, um treinamento de equipe ou coaching executivo. Depois você tem o que o RH precisa."
       ]
     ],
     "said": "Menos ruído na cabeça,<br>mais espaço para o trabalho.",
@@ -109,10 +109,10 @@
       "O preço depende do tamanho da sua equipe e dos formatos que você escolher. Eu passo o valor depois da nossa conversa.",
       "Você recebe uma fatura em nome da sua empresa.",
       "O programa de treinamento começa como piloto: pergunte o que já é possível.",
-      "Workshop e coaching online ou presencial, em inglês ou alemão."
+      "Treinamento de equipes e coaching executivo online ou presencial, em inglês ou alemão."
     ],
     "about_h2": "Por trás da PlexConcert",
-    "about_p": "A PlexConcert é a atuação de Andreas para empresas. Sou coach e hipnotista. O programa de treinamento une os dois lados do meu trabalho: atenção calma e o uso da IA com a cabeça clara. Também trabalho diretamente com equipes e líderes, online e presencialmente.",
+    "about_p": "A PlexConcert é a atuação de Andreas para empresas. Sou coach e hipnotista. O programa de treinamento une os dois lados do meu trabalho: atenção calma e o uso da IA com a cabeça clara. Também dou treinamento de equipes e coaching executivo diretamente, online e presencialmente.",
     "q_h2": "Boas perguntas.",
     "faq": [
       [
@@ -133,7 +133,7 @@
       ],
       [
         "Quantas pessoas podem participar?",
-        "O programa de treinamento é feito para uma equipe inteira, de poucas pessoas a uma empresa toda. O workshop funciona melhor com até 12 pessoas por grupo."
+        "O programa de treinamento em IA é feito para uma equipe inteira, de poucas pessoas a uma empresa toda. O treinamento de equipes funciona melhor com até 12 pessoas por grupo."
       ],
       [
         "Isso é terapia?",
@@ -145,7 +145,7 @@
       ],
       [
         "Funciona online?",
-        "Sim. O programa funciona no navegador. O workshop e o coaching acontecem ao vivo, tanto online quanto na mesma sala."
+        "Sim. O programa de treinamento em IA funciona no navegador. O treinamento de equipes e o coaching executivo acontecem ao vivo, tanto online quanto na mesma sala."
       ],
       [
         "Quanto custa?",
@@ -161,9 +161,9 @@
     "f_msg": "O que está acontecendo na sua equipe e o que você gostaria de mudar?",
     "f_formats_label": "Interesse em",
     "f_formats": [
-      "Programa de treinamento",
-      "Workshop",
-      "Coaching",
+      "Programa de treinamento em IA",
+      "Treinamento de equipes",
+      "Coaching executivo",
       "Ansiedade com IA",
       "Ainda não sei"
     ],

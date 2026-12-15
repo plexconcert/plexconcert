@@ -3,12 +3,12 @@
 
     python3 build.py
 
-PlexConcert is the owner's professional page: a team workshop, coaching for leaders and the four-week training
+PlexConcert is the owner's professional page: team training, executive coaching and the four-week AI training
 program, for companies. Same style as andreas.com.py (its company page's CSS is assets/base.css, its fonts are
 assets/fonts/), and the hero keeps the original PlexConcert animation unchanged (assets/js/plex-animation.js,
 copied byte for byte from ~/Desktop/dev/website, the old site).
 
-Owner's choices: offer = workshop, coaching for leaders, training program (no retreats); the old site's numbers
+Owner's choices: offer = team training, executive coaching, AI training program (no retreats; renamed 2026-12-15); the old site's numbers
 and testimonials were not real and are gone, so nothing here claims results, clients or certifications; the
 training program lives only here (andreas.com.py links to it); five languages, en de es fr pt, each in its own
 folder (/, /de/, /es/, /fr/, /pt/), with a language menu on every page. es, fr and pt have no native review yet.
@@ -56,12 +56,10 @@ ADDR = {sym(k, lang): address(k, lang) for k in KINDS for lang in LANGS}
 ADDR.update({"training-llms.txt": "training/llms.txt", "llms.txt": "llms.txt", "site.css": "site.css",
              "favicon.svg": "favicon.svg"})
 
-# the mark: a few connected dots, one glowing, as in the animation
-MARK = ('<svg class="pc-mark" viewBox="0 0 32 32" aria-hidden="true"><g stroke="#64748b" stroke-width="1.2" opacity=".8">'
-        '<path d="M6 22L13 9L24 12L26 24L6 22M13 9L17 18L24 12M17 18L26 24M17 18L6 22"/></g>'
-        '<circle cx="6" cy="22" r="2.2" fill="#64748b"/><circle cx="13" cy="9" r="2.2" fill="#64748b"/>'
-        '<circle cx="24" cy="12" r="2.2" fill="#64748b"/><circle cx="26" cy="24" r="2.2" fill="#64748b"/>'
-        '<circle cx="17" cy="18" r="6" fill="#f6861f" opacity=".25"/><circle cx="17" cy="18" r="3" fill="#f6861f"/></svg>')
+# the mark: the PC logo, shared with PlebCoach (andreas.com.py), copied to assets/pc-logo.svg
+_LOGO = (HERE / "assets" / "pc-logo.svg").read_text(encoding="utf-8")
+MARK = (_LOGO.replace("\n", "").replace('xmlns="http://www.w3.org/2000/svg" ', 'class="pc-mark" ')
+        .replace('role="img" aria-label="PlebCoach logo"', 'aria-hidden="true"'))
 FAVICON = MARK.replace('class="pc-mark" ', 'xmlns="http://www.w3.org/2000/svg" ')
 
 CSS = """
@@ -311,7 +309,7 @@ def llms() -> str:
     langs = ", ".join(f"[{HOME[c]['menu_name']}]({SITE}{'' if c == 'en' else c + '/'})" for c in LANGS)
     return f"""# PlexConcert
 
-> PlexConcert is the company practice of Andreas, coach and hypnotist. Its focus is an AI training program for teams: four weeks, 21 lessons of 10 to 15 minutes a day, focus and calm first, then using AI the right way; learners sign in with generated usernames, so no names are stored. The program is in preparation and starts as a pilot. Around it: a team workshop "Calm and curious in change" (60 to 90 minutes, up to 12 people) and one-to-one coaching for leaders, online or in person, in English or German. Price on request after a short call.
+> PlexConcert is the company practice of Andreas, coach and hypnotist. It offers three things: team training, executive coaching and an AI training program for teams. The AI training program: four weeks, 21 lessons of 10 to 15 minutes a day, focus and calm first, then using AI the right way; learners sign in with generated usernames, so no names are stored. The program is in preparation and starts as a pilot. Team training "Calm and curious in change" (60 to 90 minutes, up to 12 people) and one-to-one executive coaching work with the program or on their own, online or in person, in English or German. Price on request after a short call.
 
 ## Offer
 

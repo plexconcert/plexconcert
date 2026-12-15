@@ -11,12 +11,12 @@
   },
   "home": {
     "title": "PlexConcert: formación en IA para equipos, diez minutos al día",
-    "desc": "Un programa de formación de cuatro semanas para empresas: 21 lecciones breves, primero concentración y calma, después el uso correcto de la IA. No se guardan nombres. Además, un taller para equipos y coaching para líderes. Pilotos a petición.",
+    "desc": "Formación de equipos, coaching ejecutivo y un programa de formación en IA de cuatro semanas para empresas: 21 lecciones breves, primero concentración y calma, después el uso correcto de la IA. No se guardan nombres. Pilotos a petición.",
     "nav": [
       "Formación",
       "Lecciones",
       "Demo",
-      "Taller y coaching",
+      "Equipos y coaching",
       "Contacto"
     ],
     "kicker": "Formación en IA para equipos",
@@ -51,7 +51,7 @@
         ""
       ]
     ],
-    "training_kicker": "Programa de formación · en preparación",
+    "training_kicker": "Programa de formación en IA · en preparación",
     "training_h2": "Funciona solo.<br>No conoce nombres.",
     "training_sub": "Cada persona entra con un nombre de usuario generado, como jade-falcon-42, así la app nunca conoce su nombre.",
     "training_rows": [
@@ -75,15 +75,15 @@
     "training_more": "Cómo funciona el programa",
     "learn_h2": "Lo que aprende su equipo.",
     "learn_sub": "Primero la concentración, porque usar bien la IA empieza por la atención. Las normas y la responsabilidad ocupan dos lecciones. El resto es práctica con trabajo real.",
-    "offer_h2": "Alrededor del programa.<br>Con su equipo en la sala.",
-    "offer_sub": "Opcional: un inicio en vivo para el equipo y apoyo para quienes dirigen el cambio.",
+    "offer_h2": "Formación de equipos y coaching ejecutivo.<br>Con el programa o por separado.",
+    "offer_sub": "En vivo, con su equipo en la sala u online, y uno a uno para quienes dirigen el cambio.",
     "offer": [
       [
-        "Taller para equipos",
+        "Formación de equipos",
         "«Calma y curiosidad ante el cambio», de 60 a 90 minutos para hasta 12 personas. Un buen inicio para el programa, o por sí solo para equipos que enfrentan nuevas herramientas, nuevos planes e IA."
       ],
       [
-        "Coaching para líderes",
+        "Coaching ejecutivo",
         "Uno a uno, para quienes cargan con la presión. Más foco, decisiones más tranquilas, la cabeza despejada antes de las conversaciones difíciles. A un ritmo que cabe en una agenda llena."
       ]
     ],
@@ -99,7 +99,7 @@
       ],
       [
         "Empezamos",
-        "Con el programa como piloto, un taller o coaching. Después tiene lo que necesita Recursos Humanos."
+        "Con el programa de formación en IA como piloto, una formación de equipo o coaching ejecutivo. Después tiene lo que necesita Recursos Humanos."
       ]
     ],
     "said": "Menos ruido en la cabeza,<br>más espacio para el trabajo.",
@@ -109,10 +109,10 @@
       "El precio depende del tamaño de su equipo y de los formatos que elija. Se lo indico después de nuestra llamada.",
       "Recibe una factura para su empresa.",
       "El programa de formación empieza como piloto: pregúnteme qué ya es posible.",
-      "Taller y coaching online o presencial, en inglés o alemán."
+      "Formación de equipos y coaching ejecutivo online o presencial, en inglés o alemán."
     ],
     "about_h2": "Detrás de PlexConcert",
-    "about_p": "PlexConcert es la práctica para empresas de Andreas, coach e hipnotizador. El programa de formación une los dos lados de mi trabajo: atención tranquila y uso de la IA con la cabeza despejada. También trabajo directamente con equipos y líderes, online y en persona.",
+    "about_p": "PlexConcert es la práctica para empresas de Andreas, coach e hipnotizador. El programa de formación une los dos lados de mi trabajo: atención tranquila y uso de la IA con la cabeza despejada. También doy formación de equipos y coaching ejecutivo directamente, online y en persona.",
     "q_h2": "Buenas preguntas.",
     "faq": [
       [
@@ -133,7 +133,7 @@
       ],
       [
         "¿Cuántas personas pueden participar?",
-        "El programa de formación está hecho para todo un equipo, desde unas pocas personas hasta toda la empresa. El taller funciona mejor con hasta 12 personas por grupo."
+        "El programa de formación en IA está hecho para todo un equipo, desde unas pocas personas hasta toda la empresa. La formación de equipos funciona mejor con hasta 12 personas por grupo."
       ],
       [
         "¿Es terapia?",
@@ -145,7 +145,7 @@
       ],
       [
         "¿Funciona online?",
-        "Sí. El programa funciona en el navegador. El taller y el coaching funcionan en vivo online igual que en la misma sala."
+        "Sí. El programa de formación en IA funciona en el navegador. La formación de equipos y el coaching ejecutivo funcionan en vivo online igual que en la misma sala."
       ],
       [
         "¿Cuánto cuesta?",
@@ -161,9 +161,9 @@
     "f_msg": "¿Qué está pasando en su equipo y qué le gustaría cambiar?",
     "f_formats_label": "Le interesa",
     "f_formats": [
-      "Programa de formación",
-      "Taller",
-      "Coaching",
+      "Programa de formación en IA",
+      "Formación de equipos",
+      "Coaching ejecutivo",
       "Ansiedad ante la IA",
       "Todavía no sé"
     ],

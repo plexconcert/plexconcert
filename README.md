@@ -1,6 +1,6 @@
 # PlexConcert v2
 
-The owner's professional site, www.plexconcert.com: a team workshop, coaching for leaders and the
+The owner's professional site, www.plexconcert.com: team training, executive coaching and the AI
 four-week training program, for companies. Same style as andreas.com.py; the hero keeps the original
 PlexConcert animation (`assets/js/plex-animation.js`, unchanged from `~/Desktop/dev/website`, the old site).
 
@@ -25,7 +25,7 @@ Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `tr
 
 ## Decisions (owner, 2026-12-15)
 
-- Offer: workshop, coaching for leaders, training program. No retreats.
+- Offer: team training, executive coaching, AI training program (renamed from workshop / coaching for leaders, 2026-12-15). No retreats.
 - The old site's numbers (200+ teams, 96 %, 85 % rebook) and testimonials were not real: dropped. Nothing here
   claims results, client numbers or certifications.
 - The training program lives only here; andreas.com.py's company page links to it.

@@ -11,12 +11,12 @@
   },
   "home": {
     "title": "PlexConcert: AI training for teams, ten minutes a day",
-    "desc": "A four-week training program for companies: 21 short lessons, focus and calm first, then using AI the right way. No names stored. Plus a team workshop and coaching for leaders. Pilots on request.",
+    "desc": "Team training, executive coaching and a four-week AI training program for companies: 21 short lessons, focus and calm first, then using AI the right way. No names stored. Pilots on request.",
     "nav": [
       "Training",
       "Lessons",
       "Demo",
-      "Workshop & coaching",
+      "Team training & coaching",
       "Contact"
     ],
     "kicker": "AI training for teams",
@@ -51,7 +51,7 @@
         ""
       ]
     ],
-    "training_kicker": "Training program · in preparation",
+    "training_kicker": "AI training program · in preparation",
     "training_h2": "Runs by itself.<br>Knows no names.",
     "training_sub": "Everyone signs in with a generated username such as jade-falcon-42, so the app never learns their name.",
     "training_rows": [
@@ -75,15 +75,15 @@
     "training_more": "How the program works",
     "learn_h2": "What your team learns.",
     "learn_sub": "Focus first, because using AI well starts with attention. Rules and responsibility take two lessons. The rest is practice with real work.",
-    "offer_h2": "Around the program.<br>With your team in the room.",
-    "offer_sub": "Optional: a live start for the team, and support for the people who lead the change.",
+    "offer_h2": "Team training and executive coaching.<br>With the program or on their own.",
+    "offer_sub": "Live, with your team in the room or online, and one to one for the people who lead the change.",
     "offer": [
       [
-        "Team workshop",
+        "Team training",
         "“Calm and curious in change”, 60 to 90 minutes for up to 12 people. A good start for the program, or on its own for teams facing new tools, new plans and AI."
       ],
       [
-        "Coaching for leaders",
+        "Executive coaching",
         "One to one, for the people who carry the pressure. Sharper focus, calmer decisions, a clear head before the hard conversations. At a pace that fits a full calendar."
       ]
     ],
@@ -99,7 +99,7 @@
       ],
       [
         "We start",
-        "With the program as a pilot, a workshop or coaching. Afterwards you have what HR needs."
+        "With the AI training program as a pilot, a team training or executive coaching. Afterwards you have what HR needs."
       ]
     ],
     "said": "Less noise in the head,<br>more room for the work.",
@@ -109,10 +109,10 @@
       "The price depends on the size of your team and the formats you choose. I quote it after our call.",
       "You receive an invoice for your company.",
       "The training program starts as a pilot: ask me what is already possible.",
-      "Workshop and coaching online or in person, in English or German."
+      "Team training and executive coaching online or in person, in English or German."
     ],
     "about_h2": "Behind PlexConcert",
-    "about_p": "PlexConcert is the company practice of Andreas, coach and hypnotist. The training program brings both sides of my work together: calm attention, and using AI with a clear head. I also work with teams and leaders directly, online and in person.",
+    "about_p": "PlexConcert is the company practice of Andreas, coach and hypnotist. The training program brings both sides of my work together: calm attention, and using AI with a clear head. I also give team training and executive coaching directly, online and in person.",
     "q_h2": "Good questions.",
     "faq": [
       [
@@ -133,7 +133,7 @@
       ],
       [
         "How many people can take part?",
-        "The training program is made for a whole team, from a few people to a whole company. The workshop works best with up to 12 people per group."
+        "The AI training program is made for a whole team, from a few people to a whole company. Team training works best with up to 12 people per group."
       ],
       [
         "Is this therapy?",
@@ -145,7 +145,7 @@
       ],
       [
         "Does it work online?",
-        "Yes. The program runs in the browser. Workshop and coaching run live online as well as in the same room."
+        "Yes. The AI training program runs in the browser. Team training and executive coaching run live online as well as in the same room."
       ],
       [
         "What does it cost?",
@@ -161,9 +161,9 @@
     "f_msg": "What is going on in your team, and what would you like to change?",
     "f_formats_label": "Interested in",
     "f_formats": [
-      "Training program",
-      "Workshop",
-      "Coaching",
+      "AI training program",
+      "Team training",
+      "Executive coaching",
       "AI anxiety",
       "Not sure yet"
     ],

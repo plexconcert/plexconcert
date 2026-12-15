@@ -11,12 +11,12 @@
   },
   "home": {
     "title": "PlexConcert: la formation IA pour les équipes, dix minutes par jour",
-    "desc": "Un programme de formation de quatre semaines pour les entreprises : 21 courtes leçons, d'abord la concentration et le calme, puis le bon usage de l'IA. Aucun nom stocké. En plus, un atelier d'équipe et du coaching pour dirigeants. Pilotes sur demande.",
+    "desc": "Formation d'équipe, coaching de dirigeants et un programme de formation à l'IA de quatre semaines pour les entreprises : 21 courtes leçons, d'abord la concentration et le calme, puis le bon usage de l'IA. Aucun nom stocké. Pilotes sur demande.",
     "nav": [
       "Formation",
       "Leçons",
       "Démo",
-      "Atelier et coaching",
+      "Équipes et coaching",
       "Contact"
     ],
     "kicker": "Formation IA pour les équipes",
@@ -51,7 +51,7 @@
         ""
       ]
     ],
-    "training_kicker": "Programme de formation · en préparation",
+    "training_kicker": "Programme de formation à l'IA · en préparation",
     "training_h2": "Fonctionne seul.<br>Ne connaît aucun nom.",
     "training_sub": "Chacun se connecte avec un nom d'utilisateur généré, comme jade-falcon-42. L'application ne connaît donc jamais son nom.",
     "training_rows": [
@@ -75,15 +75,15 @@
     "training_more": "Comment fonctionne le programme",
     "learn_h2": "Ce que votre équipe apprend.",
     "learn_sub": "D'abord la concentration, car bien utiliser l'IA commence par l'attention. Les règles et la responsabilité occupent deux leçons. Le reste, c'est de la pratique avec du vrai travail.",
-    "offer_h2": "Autour du programme.<br>Avec votre équipe dans la salle.",
-    "offer_sub": "En option : un lancement en direct pour l'équipe, et un accompagnement pour ceux qui mènent le changement.",
+    "offer_h2": "Formation d'équipe et coaching de dirigeants.<br>Avec le programme ou seuls.",
+    "offer_sub": "En direct, avec votre équipe dans la salle ou en ligne, et en individuel pour ceux qui mènent le changement.",
     "offer": [
       [
-        "Atelier d'équipe",
+        "Formation d'équipe",
         "« Calme et curieux face au changement », 60 à 90 minutes pour jusqu'à 12 personnes. Un bon lancement pour le programme, ou seul pour les équipes face à de nouveaux outils, de nouveaux projets et à l'IA."
       ],
       [
-        "Coaching pour dirigeants",
+        "Coaching de dirigeants",
         "En individuel, pour ceux qui portent la pression. Une concentration plus nette, des décisions plus calmes, la tête claire avant les conversations difficiles. À un rythme qui convient à un agenda chargé."
       ]
     ],
@@ -99,7 +99,7 @@
       ],
       [
         "Nous commençons",
-        "Avec le programme en pilote, un atelier ou du coaching. Ensuite, vous avez ce dont les RH ont besoin."
+        "Avec le programme de formation à l'IA en pilote, une formation d'équipe ou du coaching de dirigeants. Ensuite, vous avez ce dont les RH ont besoin."
       ]
     ],
     "said": "Moins de bruit dans la tête,<br>plus de place pour le travail.",
@@ -109,10 +109,10 @@
       "Le prix dépend de la taille de votre équipe et des formats choisis. Je vous le communique après notre appel.",
       "Vous recevez une facture au nom de votre entreprise.",
       "Le programme de formation démarre en pilote : demandez-moi ce qui est déjà possible.",
-      "Atelier et coaching en ligne ou en présentiel, en anglais ou en allemand."
+      "Formation d'équipe et coaching de dirigeants en ligne ou en présentiel, en anglais ou en allemand."
     ],
     "about_h2": "Derrière PlexConcert",
-    "about_p": "PlexConcert est l'activité d'Andreas dédiée aux entreprises. Je suis coach et hypnotiseur. Le programme de formation réunit les deux côtés de mon travail : l'attention calme, et l'usage de l'IA avec la tête claire. Je travaille aussi directement avec des équipes et des dirigeants, en ligne et en présentiel.",
+    "about_p": "PlexConcert est l'activité d'Andreas dédiée aux entreprises. Je suis coach et hypnotiseur. Le programme de formation réunit les deux côtés de mon travail : l'attention calme, et l'usage de l'IA avec la tête claire. Je propose aussi directement la formation d'équipe et le coaching de dirigeants, en ligne et en présentiel.",
     "q_h2": "Bonnes questions.",
     "faq": [
       [
@@ -133,7 +133,7 @@
       ],
       [
         "Combien de personnes peuvent participer ?",
-        "Le programme de formation est conçu pour toute une équipe, de quelques personnes à une entreprise entière. L'atelier fonctionne le mieux avec jusqu'à 12 personnes par groupe."
+        "Le programme de formation à l'IA est conçu pour toute une équipe, de quelques personnes à une entreprise entière. La formation d'équipe fonctionne le mieux avec jusqu'à 12 personnes par groupe."
       ],
       [
         "Est-ce une thérapie ?",
@@ -145,7 +145,7 @@
       ],
       [
         "Est-ce que cela fonctionne en ligne ?",
-        "Oui. Le programme fonctionne dans le navigateur. L'atelier et le coaching se déroulent en direct en ligne aussi bien que dans la même pièce."
+        "Oui. Le programme de formation à l'IA fonctionne dans le navigateur. La formation d'équipe et le coaching de dirigeants se déroulent en direct en ligne aussi bien que dans la même pièce."
       ],
       [
         "Combien cela coûte-t-il ?",
@@ -161,9 +161,9 @@
     "f_msg": "Que se passe-t-il dans votre équipe, et qu'aimeriez-vous changer ?",
     "f_formats_label": "Intéressé par",
     "f_formats": [
-      "Programme de formation",
-      "Atelier",
-      "Coaching",
+      "Programme de formation à l'IA",
+      "Formation d'équipe",
+      "Coaching de dirigeants",
       "Peur de l'IA",
       "Pas encore sûr"
     ],
