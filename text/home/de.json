@@ -12,26 +12,65 @@
   "home": {
     "title": "PlexConcert: KI-Training für Teams, zehn Minuten am Tag",
     "desc": "Ein vierwöchiges Trainingsprogramm für Unternehmen: 21 kurze Lektionen, zuerst Fokus und Ruhe, dann der richtige Umgang mit KI. Es werden keine Namen gespeichert. Dazu ein Team-Workshop und Coaching für Führungskräfte. Pilotprojekte auf Anfrage.",
-    "nav": ["Training", "Lektionen", "Demo", "Workshop & Coaching", "Kontakt"],
+    "nav": [
+      "Training",
+      "Lektionen",
+      "Demo",
+      "Workshop & Coaching",
+      "Kontakt"
+    ],
     "kicker": "KI-Training für Teams",
     "h1": "Der richtige Umgang mit KI.<br><b>Zehn Minuten am Tag.</b>",
     "sub": "Ein vierwöchiges Trainingsprogramm für Ihr ganzes Team. 21 kurze Lektionen: zuerst Fokus und Ruhe, dann KI Schritt für Schritt, bis sie zum Arbeitsalltag gehört. Die App muss nie wissen, wer Ihre Mitarbeitenden sind.",
     "cta1": "Pilotprojekt anfragen",
     "cta2": "Demo ausprobieren",
     "facts": [
-      ["Lektionen", "21", "je 10 bis 15 Minuten"],
-      ["Dauer", "Etwa 4 Wochen", "eine Lektion pro Arbeitstag"],
-      ["Anmeldung", "Generierter Benutzername", "kein Name, keine E-Mail-Adresse"],
-      ["Stand", "In Vorbereitung", "Pilotprojekte auf Anfrage"],
-      ["Preis", "Auf Anfrage", ""]
+      [
+        "Lektionen",
+        "21",
+        "je 10 bis 15 Minuten"
+      ],
+      [
+        "Dauer",
+        "Etwa 4 Wochen",
+        "eine Lektion pro Arbeitstag"
+      ],
+      [
+        "Anmeldung",
+        "Generierter Benutzername",
+        "kein Name, keine E-Mail-Adresse"
+      ],
+      [
+        "Stand",
+        "In Vorbereitung",
+        "Pilotprojekte auf Anfrage"
+      ],
+      [
+        "Preis",
+        "Auf Anfrage",
+        ""
+      ]
     ],
     "training_kicker": "Trainingsprogramm · in Vorbereitung",
     "training_h2": "Läuft von selbst.<br>Kennt keine Namen.",
     "training_sub": "Alle melden sich mit einem generierten Benutzernamen wie jade-falcon-42 an, deshalb erfährt die App nie ihren Namen.",
     "training_rows": [
-      ["Ihre Leute", "Zehn bis fünfzehn Minuten, wann es ihnen passt. Wer einen Tag verpasst, holt ihn nach, und ein Eintrag im eigenen Kalender erinnert jeden Morgen daran."],
-      ["Ihre Personalabteilung", "Sie teilt einen Anmeldelink oder gibt vorbereitete Benutzernamen aus. Danach läuft alles von selbst: Fortschritt jederzeit, ein Abschlussbericht und ein Zertifikat für jede Person."],
-      ["Deren Privatsphäre", "Die App speichert keine Namen und keine E-Mail-Adressen. Die Personalabteilung sieht den Fortschritt pro Benutzername; Antworten nur in einem ausführlichen Bericht, und jeder solche Bericht wird protokolliert."]
+      [
+        "Angst vor KI",
+        "Viele machen sich Sorgen wegen KI: ersetzt zu werden, Fehler zu machen, den Anschluss zu verlieren. Das Programm nimmt das ernst. Es beginnt mit Ruhe und Fokus und zeigt dann klar, was KI kann und was nicht. So kann sich jede Person selbst ein Urteil bilden."
+      ],
+      [
+        "Ihre Leute",
+        "Zehn bis fünfzehn Minuten, wann es ihnen passt. Wer einen Tag verpasst, holt ihn nach, und ein Eintrag im eigenen Kalender erinnert jeden Morgen daran."
+      ],
+      [
+        "Ihre Personalabteilung",
+        "Sie teilt einen Anmeldelink oder gibt vorbereitete Benutzernamen aus. Danach läuft alles von selbst: Fortschritt jederzeit, ein Abschlussbericht und ein Zertifikat für jede Person."
+      ],
+      [
+        "Deren Privatsphäre",
+        "Die App speichert keine Namen und keine E-Mail-Adressen. Die Personalabteilung sieht den Fortschritt pro Benutzername; Antworten nur in einem ausführlichen Bericht, und jeder solche Bericht wird protokolliert."
+      ]
     ],
     "training_more": "So funktioniert das Programm",
     "learn_h2": "Was Ihr Team lernt.",
@@ -39,31 +78,79 @@
     "offer_h2": "Rund um das Programm.<br>Mit Ihrem Team im Raum.",
     "offer_sub": "Optional: ein Live-Start für das Team und Begleitung für die, die den Wandel führen.",
     "offer": [
-      ["Team-Workshop", "„Ruhig und neugierig im Wandel“, 60 bis 90 Minuten für bis zu 12 Personen. Ein guter Start für das Programm, oder für sich allein für Teams, auf die neue Werkzeuge, neue Pläne und KI zukommen."],
-      ["Coaching für Führungskräfte", "Eins zu eins, für die, die den Druck tragen. Klarerer Fokus, ruhigere Entscheidungen, ein freier Kopf vor schwierigen Gesprächen. In einem Tempo, das in einen vollen Kalender passt."]
+      [
+        "Team-Workshop",
+        "„Ruhig und neugierig im Wandel“, 60 bis 90 Minuten für bis zu 12 Personen. Ein guter Start für das Programm, oder für sich allein für Teams, auf die neue Werkzeuge, neue Pläne und KI zukommen."
+      ],
+      [
+        "Coaching für Führungskräfte",
+        "Eins zu eins, für die, die den Druck tragen. Klarerer Fokus, ruhigere Entscheidungen, ein freier Kopf vor schwierigen Gesprächen. In einem Tempo, das in einen vollen Kalender passt."
+      ]
     ],
     "how_h2": "Wie wir anfangen.",
     "steps": [
-      ["Fragen", "Schreiben Sie mir ein paar Zeilen: Ihr Team, seine Größe und was Sie sich vom Training wünschen."],
-      ["Ein kurzes Gespräch", "Dreißig Minuten, um zu sehen, ob es passt. Wenn nicht, sage ich es Ihnen. Wenn ja, bekommen Sie ein schriftliches Angebot mit Umfang, Terminen und Preis."],
-      ["Wir starten", "Mit dem Programm als Pilot, einem Workshop oder Coaching. Danach haben Sie, was die Personalabteilung braucht."]
+      [
+        "Fragen",
+        "Schreiben Sie mir ein paar Zeilen: Ihr Team, seine Größe und was Sie sich vom Training wünschen."
+      ],
+      [
+        "Ein kurzes Gespräch",
+        "Dreißig Minuten, um zu sehen, ob es passt. Wenn nicht, sage ich es Ihnen. Wenn ja, bekommen Sie ein schriftliches Angebot mit Umfang, Terminen und Preis."
+      ],
+      [
+        "Wir starten",
+        "Mit dem Programm als Pilot, einem Workshop oder Coaching. Danach haben Sie, was die Personalabteilung braucht."
+      ]
     ],
     "said": "Weniger Lärm im Kopf,<br>mehr Raum für die Arbeit.",
     "price_kicker": "Preis",
     "amount": "Auf Anfrage",
-    "incl": ["Der Preis hängt von der Größe Ihres Teams und den gewählten Formaten ab. Ich nenne ihn nach unserem Gespräch.", "Sie erhalten eine Rechnung für Ihr Unternehmen.", "Das Trainingsprogramm startet als Pilot: Fragen Sie mich, was schon möglich ist.", "Workshop und Coaching online oder vor Ort, auf Deutsch oder Englisch."],
+    "incl": [
+      "Der Preis hängt von der Größe Ihres Teams und den gewählten Formaten ab. Ich nenne ihn nach unserem Gespräch.",
+      "Sie erhalten eine Rechnung für Ihr Unternehmen.",
+      "Das Trainingsprogramm startet als Pilot: Fragen Sie mich, was schon möglich ist.",
+      "Workshop und Coaching online oder vor Ort, auf Deutsch oder Englisch."
+    ],
     "about_h2": "Hinter PlexConcert",
     "about_p": "PlexConcert ist das Angebot von Andreas für Unternehmen. Ich bin Coach und Hypnotiseur. Das Trainingsprogramm verbindet beide Seiten meiner Arbeit: ruhige Aufmerksamkeit und einen Umgang mit KI mit klarem Kopf. Ich arbeite auch direkt mit Teams und Führungskräften, online und vor Ort.",
     "q_h2": "Gute Fragen.",
     "faq": [
-      ["Ist das Trainingsprogramm fertig?", "Es ist in Vorbereitung: Der Kursplan und das Design sind fertig, die App wird gerade gebaut. Die ersten Unternehmen können als Pilotprojekt starten. Die Demos zeigen, wie es funktionieren wird."],
-      ["Was sieht die Personalabteilung im Trainingsprogramm?", "Den Fortschritt pro Benutzername und am Ende einen Bericht und die Zertifikate, prüfbar über Benutzername und einen kurzen Prüfcode. Antworten nur in einem ausführlichen Bericht auf Anfrage, und das wissen alle vor dem Start."],
-      ["Warum Benutzernamen statt Namen?", "Damit die App so wenig wie möglich über Ihre Mitarbeitenden speichert. Nur die eigene Liste der Personalabteilung, falls sie eine führt, verbindet einen Benutzernamen mit einer Person."],
-      ["Wie viele können teilnehmen?", "Das Trainingsprogramm ist für ein ganzes Team gemacht, von wenigen Leuten bis zum ganzen Unternehmen. Der Workshop funktioniert am besten mit bis zu 12 Personen pro Gruppe."],
-      ["Ist das Therapie?", "Nein. Das ist Coaching und Training für das Arbeitsleben. Es ist keine medizinische oder psychotherapeutische Behandlung, und ich verspreche kein bestimmtes Ergebnis. Alles Medizinische bleibt bei einer Ärztin oder einem Arzt."],
-      ["Hypnose bei der Arbeit: Ist das sicher?", "Ja. Hypnose ist gebündelte Aufmerksamkeit, nichts Geheimnisvolles. Niemand schläft, alle hören alles und können jederzeit aufhören. Im Team macht jede Person nur so weit mit, wie sie möchte."],
-      ["Geht das online?", "Ja. Das Programm läuft im Browser. Workshop und Coaching laufen live online genauso wie im selben Raum."],
-      ["Was kostet es?", "Das hängt vom Format und der Größe Ihres Teams ab. Nach einem kurzen Gespräch bekommen Sie ein schriftliches Angebot mit festem Preis und eine Rechnung für Ihr Unternehmen."]
+      [
+        "Ist das Trainingsprogramm fertig?",
+        "Es ist in Vorbereitung: Der Kursplan und das Design sind fertig, die App wird gerade gebaut. Die ersten Unternehmen können als Pilotprojekt starten. Die Demos zeigen, wie es funktionieren wird."
+      ],
+      [
+        "Was sieht die Personalabteilung im Trainingsprogramm?",
+        "Den Fortschritt pro Benutzername und am Ende einen Bericht und die Zertifikate, prüfbar über Benutzername und einen kurzen Prüfcode. Antworten nur in einem ausführlichen Bericht auf Anfrage, und das wissen alle vor dem Start."
+      ],
+      [
+        "Warum Benutzernamen statt Namen?",
+        "Damit die App so wenig wie möglich über Ihre Mitarbeitenden speichert. Nur die eigene Liste der Personalabteilung, falls sie eine führt, verbindet einen Benutzernamen mit einer Person."
+      ],
+      [
+        "Unsere Leute haben Angst vor KI. Hilft das?",
+        "Genau dafür gibt es das Programm auch. Sorge engt die Aufmerksamkeit ein. Darum beginnt es mit Ruhe und Fokus und zeigt dann, was KI wirklich tut und wo sie scheitert. Zweifel sind in jeder Lektion willkommen. Ich verspreche kein bestimmtes Ergebnis, aber niemand wird gedrängt."
+      ],
+      [
+        "Wie viele können teilnehmen?",
+        "Das Trainingsprogramm ist für ein ganzes Team gemacht, von wenigen Leuten bis zum ganzen Unternehmen. Der Workshop funktioniert am besten mit bis zu 12 Personen pro Gruppe."
+      ],
+      [
+        "Ist das Therapie?",
+        "Nein. Das ist Coaching und Training für das Arbeitsleben. Es ist keine medizinische oder psychotherapeutische Behandlung, und ich verspreche kein bestimmtes Ergebnis. Alles Medizinische bleibt bei einer Ärztin oder einem Arzt."
+      ],
+      [
+        "Hypnose bei der Arbeit: Ist das sicher?",
+        "Ja. Hypnose ist gebündelte Aufmerksamkeit, nichts Geheimnisvolles. Niemand schläft, alle hören alles und können jederzeit aufhören. Im Team macht jede Person nur so weit mit, wie sie möchte."
+      ],
+      [
+        "Geht das online?",
+        "Ja. Das Programm läuft im Browser. Workshop und Coaching laufen live online genauso wie im selben Raum."
+      ],
+      [
+        "Was kostet es?",
+        "Das hängt vom Format und der Größe Ihres Teams ab. Nach einem kurzen Gespräch bekommen Sie ein schriftliches Angebot mit festem Preis und eine Rechnung für Ihr Unternehmen."
+      ]
     ],
     "c_h2": "Gespräch anfragen.",
     "c_sub": "Erzählen Sie mir von Ihrem Team. Ich sage Ihnen ehrlich, ob ich helfen kann.",
@@ -73,7 +160,13 @@
     "f_reach": "E-Mail oder Telefon",
     "f_msg": "Was ist in Ihrem Team gerade los, und was möchten Sie verändern?",
     "f_formats_label": "Interesse an",
-    "f_formats": ["Trainingsprogramm", "Workshop", "Coaching", "Noch offen"],
+    "f_formats": [
+      "Trainingsprogramm",
+      "Workshop",
+      "Coaching",
+      "Angst vor KI",
+      "Noch offen"
+    ],
     "f_send": "Anfrage senden",
     "f_hint": "Ein paar Worte genügen. Dieses Formular wird per E-Mail verschickt und ist nicht verschlüsselt. Für mehr Privatsphäre nutzen Sie Signal oder WhatsApp.",
     "f_missing": "Bitte geben Sie an, wie ich Sie erreiche, und schreiben Sie Ihre Nachricht.",
@@ -93,9 +186,27 @@
     "pros": "Vorteile",
     "cons": "Nachteile",
     "channels": [
-      ["Signal", "am privatesten", "Nachrichten und Anrufe sind standardmäßig Ende-zu-Ende-verschlüsselt. Signal speichert fast keine Daten darüber, wer wem schreibt. Die App ist Open Source und wird von einer gemeinnützigen Stiftung betrieben.", "Sie brauchen die App und eine Telefonnummer; die Nummer können Sie hinter einem Benutzernamen verbergen. Weniger Menschen nutzen sie.", "Über Signal schreiben"],
-      ["WhatsApp", "am schnellsten", "Die Inhalte der Nachrichten sind Ende-zu-Ende-verschlüsselt. Fast alle haben es schon.", "Es gehört zu Meta. Meta sieht Ihre Telefonnummer, Ihre Kontakte, wenn Sie sie teilen, und wann und wie oft Sie schreiben. Chat-Backups sind nur verschlüsselt, wenn Sie das einschalten.", "Über WhatsApp schreiben"],
-      ["E-Mail und das Kontaktformular", "", "Keine App nötig; alle können es nutzen.", "Nicht Ende-zu-Ende-verschlüsselt. Ihre Nachricht läuft über den Formulardienst und die E-Mail-Anbieter und bleibt in einem Postfach.", "Zum Formular"]
+      [
+        "Signal",
+        "am privatesten",
+        "Nachrichten und Anrufe sind standardmäßig Ende-zu-Ende-verschlüsselt. Signal speichert fast keine Daten darüber, wer wem schreibt. Die App ist Open Source und wird von einer gemeinnützigen Stiftung betrieben.",
+        "Sie brauchen die App und eine Telefonnummer; die Nummer können Sie hinter einem Benutzernamen verbergen. Weniger Menschen nutzen sie.",
+        "Über Signal schreiben"
+      ],
+      [
+        "WhatsApp",
+        "am schnellsten",
+        "Die Inhalte der Nachrichten sind Ende-zu-Ende-verschlüsselt. Fast alle haben es schon.",
+        "Es gehört zu Meta. Meta sieht Ihre Telefonnummer, Ihre Kontakte, wenn Sie sie teilen, und wann und wie oft Sie schreiben. Chat-Backups sind nur verschlüsselt, wenn Sie das einschalten.",
+        "Über WhatsApp schreiben"
+      ],
+      [
+        "E-Mail und das Kontaktformular",
+        "",
+        "Keine App nötig; alle können es nutzen.",
+        "Nicht Ende-zu-Ende-verschlüsselt. Ihre Nachricht läuft über den Formulardienst und die E-Mail-Anbieter und bleibt in einem Postfach.",
+        "Zum Formular"
+      ]
     ],
     "site_h2": "Diese Website",
     "site_p": "Kein Tracking, keine Analyse, keine Cookies. Schriften und Bilder kommen von dieser Website selbst; nichts wird von anderen Servern geladen. Ihr Browser merkt sich nur die Sprache, die Sie gewählt haben. Die Website liegt bei GitHub Pages (GitHub, ein Teil von Microsoft); wie bei jedem Webhoster sehen dessen Server Ihre IP-Adresse, wenn Sie die Seite besuchen. Die Demos des Trainingsprogramms laufen vollständig in Ihrem Browser und senden nichts.",

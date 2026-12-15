@@ -12,20 +12,65 @@
   "home": {
     "title": "PlexConcert: la formation IA pour les équipes, dix minutes par jour",
     "desc": "Un programme de formation de quatre semaines pour les entreprises : 21 courtes leçons, d'abord la concentration et le calme, puis le bon usage de l'IA. Aucun nom stocké. En plus, un atelier d'équipe et du coaching pour dirigeants. Pilotes sur demande.",
-    "nav": ["Formation", "Leçons", "Démo", "Atelier et coaching", "Contact"],
+    "nav": [
+      "Formation",
+      "Leçons",
+      "Démo",
+      "Atelier et coaching",
+      "Contact"
+    ],
     "kicker": "Formation IA pour les équipes",
     "h1": "Le bon usage de l'IA.<br><b>Dix minutes par jour.</b>",
     "sub": "Un programme de formation de quatre semaines pour toute votre équipe. 21 courtes leçons : d'abord la concentration et le calme, puis l'IA pas à pas, jusqu'à ce qu'elle fasse partie du travail quotidien. L'application n'a jamais besoin de savoir qui sont vos collaborateurs.",
     "cta1": "Demander un pilote",
     "cta2": "Essayer la démo",
-    "facts": [["Leçons", "21", "10 à 15 minutes chacune"], ["Durée", "Environ 4 semaines", "une leçon par jour ouvré"], ["Connexion", "Nom d'utilisateur généré", "ni nom, ni adresse e-mail"], ["Statut", "En préparation", "pilotes sur demande"], ["Prix", "Sur demande", ""]],
+    "facts": [
+      [
+        "Leçons",
+        "21",
+        "10 à 15 minutes chacune"
+      ],
+      [
+        "Durée",
+        "Environ 4 semaines",
+        "une leçon par jour ouvré"
+      ],
+      [
+        "Connexion",
+        "Nom d'utilisateur généré",
+        "ni nom, ni adresse e-mail"
+      ],
+      [
+        "Statut",
+        "En préparation",
+        "pilotes sur demande"
+      ],
+      [
+        "Prix",
+        "Sur demande",
+        ""
+      ]
+    ],
     "training_kicker": "Programme de formation · en préparation",
     "training_h2": "Fonctionne seul.<br>Ne connaît aucun nom.",
     "training_sub": "Chacun se connecte avec un nom d'utilisateur généré, comme jade-falcon-42. L'application ne connaît donc jamais son nom.",
     "training_rows": [
-      ["Vos collaborateurs", "Dix à quinze minutes, au moment qui leur convient. Qui manque un jour peut rattraper, et une entrée dans son propre calendrier le lui rappelle chaque matin."],
-      ["Vos RH", "Les RH publient un lien d'inscription ou distribuent des noms d'utilisateur préparés. Ensuite, tout fonctionne seul : la progression à tout moment, un rapport final et un certificat pour chaque personne."],
-      ["Leur vie privée", "L'application ne stocke ni noms ni adresses e-mail. Les RH voient la progression par nom d'utilisateur. Les réponses n'apparaissent que dans un rapport détaillé, et chaque rapport de ce type est enregistré."]
+      [
+        "Peur de l'IA",
+        "Beaucoup de gens s'inquiètent de l'IA : être remplacés, se tromper, être dépassés. Le programme prend cela au sérieux. Il commence par le calme et la concentration, puis montre clairement ce que l'IA peut faire et ce qu'elle ne peut pas faire. Chacun peut ainsi se faire son propre avis."
+      ],
+      [
+        "Vos collaborateurs",
+        "Dix à quinze minutes, au moment qui leur convient. Qui manque un jour peut rattraper, et une entrée dans son propre calendrier le lui rappelle chaque matin."
+      ],
+      [
+        "Vos RH",
+        "Les RH publient un lien d'inscription ou distribuent des noms d'utilisateur préparés. Ensuite, tout fonctionne seul : la progression à tout moment, un rapport final et un certificat pour chaque personne."
+      ],
+      [
+        "Leur vie privée",
+        "L'application ne stocke ni noms ni adresses e-mail. Les RH voient la progression par nom d'utilisateur. Les réponses n'apparaissent que dans un rapport détaillé, et chaque rapport de ce type est enregistré."
+      ]
     ],
     "training_more": "Comment fonctionne le programme",
     "learn_h2": "Ce que votre équipe apprend.",
@@ -33,31 +78,79 @@
     "offer_h2": "Autour du programme.<br>Avec votre équipe dans la salle.",
     "offer_sub": "En option : un lancement en direct pour l'équipe, et un accompagnement pour ceux qui mènent le changement.",
     "offer": [
-      ["Atelier d'équipe", "« Calme et curieux face au changement », 60 à 90 minutes pour jusqu'à 12 personnes. Un bon lancement pour le programme, ou seul pour les équipes face à de nouveaux outils, de nouveaux projets et à l'IA."],
-      ["Coaching pour dirigeants", "En individuel, pour ceux qui portent la pression. Une concentration plus nette, des décisions plus calmes, la tête claire avant les conversations difficiles. À un rythme qui convient à un agenda chargé."]
+      [
+        "Atelier d'équipe",
+        "« Calme et curieux face au changement », 60 à 90 minutes pour jusqu'à 12 personnes. Un bon lancement pour le programme, ou seul pour les équipes face à de nouveaux outils, de nouveaux projets et à l'IA."
+      ],
+      [
+        "Coaching pour dirigeants",
+        "En individuel, pour ceux qui portent la pression. Une concentration plus nette, des décisions plus calmes, la tête claire avant les conversations difficiles. À un rythme qui convient à un agenda chargé."
+      ]
     ],
     "how_h2": "Comment nous commençons.",
     "steps": [
-      ["Demander", "Écrivez-moi quelques lignes : votre équipe, sa taille, et ce que vous attendez de la formation."],
-      ["Un court appel", "Trente minutes pour voir si cela convient. Si ce n'est pas le cas, je vous le dis. Si c'est le cas, vous recevez une proposition écrite avec le périmètre, les dates et le prix."],
-      ["Nous commençons", "Avec le programme en pilote, un atelier ou du coaching. Ensuite, vous avez ce dont les RH ont besoin."]
+      [
+        "Demander",
+        "Écrivez-moi quelques lignes : votre équipe, sa taille, et ce que vous attendez de la formation."
+      ],
+      [
+        "Un court appel",
+        "Trente minutes pour voir si cela convient. Si ce n'est pas le cas, je vous le dis. Si c'est le cas, vous recevez une proposition écrite avec le périmètre, les dates et le prix."
+      ],
+      [
+        "Nous commençons",
+        "Avec le programme en pilote, un atelier ou du coaching. Ensuite, vous avez ce dont les RH ont besoin."
+      ]
     ],
     "said": "Moins de bruit dans la tête,<br>plus de place pour le travail.",
     "price_kicker": "Prix",
     "amount": "Sur demande",
-    "incl": ["Le prix dépend de la taille de votre équipe et des formats choisis. Je vous le communique après notre appel.", "Vous recevez une facture au nom de votre entreprise.", "Le programme de formation démarre en pilote : demandez-moi ce qui est déjà possible.", "Atelier et coaching en ligne ou en présentiel, en anglais ou en allemand."],
+    "incl": [
+      "Le prix dépend de la taille de votre équipe et des formats choisis. Je vous le communique après notre appel.",
+      "Vous recevez une facture au nom de votre entreprise.",
+      "Le programme de formation démarre en pilote : demandez-moi ce qui est déjà possible.",
+      "Atelier et coaching en ligne ou en présentiel, en anglais ou en allemand."
+    ],
     "about_h2": "Derrière PlexConcert",
     "about_p": "PlexConcert est l'activité d'Andreas dédiée aux entreprises. Je suis coach et hypnotiseur. Le programme de formation réunit les deux côtés de mon travail : l'attention calme, et l'usage de l'IA avec la tête claire. Je travaille aussi directement avec des équipes et des dirigeants, en ligne et en présentiel.",
     "q_h2": "Bonnes questions.",
     "faq": [
-      ["Le programme de formation est-il prêt ?", "Il est en préparation : le plan du cours et la conception sont terminés, et l'application est en cours de développement. Les premières entreprises peuvent commencer par un pilote. Les démos montrent le fonctionnement prévu."],
-      ["Que voient les RH dans le programme de formation ?", "La progression de chaque nom d'utilisateur, et à la fin un rapport et des certificats, vérifiés par nom d'utilisateur et code de vérification court. Les réponses, seulement dans un rapport détaillé sur demande, et les participants le savent avant de commencer."],
-      ["Pourquoi des noms d'utilisateur plutôt que des noms ?", "Pour que l'application contienne le moins possible sur vos collaborateurs. Seule la liste des RH, si elles en tiennent une, relie un nom d'utilisateur à une personne."],
-      ["Combien de personnes peuvent participer ?", "Le programme de formation est conçu pour toute une équipe, de quelques personnes à une entreprise entière. L'atelier fonctionne le mieux avec jusqu'à 12 personnes par groupe."],
-      ["Est-ce une thérapie ?", "Non. Il s'agit de coaching et de formation pour la vie professionnelle. Ce n'est pas un traitement médical ou psychothérapeutique, et je ne promets aucun résultat particulier. Tout ce qui est médical reste l'affaire d'un médecin."],
-      ["L'hypnose au travail : est-ce sûr ?", "Oui. L'hypnose est une attention concentrée, rien de plus mystérieux. Personne ne dort, chacun entend tout et peut arrêter à tout moment. En équipe, chaque personne participe seulement dans la mesure où elle le souhaite."],
-      ["Est-ce que cela fonctionne en ligne ?", "Oui. Le programme fonctionne dans le navigateur. L'atelier et le coaching se déroulent en direct en ligne aussi bien que dans la même pièce."],
-      ["Combien cela coûte-t-il ?", "Cela dépend du format et de la taille de votre équipe. Après un court appel, vous recevez une proposition écrite avec un prix fixe et une facture au nom de votre entreprise."]
+      [
+        "Le programme de formation est-il prêt ?",
+        "Il est en préparation : le plan du cours et la conception sont terminés, et l'application est en cours de développement. Les premières entreprises peuvent commencer par un pilote. Les démos montrent le fonctionnement prévu."
+      ],
+      [
+        "Que voient les RH dans le programme de formation ?",
+        "La progression de chaque nom d'utilisateur, et à la fin un rapport et des certificats, vérifiés par nom d'utilisateur et code de vérification court. Les réponses, seulement dans un rapport détaillé sur demande, et les participants le savent avant de commencer."
+      ],
+      [
+        "Pourquoi des noms d'utilisateur plutôt que des noms ?",
+        "Pour que l'application contienne le moins possible sur vos collaborateurs. Seule la liste des RH, si elles en tiennent une, relie un nom d'utilisateur à une personne."
+      ],
+      [
+        "Nos équipes ont peur de l'IA. Est-ce que cela aide ?",
+        "C'est l'une des raisons d'être du programme. L'inquiétude rétrécit l'attention. Il commence donc par le calme et la concentration, puis montre ce que l'IA fait vraiment et où elle échoue. Les doutes sont bienvenus dans chaque leçon. Je ne promets aucun résultat précis, mais personne n'est poussé."
+      ],
+      [
+        "Combien de personnes peuvent participer ?",
+        "Le programme de formation est conçu pour toute une équipe, de quelques personnes à une entreprise entière. L'atelier fonctionne le mieux avec jusqu'à 12 personnes par groupe."
+      ],
+      [
+        "Est-ce une thérapie ?",
+        "Non. Il s'agit de coaching et de formation pour la vie professionnelle. Ce n'est pas un traitement médical ou psychothérapeutique, et je ne promets aucun résultat particulier. Tout ce qui est médical reste l'affaire d'un médecin."
+      ],
+      [
+        "L'hypnose au travail : est-ce sûr ?",
+        "Oui. L'hypnose est une attention concentrée, rien de plus mystérieux. Personne ne dort, chacun entend tout et peut arrêter à tout moment. En équipe, chaque personne participe seulement dans la mesure où elle le souhaite."
+      ],
+      [
+        "Est-ce que cela fonctionne en ligne ?",
+        "Oui. Le programme fonctionne dans le navigateur. L'atelier et le coaching se déroulent en direct en ligne aussi bien que dans la même pièce."
+      ],
+      [
+        "Combien cela coûte-t-il ?",
+        "Cela dépend du format et de la taille de votre équipe. Après un court appel, vous recevez une proposition écrite avec un prix fixe et une facture au nom de votre entreprise."
+      ]
     ],
     "c_h2": "Demander un appel.",
     "c_sub": "Parlez-moi de votre équipe. Je vous dirai honnêtement si je peux vous aider.",
@@ -67,7 +160,13 @@
     "f_reach": "E-mail ou téléphone",
     "f_msg": "Que se passe-t-il dans votre équipe, et qu'aimeriez-vous changer ?",
     "f_formats_label": "Intéressé par",
-    "f_formats": ["Programme de formation", "Atelier", "Coaching", "Pas encore sûr"],
+    "f_formats": [
+      "Programme de formation",
+      "Atelier",
+      "Coaching",
+      "Peur de l'IA",
+      "Pas encore sûr"
+    ],
     "f_send": "Envoyer la demande",
     "f_hint": "Quelques mots suffisent. Ce formulaire est envoyé par e-mail et n'est pas chiffré. Pour plus de confidentialité, utilisez plutôt Signal ou WhatsApp.",
     "f_missing": "Indiquez comment vous joindre et votre message.",
@@ -87,9 +186,27 @@
     "pros": "Avantages",
     "cons": "Inconvénients",
     "channels": [
-      ["Signal", "le plus confidentiel", "Les messages et les appels sont chiffrés de bout en bout par défaut. Signal ne conserve presque aucune donnée sur qui écrit à qui. Il est open source et géré par une fondation à but non lucratif.", "Il faut l'application et un numéro de téléphone. Vous pouvez masquer le numéro derrière un nom d'utilisateur. Moins de gens l'utilisent.", "Écrire sur Signal"],
-      ["WhatsApp", "le plus rapide", "Le contenu des messages est chiffré de bout en bout. Presque tout le monde l'a déjà.", "Il appartient à Meta, qui voit votre numéro de téléphone, vos contacts si vous les partagez, et quand et à quelle fréquence vous écrivez. Les sauvegardes des discussions ne sont chiffrées que si vous activez cette option.", "Écrire sur WhatsApp"],
-      ["E-mail et formulaire de contact", "", "Aucune application nécessaire. Tout le monde peut l'utiliser.", "Pas de chiffrement de bout en bout. Votre message passe par le service du formulaire et les fournisseurs de messagerie, puis reste dans une boîte de réception.", "Aller au formulaire"]
+      [
+        "Signal",
+        "le plus confidentiel",
+        "Les messages et les appels sont chiffrés de bout en bout par défaut. Signal ne conserve presque aucune donnée sur qui écrit à qui. Il est open source et géré par une fondation à but non lucratif.",
+        "Il faut l'application et un numéro de téléphone. Vous pouvez masquer le numéro derrière un nom d'utilisateur. Moins de gens l'utilisent.",
+        "Écrire sur Signal"
+      ],
+      [
+        "WhatsApp",
+        "le plus rapide",
+        "Le contenu des messages est chiffré de bout en bout. Presque tout le monde l'a déjà.",
+        "Il appartient à Meta, qui voit votre numéro de téléphone, vos contacts si vous les partagez, et quand et à quelle fréquence vous écrivez. Les sauvegardes des discussions ne sont chiffrées que si vous activez cette option.",
+        "Écrire sur WhatsApp"
+      ],
+      [
+        "E-mail et formulaire de contact",
+        "",
+        "Aucune application nécessaire. Tout le monde peut l'utiliser.",
+        "Pas de chiffrement de bout en bout. Votre message passe par le service du formulaire et les fournisseurs de messagerie, puis reste dans une boîte de réception.",
+        "Aller au formulaire"
+      ]
     ],
     "site_h2": "Ce site",
     "site_p": "Pas de suivi, pas d'outils d'analyse, pas de cookies. Les polices et les images viennent de ce site lui-même. Rien n'est chargé depuis d'autres serveurs. Votre navigateur retient seulement la langue choisie. Le site est hébergé sur GitHub Pages (GitHub, qui fait partie de Microsoft). Comme chez tout hébergeur web, ses serveurs voient votre adresse IP lors de votre visite. Les démos du programme de formation fonctionnent entièrement dans votre navigateur et n'envoient rien.",

@@ -56,6 +56,10 @@
     "training_sub": "Everyone signs in with a generated username such as jade-falcon-42, so the app never learns their name.",
     "training_rows": [
       [
+        "AI anxiety",
+        "Many people worry about AI: being replaced, making mistakes, falling behind. The program takes that seriously. It starts with calm and focus, then shows plainly what AI can and cannot do, so people can judge it for themselves."
+      ],
+      [
         "Your people",
         "Ten to fifteen minutes, whenever it suits them. Anyone who misses a day can catch up, and an entry in their own calendar reminds them each morning."
       ],
@@ -124,6 +128,10 @@
         "So the app holds as little about your people as possible. Only HR's own list, if HR keeps one, connects a username to a person."
       ],
       [
+        "Our people are anxious about AI. Does this help?",
+        "That is one reason the program exists. Worry narrows attention, so it starts with calm and focus, then shows what AI really does and where it fails. Doubts are welcome in every lesson. I promise no particular result, but nobody is pushed."
+      ],
+      [
         "How many people can take part?",
         "The training program is made for a whole team, from a few people to a whole company. The workshop works best with up to 12 people per group."
       ],
@@ -156,6 +164,7 @@
       "Training program",
       "Workshop",
       "Coaching",
+      "AI anxiety",
       "Not sure yet"
     ],
     "f_send": "Send request",

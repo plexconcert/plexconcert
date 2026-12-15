@@ -56,6 +56,10 @@
     "training_sub": "Cada pessoa entra com um nome de usuário gerado, como jade-falcon-42, então o app nunca fica sabendo o nome dela.",
     "training_rows": [
       [
+        "Ansiedade com IA",
+        "Muitas pessoas se preocupam com a IA: ser substituídas, errar, ficar para trás. O programa leva isso a sério. Começa com calma e foco e depois mostra com clareza o que a IA pode e não pode fazer, para que cada pessoa tire suas próprias conclusões."
+      ],
+      [
         "As suas pessoas",
         "De dez a quinze minutos, quando for melhor para elas. Quem perder um dia pode recuperar, e um evento na própria agenda lembra a pessoa toda manhã."
       ],
@@ -124,6 +128,10 @@
         "Para que o app guarde o mínimo possível sobre as suas pessoas. Só a lista do próprio RH, se o RH tiver uma, liga um nome de usuário a uma pessoa."
       ],
       [
+        "Nossa equipe tem ansiedade com a IA. Isso ajuda?",
+        "Esse é um dos motivos do programa. A preocupação estreita a atenção, por isso ele começa com calma e foco e depois mostra o que a IA realmente faz e onde falha. Dúvidas são bem-vindas em cada lição. Não prometo um resultado específico, mas ninguém é pressionado."
+      ],
+      [
         "Quantas pessoas podem participar?",
         "O programa de treinamento é feito para uma equipe inteira, de poucas pessoas a uma empresa toda. O workshop funciona melhor com até 12 pessoas por grupo."
       ],
@@ -156,6 +164,7 @@
       "Programa de treinamento",
       "Workshop",
       "Coaching",
+      "Ansiedade com IA",
       "Ainda não sei"
     ],
     "f_send": "Enviar pedido",
