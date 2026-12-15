@@ -90,8 +90,8 @@
     "how_h2": "Wie wir anfangen.",
     "steps": [
       [
-        "Fragen",
-        "Schreiben Sie mir ein paar Zeilen: Ihr Team, seine Größe und was Sie sich vom Training wünschen."
+        "Ihre Nachricht",
+        "Ein paar Zeilen genügen: Ihr Team, seine Größe und was Sie sich vom Training wünschen."
       ],
       [
         "Ein kurzes Gespräch",
@@ -108,7 +108,7 @@
     "incl": [
       "Der Preis hängt von der Größe Ihres Teams und den gewählten Formaten ab. Ich nenne ihn nach unserem Gespräch.",
       "Sie erhalten eine Rechnung für Ihr Unternehmen.",
-      "Das Trainingsprogramm startet als Pilot: Fragen Sie mich, was schon möglich ist.",
+      "Das Trainingsprogramm startet als Pilot. Sie können mich gern fragen, was schon möglich ist.",
       "Teamtraining und Executive Coaching online oder vor Ort, auf Deutsch oder Englisch."
     ],
     "about_h2": "Hinter PlexConcert",
@@ -152,8 +152,8 @@
         "Das hängt vom Format und der Größe Ihres Teams ab. Nach einem kurzen Gespräch bekommen Sie ein schriftliches Angebot mit festem Preis und eine Rechnung für Ihr Unternehmen."
       ]
     ],
-    "c_h2": "Gespräch anfragen.",
-    "c_sub": "Erzählen Sie mir von Ihrem Team. Ich sage Ihnen ehrlich, ob ich helfen kann.",
+    "c_h2": "Wenn Sie mögen, sprechen wir.",
+    "c_sub": "Sie können mir gern von Ihrem Team erzählen. Ich sage Ihnen ehrlich, ob ich helfen kann.",
     "f_company": "Unternehmen",
     "f_size": "Teamgröße",
     "f_name": "Ihr Name",
@@ -169,7 +169,7 @@
     ],
     "f_send": "Anfrage senden",
     "f_hint": "Ein paar Worte genügen. Dieses Formular wird per E-Mail verschickt und ist nicht verschlüsselt. Für mehr Privatsphäre nutzen Sie Signal oder WhatsApp.",
-    "f_missing": "Bitte geben Sie an, wie ich Sie erreiche, und schreiben Sie Ihre Nachricht.",
+    "f_missing": "Ihre Nachricht und ein Weg, Sie zu erreichen, fehlen noch.",
     "f_sending": "Wird gesendet…",
     "f_ok": "Danke. Ihre Anfrage ist unterwegs, und ich antworte persönlich.",
     "f_fail": "Das hat nicht geklappt. Ihr Text ist noch da: Bitte schicken Sie ihn über Signal oder WhatsApp.",
@@ -182,7 +182,7 @@
     "title": "PlexConcert: Kontaktwege und Datenschutz",
     "desc": "Wie Sie PlexConcert erreichen, was jeder Kontaktweg schützt und was nicht, und was diese Website speichert: nichts.",
     "h1": "Kontaktwege und Datenschutz.",
-    "sub": "Wie Sie mich erreichen können, was jeder Weg schützt und was nicht. Wählen Sie den, der zu Ihnen passt.",
+    "sub": "Wie Sie mich erreichen können, was jeder Weg schützt und was nicht. Sie können den nehmen, der zu Ihnen passt.",
     "pros": "Vorteile",
     "cons": "Nachteile",
     "channels": [

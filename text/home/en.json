@@ -3,7 +3,7 @@
   "menu_name": "English",
   "site": {
     "lang_label": "Language",
-    "cta": "Ask for a call",
+    "cta": "Let's talk",
     "privacy_link": "Contact channels and privacy",
     "llms_link": "For AI assistants",
     "signoff": "Calm in change. Clear at work.",
@@ -22,8 +22,8 @@
     "kicker": "AI training for teams · calm and confident",
     "h1": "Using AI the right way.<br><b>Ten minutes a day.</b>",
     "sub": "A four-week training program for your whole team. 21 short lessons: focus and calm first, then AI step by step, until it is part of everyday work. The app never needs to know who your employees are.",
-    "cta1": "Ask for a pilot",
-    "cta2": "Try the demo",
+    "cta1": "Pilot for your team",
+    "cta2": "To the demo",
     "facts": [
       [
         "Lessons",
@@ -90,8 +90,8 @@
     "how_h2": "How we start.",
     "steps": [
       [
-        "Ask",
-        "Write me a few lines: your team, its size, and what you want from the training."
+        "Your message",
+        "A few lines are enough: your team, its size, and what you would like from the training."
       ],
       [
         "A short call",
@@ -108,7 +108,7 @@
     "incl": [
       "The price depends on the size of your team and the formats you choose. I quote it after our call.",
       "You receive an invoice for your company.",
-      "The training program starts as a pilot: ask me what is already possible.",
+      "The training program starts as a pilot. You are welcome to ask what is already possible.",
       "Team training and executive coaching online or in person, in English or German."
     ],
     "about_h2": "Behind PlexConcert",
@@ -152,8 +152,8 @@
         "It depends on the format and the size of your team. After a short call you get a written proposal with a fixed price and an invoice for your company."
       ]
     ],
-    "c_h2": "Ask for a call.",
-    "c_sub": "Tell me about your team. I will tell you honestly whether I can help.",
+    "c_h2": "If you like, we can talk.",
+    "c_sub": "You are welcome to tell me about your team. I will tell you honestly whether I can help.",
     "f_company": "Company",
     "f_size": "Team size",
     "f_name": "Your name",
@@ -169,7 +169,7 @@
     ],
     "f_send": "Send request",
     "f_hint": "A few words are enough. This form is sent by email and is not encrypted. For privacy, use Signal or WhatsApp instead.",
-    "f_missing": "Please fill in how I can reach you and your message.",
+    "f_missing": "Your message and a way to reach you are still missing.",
     "f_sending": "Sending…",
     "f_ok": "Thank you. Your request is on its way, and I will answer personally.",
     "f_fail": "That did not work. Your text is still here: please send it by Signal or WhatsApp.",
@@ -182,7 +182,7 @@
     "title": "PlexConcert: contact channels and privacy",
     "desc": "How to reach PlexConcert, what each channel protects and what it does not, and what this website stores: nothing.",
     "h1": "Contact channels and privacy.",
-    "sub": "How you can reach me, what each way protects and what it does not. Pick the one that suits you.",
+    "sub": "How you can reach me, what each way protects and what it does not. You can use whichever suits you.",
     "pros": "Pros",
     "cons": "Cons",
     "channels": [

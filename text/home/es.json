@@ -90,8 +90,8 @@
     "how_h2": "Cómo empezamos.",
     "steps": [
       [
-        "Escríbame",
-        "Unas líneas: su equipo, su tamaño y qué espera de la formación."
+        "Su mensaje",
+        "Bastan unas líneas: su equipo, su tamaño y qué espera de la formación."
       ],
       [
         "Una llamada corta",
@@ -108,7 +108,7 @@
     "incl": [
       "El precio depende del tamaño de su equipo y de los formatos que elija. Se lo indico después de nuestra llamada.",
       "Recibe una factura para su empresa.",
-      "El programa de formación empieza como piloto: pregúnteme qué ya es posible.",
+      "El programa de formación empieza como piloto. Si lo desea, puede preguntarme qué es posible ya.",
       "Formación de equipos y coaching ejecutivo online o presencial, en inglés o alemán."
     ],
     "about_h2": "Detrás de PlexConcert",
@@ -152,8 +152,8 @@
         "Depende del formato y del tamaño de su equipo. Después de una llamada corta recibe una propuesta escrita con precio fijo y una factura para su empresa."
       ]
     ],
-    "c_h2": "Pedir una llamada.",
-    "c_sub": "Cuénteme sobre su equipo. Le digo con honestidad si puedo ayudar.",
+    "c_h2": "Si lo desea, hablamos.",
+    "c_sub": "Puede contarme sobre su equipo, si lo desea. Le digo con honestidad si puedo ayudar.",
     "f_company": "Empresa",
     "f_size": "Tamaño del equipo",
     "f_name": "Su nombre",
@@ -169,7 +169,7 @@
     ],
     "f_send": "Enviar solicitud",
     "f_hint": "Unas palabras alcanzan. Este formulario se envía por correo y no está cifrado. Para más privacidad, use Signal o WhatsApp.",
-    "f_missing": "Por favor indique cómo puedo contactarlo y escriba su mensaje.",
+    "f_missing": "Todavía faltan su mensaje y una forma de contactarlo.",
     "f_sending": "Enviando…",
     "f_ok": "Gracias. Su solicitud está en camino y le respondo personalmente.",
     "f_fail": "No funcionó. Su texto sigue aquí: por favor envíelo por Signal o WhatsApp.",
@@ -182,7 +182,7 @@
     "title": "PlexConcert: canales de contacto y privacidad",
     "desc": "Cómo contactar a PlexConcert, qué protege cada canal y qué no, y qué guarda este sitio web: nada.",
     "h1": "Canales de contacto y privacidad.",
-    "sub": "Cómo puede contactarme, qué protege cada vía y qué no. Elija la que le convenga.",
+    "sub": "Cómo puede contactarme, qué protege cada vía y qué no. Puede usar la que le convenga.",
     "pros": "Ventajas",
     "cons": "Desventajas",
     "channels": [

@@ -25,6 +25,9 @@ Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `tr
 
 ## Decisions (owner, 2026-12-15)
 
+- Wording: permissive, not imperative ("You can ...", "You are welcome to ..."); buttons name the thing ("Pilot for
+  your team"). Short working buttons in the demos and forms stay direct.
+
 - Offer: team training, executive coaching, AI training program (renamed from workshop / coaching for leaders, 2026-12-15). No retreats.
 - The old site's numbers (200+ teams, 96 %, 85 % rebook) and testimonials were not real: dropped. Nothing here
   claims results, client numbers or certifications.
@@ -32,7 +35,7 @@ Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `tr
 - Five languages: en, de, es, fr, pt (Brazilian Portuguese).
 
 - Logo (2026-12-15): four connected dots around one that glows, drawn by `mark()` in `build.py`; the glow breathes
-  on the home page. The owner tried a coin-like PC logo (kept in `assets/pc-logo.svg`) and dotted letters: not wanted.
+  on the home page. The owner tried a coin-like PC logo and dotted letters: not wanted.
 - The training app will be hosted in Switzerland (2026-12-15).
 
 ## Before going live

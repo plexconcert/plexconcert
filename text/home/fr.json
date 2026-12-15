@@ -90,8 +90,8 @@
     "how_h2": "Comment nous commençons.",
     "steps": [
       [
-        "Demander",
-        "Écrivez-moi quelques lignes : votre équipe, sa taille, et ce que vous attendez de la formation."
+        "Votre message",
+        "Quelques lignes suffisent : votre équipe, sa taille, et ce que vous attendez de la formation."
       ],
       [
         "Un court appel",
@@ -108,7 +108,7 @@
     "incl": [
       "Le prix dépend de la taille de votre équipe et des formats choisis. Je vous le communique après notre appel.",
       "Vous recevez une facture au nom de votre entreprise.",
-      "Le programme de formation démarre en pilote : demandez-moi ce qui est déjà possible.",
+      "Le programme de formation démarre en pilote. Vous pouvez volontiers me demander ce qui est déjà possible.",
       "Formation d'équipe et coaching de dirigeants en ligne ou en présentiel, en anglais ou en allemand."
     ],
     "about_h2": "Derrière PlexConcert",
@@ -152,8 +152,8 @@
         "Cela dépend du format et de la taille de votre équipe. Après un court appel, vous recevez une proposition écrite avec un prix fixe et une facture au nom de votre entreprise."
       ]
     ],
-    "c_h2": "Demander un appel.",
-    "c_sub": "Parlez-moi de votre équipe. Je vous dirai honnêtement si je peux vous aider.",
+    "c_h2": "Si vous le souhaitez, parlons-en.",
+    "c_sub": "Vous pouvez me parler de votre équipe, si vous le souhaitez. Je vous dirai honnêtement si je peux vous aider.",
     "f_company": "Entreprise",
     "f_size": "Taille de l'équipe",
     "f_name": "Votre nom",
@@ -169,7 +169,7 @@
     ],
     "f_send": "Envoyer la demande",
     "f_hint": "Quelques mots suffisent. Ce formulaire est envoyé par e-mail et n'est pas chiffré. Pour plus de confidentialité, utilisez plutôt Signal ou WhatsApp.",
-    "f_missing": "Indiquez comment vous joindre et votre message.",
+    "f_missing": "Il manque encore votre message et un moyen de vous joindre.",
     "f_sending": "Envoi…",
     "f_ok": "Merci. Votre demande est partie, et je vous répondrai personnellement.",
     "f_fail": "L'envoi n'a pas fonctionné. Votre texte est toujours là : envoyez-le par Signal ou WhatsApp.",
@@ -182,7 +182,7 @@
     "title": "PlexConcert: moyens de contact et confidentialité",
     "desc": "Comment joindre PlexConcert, ce que chaque moyen protège et ne protège pas, et ce que ce site stocke : rien.",
     "h1": "Moyens de contact et confidentialité.",
-    "sub": "Comment vous pouvez me joindre, ce que chaque moyen protège et ne protège pas. Choisissez celui qui vous convient.",
+    "sub": "Comment vous pouvez me joindre, ce que chaque moyen protège et ne protège pas. Vous pouvez prendre celui qui vous convient.",
     "pros": "Avantages",
     "cons": "Inconvénients",
     "channels": [

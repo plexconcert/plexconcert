@@ -57,7 +57,7 @@ ADDR.update({"training-llms.txt": "training/llms.txt", "llms.txt": "llms.txt", "
              "favicon.svg": "favicon.svg"})
 
 # the mark: four connected dots around one that glows, as in the animation. This is the site's first logo, which the
-# owner chose again on 2026-12-15 over a coin-like PC logo (assets/pc-logo.svg) and over dotted letters.
+# owner chose again on 2026-12-15 over a coin-like PC logo and over dotted letters.
 def mark(cls: str = "pc-mark") -> str:
     outer = [(10, 45), (24, 12), (50, 18), (55, 49)]
     ring = "M" + "L".join(f"{x} {y}" for x, y in outer) + "Z"

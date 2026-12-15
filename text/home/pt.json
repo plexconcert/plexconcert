@@ -3,7 +3,7 @@
   "menu_name": "Português",
   "site": {
     "lang_label": "Idioma",
-    "cta": "Peça uma conversa",
+    "cta": "Vamos conversar",
     "privacy_link": "Canais de contato e privacidade",
     "llms_link": "Para assistentes de IA",
     "signoff": "Calma na mudança. Clareza no trabalho.",
@@ -22,8 +22,8 @@
     "kicker": "Treinamento em IA para equipes · com calma e confiança",
     "h1": "O uso certo da IA.<br><b>Dez minutos por dia.</b>",
     "sub": "Um programa de treinamento de quatro semanas para a sua equipe toda. 21 lições curtas: primeiro foco e calma, depois a IA passo a passo, até fazer parte do trabalho do dia a dia. O app nunca precisa saber quem são os seus funcionários.",
-    "cta1": "Pergunte sobre um piloto",
-    "cta2": "Experimente a demo",
+    "cta1": "Piloto para a sua equipe",
+    "cta2": "Ver a demo",
     "facts": [
       [
         "Lições",
@@ -90,8 +90,8 @@
     "how_h2": "Como começamos.",
     "steps": [
       [
-        "Pergunte",
-        "Me escreva algumas linhas: a sua equipe, o tamanho dela e o que você espera do treinamento."
+        "A sua mensagem",
+        "Bastam algumas linhas: a sua equipe, o tamanho dela e o que você espera do treinamento."
       ],
       [
         "Uma conversa curta",
@@ -108,7 +108,7 @@
     "incl": [
       "O preço depende do tamanho da sua equipe e dos formatos que você escolher. Eu passo o valor depois da nossa conversa.",
       "Você recebe uma fatura em nome da sua empresa.",
-      "O programa de treinamento começa como piloto: pergunte o que já é possível.",
+      "O programa de treinamento começa como piloto. Se quiser, você pode perguntar o que já é possível.",
       "Treinamento de equipes e coaching executivo online ou presencial, em inglês ou alemão."
     ],
     "about_h2": "Por trás da PlexConcert",
@@ -152,8 +152,8 @@
         "Depende do formato e do tamanho da sua equipe. Depois de uma conversa curta, você recebe uma proposta por escrito com preço fixo e uma fatura em nome da sua empresa."
       ]
     ],
-    "c_h2": "Peça uma conversa.",
-    "c_sub": "Me conte sobre a sua equipe. Eu digo com sinceridade se posso ajudar.",
+    "c_h2": "Se quiser, podemos conversar.",
+    "c_sub": "Você pode me contar sobre a sua equipe, se quiser. Eu digo com sinceridade se posso ajudar.",
     "f_company": "Empresa",
     "f_size": "Tamanho da equipe",
     "f_name": "Seu nome",
@@ -169,7 +169,7 @@
     ],
     "f_send": "Enviar pedido",
     "f_hint": "Algumas palavras bastam. Este formulário é enviado por e-mail e não é criptografado. Para mais privacidade, use Signal ou WhatsApp.",
-    "f_missing": "Preencha como posso falar com você e a sua mensagem.",
+    "f_missing": "Ainda faltam a sua mensagem e uma forma de falar com você.",
     "f_sending": "Enviando…",
     "f_ok": "Obrigado. O seu pedido foi enviado, e eu vou responder pessoalmente.",
     "f_fail": "Não deu certo. O seu texto continua aqui: envie por Signal ou WhatsApp.",
@@ -182,7 +182,7 @@
     "title": "PlexConcert: canais de contato e privacidade",
     "desc": "Como falar com a PlexConcert, o que cada canal protege e o que não protege, e o que este site guarda: nada.",
     "h1": "Canais de contato e privacidade.",
-    "sub": "Como você pode falar comigo, o que cada canal protege e o que não protege. Escolha o que for melhor para você.",
+    "sub": "Como você pode falar comigo, o que cada canal protege e o que não protege. Você pode usar o que for melhor para você.",
     "pros": "Prós",
     "cons": "Contras",
     "channels": [
