@@ -10,24 +10,23 @@
     "signoff_by": "PlexConcert · Andreas"
   },
   "home": {
-    "title": "PlexConcert: ruhige und klare Teams bei der Arbeit",
-    "desc": "Workshops, Coaching für Führungskräfte und ein vierwöchiges Trainingsprogramm mit 10 bis 15 Minuten am Tag: zuerst Fokus und Ruhe, dann der richtige Umgang mit KI. Online oder vor Ort, Preis auf Anfrage.",
-    "nav": ["Angebot", "Training", "Ablauf", "Fragen", "Kontakt"],
-    "kicker": "Für Unternehmen und Teams",
-    "h1": "Und wenn Ihr Team zusammenkommt,<br><b>verändert sich etwas.</b>",
-    "sub": "Ruhig im Wandel, klar bei der Arbeit. Ein Live-Workshop, Coaching für die, die führen, und ein paar Minuten am Tag für alle: zuerst Fokus, dann der richtige Umgang mit KI.",
-    "cta2": "Zum Trainingsprogramm",
-    "facts": [["Workshop", "60 bis 90 Minuten", "bis zu 12 Personen"], ["Coaching", "Eins zu eins", "für Führungskräfte"], ["Training", "21 Lektionen", "10 bis 15 Minuten am Tag"], ["Wo", "Online oder vor Ort", ""], ["Preis", "Auf Anfrage", ""]],
-    "offer_h2": "Drei Formate.<br>Gebaut um Ihr Team.",
-    "offer_sub": "Wählen Sie eines oder verbinden Sie sie. Wir entscheiden gemeinsam im Gespräch.",
-    "offer": [
-      ["Team-Workshop", "„Ruhig und neugierig im Wandel“, 60 bis 90 Minuten für bis zu 12 Personen. Für Teams, auf die neue Werkzeuge, neue Pläne und KI zukommen. Wir schauen, was der Wandel mit der Aufmerksamkeit macht, und üben kurze Techniken, die das Team weiter nutzen kann."],
-      ["Coaching für Führungskräfte", "Eins zu eins, für die, die den Druck tragen. Klarerer Fokus, ruhigere Entscheidungen, ein freier Kopf vor schwierigen Gesprächen. In einem Tempo, das in einen vollen Kalender passt."],
-      ["Trainingsprogramm", "Vier Wochen, eine kurze Lektion pro Arbeitstag, für das ganze Team. Zuerst Fokus und Ruhe, dann ein guter, sicherer und verantwortungsvoller Umgang mit KI. So gebaut, dass es nie wissen muss, wer Ihre Mitarbeitenden sind."]
+    "title": "PlexConcert: KI-Training für Teams, zehn Minuten am Tag",
+    "desc": "Ein vierwöchiges Trainingsprogramm für Unternehmen: 21 kurze Lektionen, zuerst Fokus und Ruhe, dann der richtige Umgang mit KI. Es werden keine Namen gespeichert. Dazu ein Team-Workshop und Coaching für Führungskräfte. Pilotprojekte auf Anfrage.",
+    "nav": ["Training", "Lektionen", "Demo", "Workshop & Coaching", "Kontakt"],
+    "kicker": "KI-Training für Teams",
+    "h1": "Der richtige Umgang mit KI.<br><b>Zehn Minuten am Tag.</b>",
+    "sub": "Ein vierwöchiges Trainingsprogramm für Ihr ganzes Team. 21 kurze Lektionen: zuerst Fokus und Ruhe, dann KI Schritt für Schritt, bis sie zum Arbeitsalltag gehört. Die App muss nie wissen, wer Ihre Mitarbeitenden sind.",
+    "cta1": "Pilotprojekt anfragen",
+    "cta2": "Demo ausprobieren",
+    "facts": [
+      ["Lektionen", "21", "je 10 bis 15 Minuten"],
+      ["Dauer", "Etwa 4 Wochen", "eine Lektion pro Arbeitstag"],
+      ["Anmeldung", "Generierter Benutzername", "kein Name, keine E-Mail-Adresse"],
+      ["Stand", "In Vorbereitung", "Pilotprojekte auf Anfrage"],
+      ["Preis", "Auf Anfrage", ""]
     ],
-    "offer_more": "Mehr zum Programm",
     "training_kicker": "Trainingsprogramm · in Vorbereitung",
-    "training_h2": "Zehn Minuten am Tag.<br>Einundzwanzig Lektionen.",
+    "training_h2": "Läuft von selbst.<br>Kennt keine Namen.",
     "training_sub": "Alle melden sich mit einem generierten Benutzernamen wie jade-falcon-42 an, deshalb erfährt die App nie ihren Namen.",
     "training_rows": [
       ["Ihre Leute", "Zehn bis fünfzehn Minuten, wann es ihnen passt. Wer einen Tag verpasst, holt ihn nach, und ein Eintrag im eigenen Kalender erinnert jeden Morgen daran."],
@@ -35,27 +34,35 @@
       ["Deren Privatsphäre", "Die App speichert keine Namen und keine E-Mail-Adressen. Die Personalabteilung sieht den Fortschritt pro Benutzername; Antworten nur in einem ausführlichen Bericht, und jeder solche Bericht wird protokolliert."]
     ],
     "training_more": "So funktioniert das Programm",
-    "try_learner": "Demo für Teilnehmende",
-    "try_hr": "Demo für HR",
+    "learn_h2": "Was Ihr Team lernt.",
+    "learn_sub": "Zuerst Fokus, denn ein guter Umgang mit KI beginnt bei der Aufmerksamkeit. Regeln und Verantwortung nehmen zwei Lektionen ein. Der Rest ist Übung mit echter Arbeit.",
+    "offer_h2": "Rund um das Programm.<br>Mit Ihrem Team im Raum.",
+    "offer_sub": "Optional: ein Live-Start für das Team und Begleitung für die, die den Wandel führen.",
+    "offer": [
+      ["Team-Workshop", "„Ruhig und neugierig im Wandel“, 60 bis 90 Minuten für bis zu 12 Personen. Ein guter Start für das Programm, oder für sich allein für Teams, auf die neue Werkzeuge, neue Pläne und KI zukommen."],
+      ["Coaching für Führungskräfte", "Eins zu eins, für die, die den Druck tragen. Klarerer Fokus, ruhigere Entscheidungen, ein freier Kopf vor schwierigen Gesprächen. In einem Tempo, das in einen vollen Kalender passt."]
+    ],
     "how_h2": "Wie wir anfangen.",
     "steps": [
-      ["Fragen", "Schreiben Sie mir ein paar Zeilen: Ihr Team, was gerade los ist, welches Format Sie interessiert."],
+      ["Fragen", "Schreiben Sie mir ein paar Zeilen: Ihr Team, seine Größe und was Sie sich vom Training wünschen."],
       ["Ein kurzes Gespräch", "Dreißig Minuten, um zu sehen, ob es passt. Wenn nicht, sage ich es Ihnen. Wenn ja, bekommen Sie ein schriftliches Angebot mit Umfang, Terminen und Preis."],
-      ["Wir setzen es um", "Workshop, Coaching oder Programm. Danach haben Sie, was die Personalabteilung braucht."]
+      ["Wir starten", "Mit dem Programm als Pilot, einem Workshop oder Coaching. Danach haben Sie, was die Personalabteilung braucht."]
     ],
     "said": "Weniger Lärm im Kopf,<br>mehr Raum für die Arbeit.",
     "price_kicker": "Preis",
     "amount": "Auf Anfrage",
-    "incl": ["Der Preis hängt vom Format und der Größe Ihres Teams ab. Ich nenne ihn nach unserem Gespräch.", "Sie erhalten eine Rechnung für Ihr Unternehmen.", "Online oder vor Ort, auf Deutsch oder Englisch.", "Das Trainingsprogramm startet als Pilot: Fragen Sie mich, was schon möglich ist."],
+    "incl": ["Der Preis hängt von der Größe Ihres Teams und den gewählten Formaten ab. Ich nenne ihn nach unserem Gespräch.", "Sie erhalten eine Rechnung für Ihr Unternehmen.", "Das Trainingsprogramm startet als Pilot: Fragen Sie mich, was schon möglich ist.", "Workshop und Coaching online oder vor Ort, auf Deutsch oder Englisch."],
     "about_h2": "Hinter PlexConcert",
-    "about_p": "PlexConcert ist das Angebot von Andreas für Unternehmen. Ich bin Coach und Hypnotiseur und arbeite mit Teams und den Menschen, die sie führen, online und vor Ort.",
+    "about_p": "PlexConcert ist das Angebot von Andreas für Unternehmen. Ich bin Coach und Hypnotiseur. Das Trainingsprogramm verbindet beide Seiten meiner Arbeit: ruhige Aufmerksamkeit und einen Umgang mit KI mit klarem Kopf. Ich arbeite auch direkt mit Teams und Führungskräften, online und vor Ort.",
     "q_h2": "Gute Fragen.",
     "faq": [
+      ["Ist das Trainingsprogramm fertig?", "Es ist in Vorbereitung: Der Kursplan und das Design sind fertig, die App wird gerade gebaut. Die ersten Unternehmen können als Pilotprojekt starten. Die Demos zeigen, wie es funktionieren wird."],
+      ["Was sieht die Personalabteilung im Trainingsprogramm?", "Den Fortschritt pro Benutzername und am Ende einen Bericht und die Zertifikate, prüfbar über Benutzername und einen kurzen Prüfcode. Antworten nur in einem ausführlichen Bericht auf Anfrage, und das wissen alle vor dem Start."],
+      ["Warum Benutzernamen statt Namen?", "Damit die App so wenig wie möglich über Ihre Mitarbeitenden speichert. Nur die eigene Liste der Personalabteilung, falls sie eine führt, verbindet einen Benutzernamen mit einer Person."],
+      ["Wie viele können teilnehmen?", "Das Trainingsprogramm ist für ein ganzes Team gemacht, von wenigen Leuten bis zum ganzen Unternehmen. Der Workshop funktioniert am besten mit bis zu 12 Personen pro Gruppe."],
       ["Ist das Therapie?", "Nein. Das ist Coaching und Training für das Arbeitsleben. Es ist keine medizinische oder psychotherapeutische Behandlung, und ich verspreche kein bestimmtes Ergebnis. Alles Medizinische bleibt bei einer Ärztin oder einem Arzt."],
       ["Hypnose bei der Arbeit: Ist das sicher?", "Ja. Hypnose ist gebündelte Aufmerksamkeit, nichts Geheimnisvolles. Niemand schläft, alle hören alles und können jederzeit aufhören. Im Team macht jede Person nur so weit mit, wie sie möchte."],
-      ["Geht das online?", "Ja. Workshop und Coaching laufen live online genauso wie im selben Raum. Jede Person braucht einen ruhigen Ort und am besten Kopfhörer."],
-      ["Wie viele können teilnehmen?", "Der Workshop funktioniert am besten mit bis zu 12 Personen pro Gruppe. Das Trainingsprogramm ist für ein ganzes Team gemacht, von wenigen Leuten bis zum ganzen Unternehmen."],
-      ["Was sieht die Personalabteilung im Trainingsprogramm?", "Den Fortschritt pro Benutzername und am Ende einen Bericht und die Zertifikate. Antworten nur in einem ausführlichen Bericht auf Anfrage, und das wissen alle vor dem Start."],
+      ["Geht das online?", "Ja. Das Programm läuft im Browser. Workshop und Coaching laufen live online genauso wie im selben Raum."],
       ["Was kostet es?", "Das hängt vom Format und der Größe Ihres Teams ab. Nach einem kurzen Gespräch bekommen Sie ein schriftliches Angebot mit festem Preis und eine Rechnung für Ihr Unternehmen."]
     ],
     "c_h2": "Gespräch anfragen.",
@@ -66,7 +73,7 @@
     "f_reach": "E-Mail oder Telefon",
     "f_msg": "Was ist in Ihrem Team gerade los, und was möchten Sie verändern?",
     "f_formats_label": "Interesse an",
-    "f_formats": ["Workshop", "Coaching", "Trainingsprogramm", "Noch offen"],
+    "f_formats": ["Trainingsprogramm", "Workshop", "Coaching", "Noch offen"],
     "f_send": "Anfrage senden",
     "f_hint": "Ein paar Worte genügen. Dieses Formular wird per E-Mail verschickt und ist nicht verschlüsselt. Für mehr Privatsphäre nutzen Sie Signal oder WhatsApp.",
     "f_missing": "Bitte geben Sie an, wie ich Sie erreiche, und schreiben Sie Ihre Nachricht.",

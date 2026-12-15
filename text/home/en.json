@@ -10,53 +10,139 @@
     "signoff_by": "PlexConcert · Andreas"
   },
   "home": {
-    "title": "PlexConcert: calm and clear teams at work",
-    "desc": "Workshops, coaching for leaders and a four-week training program of 10 to 15 minutes a day: focus and calm first, then using AI the right way. Online or in person, price on request.",
-    "nav": ["Offer", "Training", "How we start", "Questions", "Contact"],
-    "kicker": "For companies and teams",
-    "h1": "And as your team comes together,<br><b>something shifts.</b>",
-    "sub": "Calm in change, clear at work. A live workshop, coaching for the people who lead, and a few minutes a day for everyone: focus first, then using AI the right way.",
-    "cta2": "See the training program",
-    "facts": [["Workshop", "60 to 90 minutes", "up to 12 people"], ["Coaching", "One to one", "for leaders"], ["Training", "21 lessons", "10 to 15 minutes a day"], ["Where", "Online or in person", ""], ["Price", "On request", ""]],
-    "offer_h2": "Three formats.<br>Built around your team.",
-    "offer_sub": "Pick one, or combine them. We decide together on the call.",
-    "offer": [
-      ["Team workshop", "“Calm and curious in change”, 60 to 90 minutes for up to 12 people. For teams facing new tools, new plans and AI. We look at what change does to attention, and practise short techniques the team can keep using."],
-      ["Coaching for leaders", "One to one, for the people who carry the pressure. Sharper focus, calmer decisions, a clear head before the hard conversations. At a pace that fits a full calendar."],
-      ["Training program", "Four weeks, one short lesson per working day, for the whole team. Focus and calm first, then using AI well, safely and responsibly. Built so that it never needs to know who your people are."]
+    "title": "PlexConcert: AI training for teams, ten minutes a day",
+    "desc": "A four-week training program for companies: 21 short lessons, focus and calm first, then using AI the right way. No names stored. Plus a team workshop and coaching for leaders. Pilots on request.",
+    "nav": [
+      "Training",
+      "Lessons",
+      "Demo",
+      "Workshop & coaching",
+      "Contact"
     ],
-    "offer_more": "More about the program",
+    "kicker": "AI training for teams",
+    "h1": "Using AI the right way.<br><b>Ten minutes a day.</b>",
+    "sub": "A four-week training program for your whole team. 21 short lessons: focus and calm first, then AI step by step, until it is part of everyday work. The app never needs to know who your people are.",
+    "cta1": "Ask for a pilot",
+    "cta2": "Try the demo",
+    "facts": [
+      [
+        "Lessons",
+        "21",
+        "10 to 15 minutes each"
+      ],
+      [
+        "Length",
+        "About 4 weeks",
+        "one lesson per working day"
+      ],
+      [
+        "Sign-in",
+        "Generated username",
+        "no name, no email address"
+      ],
+      [
+        "Status",
+        "In preparation",
+        "pilots on request"
+      ],
+      [
+        "Price",
+        "On request",
+        ""
+      ]
+    ],
     "training_kicker": "Training program · in preparation",
-    "training_h2": "Ten minutes a day.<br>Twenty-one lessons.",
+    "training_h2": "Runs by itself.<br>Knows no names.",
     "training_sub": "Everyone signs in with a generated username such as jade-falcon-42, so the app never learns their name.",
     "training_rows": [
-      ["Your people", "Ten to fifteen minutes, whenever it suits them. Anyone who misses a day can catch up, and an entry in their own calendar reminds them each morning."],
-      ["Your HR", "HR posts one sign-up link or hands out prepared usernames. After that it runs by itself: progress at any time, a final report and a certificate for each person."],
-      ["Their privacy", "The app stores no names or email addresses. HR sees progress by username; answers only appear in a detailed report, and every such report is logged."]
+      [
+        "Your people",
+        "Ten to fifteen minutes, whenever it suits them. Anyone who misses a day can catch up, and an entry in their own calendar reminds them each morning."
+      ],
+      [
+        "Your HR",
+        "HR posts one sign-up link or hands out prepared usernames. After that it runs by itself: progress at any time, a final report and a certificate for each person."
+      ],
+      [
+        "Their privacy",
+        "The app stores no names or email addresses. HR sees progress by username; answers only appear in a detailed report, and every such report is logged."
+      ]
     ],
     "training_more": "How the program works",
-    "try_learner": "Try it as a learner",
-    "try_hr": "Try it as HR",
+    "learn_h2": "What your team learns.",
+    "learn_sub": "Focus first, because using AI well starts with attention. Rules and responsibility take two lessons. The rest is practice with real work.",
+    "offer_h2": "Around the program.<br>With your team in the room.",
+    "offer_sub": "Optional: a live start for the team, and support for the people who lead the change.",
+    "offer": [
+      [
+        "Team workshop",
+        "“Calm and curious in change”, 60 to 90 minutes for up to 12 people. A good start for the program, or on its own for teams facing new tools, new plans and AI."
+      ],
+      [
+        "Coaching for leaders",
+        "One to one, for the people who carry the pressure. Sharper focus, calmer decisions, a clear head before the hard conversations. At a pace that fits a full calendar."
+      ]
+    ],
     "how_h2": "How we start.",
     "steps": [
-      ["Ask", "Write me a few lines: your team, what is going on, which format interests you."],
-      ["A short call", "Thirty minutes to see whether it fits. If it does not, I tell you. If it does, you get a written proposal with scope, dates and price."],
-      ["We run it", "Workshop, coaching or program. Afterwards you have what HR needs."]
+      [
+        "Ask",
+        "Write me a few lines: your team, its size, and what you want from the training."
+      ],
+      [
+        "A short call",
+        "Thirty minutes to see whether it fits. If it does not, I tell you. If it does, you get a written proposal with scope, dates and price."
+      ],
+      [
+        "We start",
+        "With the program as a pilot, a workshop or coaching. Afterwards you have what HR needs."
+      ]
     ],
     "said": "Less noise in the head,<br>more room for the work.",
     "price_kicker": "Price",
     "amount": "On request",
-    "incl": ["The price depends on the format and the size of your team. I quote it after our call.", "You receive an invoice for your company.", "Online or in person, in English or German.", "The training program starts as a pilot: ask me what is already possible."],
+    "incl": [
+      "The price depends on the size of your team and the formats you choose. I quote it after our call.",
+      "You receive an invoice for your company.",
+      "The training program starts as a pilot: ask me what is already possible.",
+      "Workshop and coaching online or in person, in English or German."
+    ],
     "about_h2": "Behind PlexConcert",
-    "about_p": "PlexConcert is the company practice of Andreas, coach and hypnotist. I work with teams and the people who lead them, online and in person.",
+    "about_p": "PlexConcert is the company practice of Andreas, coach and hypnotist. The training program brings both sides of my work together: calm attention, and using AI with a clear head. I also work with teams and leaders directly, online and in person.",
     "q_h2": "Good questions.",
     "faq": [
-      ["Is this therapy?", "No. This is coaching and training for working life. It is not medical or psychotherapeutic treatment, and I promise no particular result. Anything medical stays with a doctor."],
-      ["Hypnosis at work: is that safe?", "Yes. Hypnosis is focused attention, nothing more mysterious. Nobody is asleep, everyone hears everything and can stop at any moment. In a team, each person takes part only as far as they want to."],
-      ["Does it work online?", "Yes. Workshop and coaching run live online as well as in the same room. Each person needs a quiet place and, ideally, headphones."],
-      ["How many people can take part?", "The workshop works best with up to 12 people per group. The training program is made for a whole team, from a few people to a whole company."],
-      ["What does HR see in the training program?", "Progress for each username, and at the end a report and certificates. Answers only in a detailed report on request, and people know this before they start."],
-      ["What does it cost?", "It depends on the format and the size of your team. After a short call you get a written proposal with a fixed price and an invoice for your company."]
+      [
+        "Is the training program ready?",
+        "It is in preparation: the course outline and the design are finished, and the app is being built. First companies can start as a pilot. The demos show how it will work."
+      ],
+      [
+        "What does HR see in the training program?",
+        "Progress for each username, and at the end a report and certificates, checked by username and a short check code. Answers only in a detailed report on request, and people know this before they start."
+      ],
+      [
+        "Why usernames instead of names?",
+        "So the app holds as little about your people as possible. Only HR's own list, if HR keeps one, connects a username to a person."
+      ],
+      [
+        "How many people can take part?",
+        "The training program is made for a whole team, from a few people to a whole company. The workshop works best with up to 12 people per group."
+      ],
+      [
+        "Is this therapy?",
+        "No. This is coaching and training for working life. It is not medical or psychotherapeutic treatment, and I promise no particular result. Anything medical stays with a doctor."
+      ],
+      [
+        "Hypnosis at work: is that safe?",
+        "Yes. Hypnosis is focused attention, nothing more mysterious. Nobody is asleep, everyone hears everything and can stop at any moment. In a team, each person takes part only as far as they want to."
+      ],
+      [
+        "Does it work online?",
+        "Yes. The program runs in the browser. Workshop and coaching run live online as well as in the same room."
+      ],
+      [
+        "What does it cost?",
+        "It depends on the format and the size of your team. After a short call you get a written proposal with a fixed price and an invoice for your company."
+      ]
     ],
     "c_h2": "Ask for a call.",
     "c_sub": "Tell me about your team. I will tell you honestly whether I can help.",
@@ -66,7 +152,12 @@
     "f_reach": "Email or phone",
     "f_msg": "What is going on in your team, and what would you like to change?",
     "f_formats_label": "Interested in",
-    "f_formats": ["Workshop", "Coaching", "Training program", "Not sure yet"],
+    "f_formats": [
+      "Training program",
+      "Workshop",
+      "Coaching",
+      "Not sure yet"
+    ],
     "f_send": "Send request",
     "f_hint": "A few words are enough. This form is sent by email and is not encrypted. For privacy, use Signal or WhatsApp instead.",
     "f_missing": "Please fill in how I can reach you and your message.",
@@ -86,9 +177,27 @@
     "pros": "Pros",
     "cons": "Cons",
     "channels": [
-      ["Signal", "most private", "Messages and calls are end-to-end encrypted by default. Signal keeps almost no data about who writes to whom. It is open source and run by a non-profit foundation.", "You need the app and a phone number; you can hide the number behind a username. Fewer people use it.", "Write on Signal"],
-      ["WhatsApp", "quickest", "Message contents are end-to-end encrypted. Almost everyone already has it.", "It belongs to Meta, which sees your phone number, your contacts if you share them, and when and how often you write. Chat backups are only encrypted if you turn that on.", "Write on WhatsApp"],
-      ["Email and the contact form", "", "No app needed; anyone can use it.", "Not end-to-end encrypted. Your message passes through the form service and the email providers and stays in an inbox.", "Go to the form"]
+      [
+        "Signal",
+        "most private",
+        "Messages and calls are end-to-end encrypted by default. Signal keeps almost no data about who writes to whom. It is open source and run by a non-profit foundation.",
+        "You need the app and a phone number; you can hide the number behind a username. Fewer people use it.",
+        "Write on Signal"
+      ],
+      [
+        "WhatsApp",
+        "quickest",
+        "Message contents are end-to-end encrypted. Almost everyone already has it.",
+        "It belongs to Meta, which sees your phone number, your contacts if you share them, and when and how often you write. Chat backups are only encrypted if you turn that on.",
+        "Write on WhatsApp"
+      ],
+      [
+        "Email and the contact form",
+        "",
+        "No app needed; anyone can use it.",
+        "Not end-to-end encrypted. Your message passes through the form service and the email providers and stays in an inbox.",
+        "Go to the form"
+      ]
     ],
     "site_h2": "This website",
     "site_p": "No tracking, no analytics, no cookies. Fonts and pictures come from this site itself; nothing is loaded from other servers. Your browser only remembers the language you picked. The site is hosted on GitHub Pages (GitHub, part of Microsoft); like any web host, its servers see your IP address when you visit. The demos of the training program run entirely in your browser and send nothing.",

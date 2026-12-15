@@ -10,53 +10,139 @@
     "signoff_by": "PlexConcert · Andreas"
   },
   "home": {
-    "title": "PlexConcert: equipes calmas e claras no trabalho",
-    "desc": "Workshops, coaching para líderes e um programa de treinamento de quatro semanas, de 10 a 15 minutos por dia: primeiro foco e calma, depois o uso certo da IA. Online ou presencial, preço sob consulta.",
-    "nav": ["Oferta", "Treinamento", "Como começamos", "Perguntas", "Contato"],
-    "kicker": "Para empresas e equipes",
-    "h1": "E quando a sua equipe se une,<br><b>algo muda.</b>",
-    "sub": "Calma na mudança, clareza no trabalho. Um workshop ao vivo, coaching para quem lidera e alguns minutos por dia para todos: primeiro foco, depois o uso certo da IA.",
-    "cta2": "Veja o programa de treinamento",
-    "facts": [["Workshop", "De 60 a 90 minutos", "até 12 pessoas"], ["Coaching", "Individual", "para líderes"], ["Treinamento", "21 lições", "de 10 a 15 minutos por dia"], ["Onde", "Online ou presencial", ""], ["Preço", "Sob consulta", ""]],
-    "offer_h2": "Três formatos.<br>Pensados para a sua equipe.",
-    "offer_sub": "Escolha um ou combine. Decidimos juntos na conversa.",
-    "offer": [
-      ["Workshop para equipes", "“Calmos e curiosos na mudança”, de 60 a 90 minutos para até 12 pessoas. Para equipes diante de novas ferramentas, novos planos e IA. Vemos o que a mudança faz com a atenção e praticamos técnicas curtas que a equipe pode continuar usando."],
-      ["Coaching para líderes", "Individual, para as pessoas que carregam a pressão. Mais foco, decisões mais calmas, a cabeça clara antes das conversas difíceis. Num ritmo que cabe numa agenda cheia."],
-      ["Programa de treinamento", "Quatro semanas, uma lição curta por dia útil, para a equipe toda. Primeiro foco e calma, depois o uso da IA bem feito, com segurança e responsabilidade. Feito para nunca precisar saber quem são as suas pessoas."]
+    "title": "PlexConcert: treinamento em IA para equipes, dez minutos por dia",
+    "desc": "Um programa de treinamento de quatro semanas para empresas: 21 lições curtas, primeiro foco e calma, depois o uso certo da IA. Nenhum nome é guardado. Além disso, um workshop para equipes e coaching para líderes. Pilotos sob consulta.",
+    "nav": [
+      "Treinamento",
+      "Lições",
+      "Demo",
+      "Workshop e coaching",
+      "Contato"
     ],
-    "offer_more": "Mais sobre o programa",
+    "kicker": "Treinamento em IA para equipes",
+    "h1": "O uso certo da IA.<br><b>Dez minutos por dia.</b>",
+    "sub": "Um programa de treinamento de quatro semanas para a sua equipe toda. 21 lições curtas: primeiro foco e calma, depois a IA passo a passo, até fazer parte do trabalho do dia a dia. O app nunca precisa saber quem são as suas pessoas.",
+    "cta1": "Pergunte sobre um piloto",
+    "cta2": "Experimente a demo",
+    "facts": [
+      [
+        "Lições",
+        "21",
+        "de 10 a 15 minutos cada"
+      ],
+      [
+        "Duração",
+        "Cerca de 4 semanas",
+        "uma lição por dia útil"
+      ],
+      [
+        "Acesso",
+        "Nome de usuário gerado",
+        "sem nome, sem e-mail"
+      ],
+      [
+        "Status",
+        "Em preparação",
+        "pilotos sob consulta"
+      ],
+      [
+        "Preço",
+        "Sob consulta",
+        ""
+      ]
+    ],
     "training_kicker": "Programa de treinamento · em preparação",
-    "training_h2": "Dez minutos por dia.<br>Vinte e uma lições.",
+    "training_h2": "Anda sozinho.<br>Não conhece nomes.",
     "training_sub": "Cada pessoa entra com um nome de usuário gerado, como jade-falcon-42, então o app nunca fica sabendo o nome dela.",
     "training_rows": [
-      ["As suas pessoas", "De dez a quinze minutos, quando for melhor para elas. Quem perder um dia pode recuperar, e um evento na própria agenda lembra a pessoa toda manhã."],
-      ["O seu RH", "O RH divulga um link de inscrição ou entrega nomes de usuário prontos. Depois disso, tudo anda sozinho: o progresso a qualquer momento, um relatório final e um certificado para cada pessoa."],
-      ["A privacidade delas", "O app não guarda nomes nem endereços de e-mail. O RH vê o progresso por nome de usuário. As respostas só aparecem num relatório detalhado, e cada relatório desses é registrado."]
+      [
+        "As suas pessoas",
+        "De dez a quinze minutos, quando for melhor para elas. Quem perder um dia pode recuperar, e um evento na própria agenda lembra a pessoa toda manhã."
+      ],
+      [
+        "O seu RH",
+        "O RH divulga um link de inscrição ou entrega nomes de usuário prontos. Depois disso, tudo anda sozinho: o progresso a qualquer momento, um relatório final e um certificado para cada pessoa."
+      ],
+      [
+        "A privacidade delas",
+        "O app não guarda nomes nem endereços de e-mail. O RH vê o progresso por nome de usuário. As respostas só aparecem num relatório detalhado, e cada relatório desses é registrado."
+      ]
     ],
     "training_more": "Como o programa funciona",
-    "try_learner": "Experimente como participante",
-    "try_hr": "Experimente como RH",
+    "learn_h2": "O que a sua equipe aprende.",
+    "learn_sub": "Primeiro foco, porque usar bem a IA começa pela atenção. Regras e responsabilidade ocupam duas lições. O resto é prática com trabalho de verdade.",
+    "offer_h2": "Em torno do programa.<br>Com a sua equipe na sala.",
+    "offer_sub": "Opcional: um começo ao vivo para a equipe e apoio para as pessoas que lideram a mudança.",
+    "offer": [
+      [
+        "Workshop para equipes",
+        "“Calmos e curiosos na mudança”, de 60 a 90 minutos para até 12 pessoas. Um bom começo para o programa, ou sozinho, para equipes diante de novas ferramentas, novos planos e IA."
+      ],
+      [
+        "Coaching para líderes",
+        "Individual, para as pessoas que carregam a pressão. Mais foco, decisões mais calmas, a cabeça clara antes das conversas difíceis. Num ritmo que cabe numa agenda cheia."
+      ]
+    ],
     "how_h2": "Como começamos.",
     "steps": [
-      ["Pergunte", "Me escreva algumas linhas: a sua equipe, o que está acontecendo, qual formato interessa a você."],
-      ["Uma conversa curta", "Trinta minutos para ver se faz sentido. Se não fizer, eu digo. Se fizer, você recebe uma proposta por escrito com escopo, datas e preço."],
-      ["Colocamos em prática", "Workshop, coaching ou programa. Depois você tem o que o RH precisa."]
+      [
+        "Pergunte",
+        "Me escreva algumas linhas: a sua equipe, o tamanho dela e o que você espera do treinamento."
+      ],
+      [
+        "Uma conversa curta",
+        "Trinta minutos para ver se faz sentido. Se não fizer, eu digo. Se fizer, você recebe uma proposta por escrito com escopo, datas e preço."
+      ],
+      [
+        "Começamos",
+        "Com o programa como piloto, um workshop ou coaching. Depois você tem o que o RH precisa."
+      ]
     ],
     "said": "Menos ruído na cabeça,<br>mais espaço para o trabalho.",
     "price_kicker": "Preço",
     "amount": "Sob consulta",
-    "incl": ["O preço depende do formato e do tamanho da sua equipe. Eu passo o valor depois da nossa conversa.", "Você recebe uma fatura em nome da sua empresa.", "Online ou presencial, em inglês ou alemão.", "O programa de treinamento começa como piloto: pergunte o que já é possível."],
+    "incl": [
+      "O preço depende do tamanho da sua equipe e dos formatos que você escolher. Eu passo o valor depois da nossa conversa.",
+      "Você recebe uma fatura em nome da sua empresa.",
+      "O programa de treinamento começa como piloto: pergunte o que já é possível.",
+      "Workshop e coaching online ou presencial, em inglês ou alemão."
+    ],
     "about_h2": "Por trás da PlexConcert",
-    "about_p": "A PlexConcert é a atuação de Andreas para empresas. Sou coach e hipnotista. Trabalho com equipes e com as pessoas que as lideram, online e presencialmente.",
+    "about_p": "A PlexConcert é a atuação de Andreas para empresas. Sou coach e hipnotista. O programa de treinamento une os dois lados do meu trabalho: atenção calma e o uso da IA com a cabeça clara. Também trabalho diretamente com equipes e líderes, online e presencialmente.",
     "q_h2": "Boas perguntas.",
     "faq": [
-      ["Isso é terapia?", "Não. É coaching e treinamento para a vida profissional. Não é tratamento médico nem psicoterapêutico, e não prometo nenhum resultado específico. Questões médicas ficam com um médico."],
-      ["Hipnose no trabalho: é seguro?", "Sim. Hipnose é atenção focada, nada mais misterioso que isso. Ninguém está dormindo, todos ouvem tudo e podem parar a qualquer momento. Numa equipe, cada pessoa participa só até onde quiser."],
-      ["Funciona online?", "Sim. O workshop e o coaching acontecem ao vivo, tanto online quanto na mesma sala. Cada pessoa precisa de um lugar tranquilo e, de preferência, fones de ouvido."],
-      ["Quantas pessoas podem participar?", "O workshop funciona melhor com até 12 pessoas por grupo. O programa de treinamento é feito para uma equipe inteira, de poucas pessoas a uma empresa toda."],
-      ["O que o RH vê no programa de treinamento?", "O progresso de cada nome de usuário e, no final, um relatório e os certificados. Respostas só num relatório detalhado sob pedido, e as pessoas sabem disso antes de começar."],
-      ["Quanto custa?", "Depende do formato e do tamanho da sua equipe. Depois de uma conversa curta, você recebe uma proposta por escrito com preço fixo e uma fatura em nome da sua empresa."]
+      [
+        "O programa de treinamento está pronto?",
+        "Está em preparação: o plano do curso e o design estão prontos, e o app está sendo construído. As primeiras empresas podem começar como piloto. As demos mostram como vai funcionar."
+      ],
+      [
+        "O que o RH vê no programa de treinamento?",
+        "O progresso de cada nome de usuário e, no final, um relatório e os certificados, verificados pelo nome de usuário e por um código de verificação curto. Respostas só num relatório detalhado sob pedido, e as pessoas sabem disso antes de começar."
+      ],
+      [
+        "Por que nomes de usuário em vez de nomes?",
+        "Para que o app guarde o mínimo possível sobre as suas pessoas. Só a lista do próprio RH, se o RH tiver uma, liga um nome de usuário a uma pessoa."
+      ],
+      [
+        "Quantas pessoas podem participar?",
+        "O programa de treinamento é feito para uma equipe inteira, de poucas pessoas a uma empresa toda. O workshop funciona melhor com até 12 pessoas por grupo."
+      ],
+      [
+        "Isso é terapia?",
+        "Não. É coaching e treinamento para a vida profissional. Não é tratamento médico nem psicoterapêutico, e não prometo nenhum resultado específico. Questões médicas ficam com um médico."
+      ],
+      [
+        "Hipnose no trabalho: é seguro?",
+        "Sim. Hipnose é atenção focada, nada mais misterioso que isso. Ninguém está dormindo, todos ouvem tudo e podem parar a qualquer momento. Numa equipe, cada pessoa participa só até onde quiser."
+      ],
+      [
+        "Funciona online?",
+        "Sim. O programa funciona no navegador. O workshop e o coaching acontecem ao vivo, tanto online quanto na mesma sala."
+      ],
+      [
+        "Quanto custa?",
+        "Depende do formato e do tamanho da sua equipe. Depois de uma conversa curta, você recebe uma proposta por escrito com preço fixo e uma fatura em nome da sua empresa."
+      ]
     ],
     "c_h2": "Peça uma conversa.",
     "c_sub": "Me conte sobre a sua equipe. Eu digo com sinceridade se posso ajudar.",
@@ -66,7 +152,12 @@
     "f_reach": "E-mail ou telefone",
     "f_msg": "O que está acontecendo na sua equipe e o que você gostaria de mudar?",
     "f_formats_label": "Interesse em",
-    "f_formats": ["Workshop", "Coaching", "Programa de treinamento", "Ainda não sei"],
+    "f_formats": [
+      "Programa de treinamento",
+      "Workshop",
+      "Coaching",
+      "Ainda não sei"
+    ],
     "f_send": "Enviar pedido",
     "f_hint": "Algumas palavras bastam. Este formulário é enviado por e-mail e não é criptografado. Para mais privacidade, use Signal ou WhatsApp.",
     "f_missing": "Preencha como posso falar com você e a sua mensagem.",
@@ -86,9 +177,27 @@
     "pros": "Prós",
     "cons": "Contras",
     "channels": [
-      ["Signal", "mais privado", "Mensagens e chamadas têm criptografia de ponta a ponta por padrão. O Signal guarda quase nenhum dado sobre quem escreve para quem. É de código aberto e mantido por uma fundação sem fins lucrativos.", "Você precisa do app e de um número de telefone. Dá para esconder o número atrás de um nome de usuário. Menos pessoas usam.", "Escrever no Signal"],
-      ["WhatsApp", "mais rápido", "O conteúdo das mensagens tem criptografia de ponta a ponta. Quase todo mundo já tem.", "Pertence à Meta, que vê o seu número de telefone, os seus contatos se você os compartilhar, e quando e com que frequência você escreve. Os backups das conversas só são criptografados se você ativar essa opção.", "Escrever no WhatsApp"],
-      ["E-mail e formulário de contato", "", "Não precisa de app. Qualquer pessoa pode usar.", "Sem criptografia de ponta a ponta. A sua mensagem passa pelo serviço do formulário e pelos provedores de e-mail e fica guardada numa caixa de entrada.", "Ir para o formulário"]
+      [
+        "Signal",
+        "mais privado",
+        "Mensagens e chamadas têm criptografia de ponta a ponta por padrão. O Signal guarda quase nenhum dado sobre quem escreve para quem. É de código aberto e mantido por uma fundação sem fins lucrativos.",
+        "Você precisa do app e de um número de telefone. Dá para esconder o número atrás de um nome de usuário. Menos pessoas usam.",
+        "Escrever no Signal"
+      ],
+      [
+        "WhatsApp",
+        "mais rápido",
+        "O conteúdo das mensagens tem criptografia de ponta a ponta. Quase todo mundo já tem.",
+        "Pertence à Meta, que vê o seu número de telefone, os seus contatos se você os compartilhar, e quando e com que frequência você escreve. Os backups das conversas só são criptografados se você ativar essa opção.",
+        "Escrever no WhatsApp"
+      ],
+      [
+        "E-mail e formulário de contato",
+        "",
+        "Não precisa de app. Qualquer pessoa pode usar.",
+        "Sem criptografia de ponta a ponta. A sua mensagem passa pelo serviço do formulário e pelos provedores de e-mail e fica guardada numa caixa de entrada.",
+        "Ir para o formulário"
+      ]
     ],
     "site_h2": "Este site",
     "site_p": "Sem rastreamento, sem analytics, sem cookies. Fontes e imagens vêm do próprio site. Nada é carregado de outros servidores. O seu navegador só lembra o idioma que você escolheu. O site fica hospedado no GitHub Pages (GitHub, parte da Microsoft). Como em qualquer hospedagem, os servidores veem o seu endereço IP quando você visita. As demos do programa de treinamento rodam inteiramente no seu navegador e não enviam nada.",

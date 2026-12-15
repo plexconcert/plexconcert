@@ -72,7 +72,7 @@ CSS = """
 .pc-hero .wrap{position:relative;z-index:2;width:100%;padding-top:clamp(4rem,10vw,7rem);padding-bottom:clamp(4rem,10vw,7rem);pointer-events:none}
 .pc-hero .wrap a{pointer-events:auto}
 .pc-hero .kicker{color:var(--mint);margin:0 0 1rem}
-.pc-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6.4vw,4.6rem);line-height:1.04;letter-spacing:-.025em;margin:0;max-width:15ch}
+.pc-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6.4vw,4.6rem);line-height:1.04;letter-spacing:-.025em;margin:0;max-width:21ch}
 .pc-hero h1 b{font-weight:600;color:#fff}
 .pc-hero .sub{max-width:34rem;margin:1.5rem 0 0;font-size:clamp(1.05rem,1.6vw,1.2rem);color:rgba(242,246,249,.82)}
 .pc-hero .act{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2.2rem}
@@ -93,7 +93,11 @@ CSS = """
 .pc-priv h2{font-size:1.35rem;margin:0 0 .3rem;display:flex;gap:.6rem;align-items:baseline}.pc-priv h2 small{font-size:.8rem;font-weight:650;color:var(--teal)}
 .pc-priv p{margin:.4rem 0 0;opacity:.82}.pc-priv b{font-weight:650}
 .signoff .pc-mark{width:clamp(5rem,12vw,7rem);height:auto;margin-bottom:1.5rem}
-@media(max-width:860px){.pc-facts{grid-template-columns:1fr 1fr}.pc-cards{grid-template-columns:1fr}}
+.pc-four{grid-template-columns:repeat(4,1fr)}.pc-two{grid-template-columns:1fr 1fr}
+.pc-n{font-size:.8rem;font-weight:650;color:var(--teal);opacity:1 !important}
+.pc-cards .pill{margin-top:auto}
+@media(max-width:1000px){.pc-four{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.pc-facts{grid-template-columns:1fr 1fr}.pc-cards,.pc-four,.pc-two{grid-template-columns:1fr}}
 """
 
 LANGS_JS = ('<script>(function(){var d=document.querySelector("details.langs");if(!d)return;document.addEventListener("click",'
@@ -172,15 +176,13 @@ FORM_JS = """<script>
 
 
 def home_main(lang: str) -> str:
-    h = HOME[lang]["home"]
+    h, t = HOME[lang]["home"], tr.TEXT[lang]["page"]
     facts = "".join(f'<div><dt>{k}</dt><dd>{v}{f"<small>{x}</small>" if x else ""}</dd></div>' for k, v, x in h["facts"])
-    cards = []
-    for i, (t, p) in enumerate(h["offer"]):
-        if i == 2:
-            cards.append(f'<div class="hl"><h3>{t}</h3><p>{p}</p><a class="pill" href="{sym("page", lang)}">{h["offer_more"]} ›</a></div>')
-        else:
-            cards.append(f"<div><h3>{t}</h3><p>{p}</p></div>")
     rows = "\n".join(f"    <div><h3>{a}</h3><p>{b}</p></div>" for a, b in h["training_rows"])
+    parts = "".join(f'<div><p class="pc-n">{n}</p><h3>{a}</h3><p>{x}</p></div>' for a, n, x in t["parts"])
+    demos = (f'<div><h3>{t["demo_learner_h3"]}</h3><p>{t["demo_learner_p"]}</p><a class="pill" href="{sym("learner", lang)}">{t["try_learner"]} ›</a></div>'
+             f'<div class="hl"><h3>{t["demo_hr_h3"]}</h3><p>{t["demo_hr_p"]}</p><a class="pill" href="{sym("hr", lang)}">{t["try_hr"]} ›</a></div>')
+    cards = "".join(f"<div><h3>{a}</h3><p>{b}</p></div>" for a, b in h["offer"])
     steps = "\n".join(f"    <li><h3>{a}</h3><p>{b}</p></li>" for a, b in h["steps"])
     incl = "\n".join(f"    <li>{i}</li>" for i in h["incl"])
     faq = "\n".join(f"    <details><summary>{q}</summary><p>{a}</p></details>" for q, a in h["faq"])
@@ -190,14 +192,9 @@ def home_main(lang: str) -> str:
   <p class="kicker">{h["kicker"]}</p>
   <h1>{h["h1"]}</h1>
   <p class="sub">{h["sub"]}</p>
-  <div class="act"><a class="pill" href="#contact">{HOME[lang]["site"]["cta"]}</a><a class="pill quiet" href="#training">{h["cta2"]}</a></div>
+  <div class="act"><a class="pill" href="#contact">{h["cta1"]}</a><a class="pill quiet" href="#demo">{h["cta2"]}</a></div>
 </div></div>
 <div class="wrap"><dl class="pc-facts">{facts}</dl></div>
-
-<section class="tiles-bg" id="offer"><div class="wrap">
-  <div class="head"><h2>{h["offer_h2"]}</h2><p class="sub">{h["offer_sub"]}</p></div>
-  <div class="pc-cards">{"".join(cards)}</div>
-</div></section>
 
 <section class="on-dark signal" id="training"><div class="wrap">
   <div class="head"><div><p class="kicker">{h["training_kicker"]}</p>
@@ -206,7 +203,22 @@ def home_main(lang: str) -> str:
   <div class="three">
 {rows}
   </div>
-  <div class="pc-btns" style="justify-content:flex-end;padding-bottom:clamp(3rem,6vw,5rem)"><a class="pill" href="{sym("page", lang)}">{h["training_more"]} ›</a><a class="pill quiet" href="{sym("learner", lang)}">{h["try_learner"]}</a><a class="pill quiet" href="{sym("hr", lang)}">{h["try_hr"]}</a></div>
+  <div class="pc-btns" style="justify-content:flex-end;padding-bottom:clamp(3rem,6vw,5rem)"><a class="pill" href="{sym("page", lang)}">{h["training_more"]} ›</a></div>
+</div></section>
+
+<section class="tiles-bg" id="lessons"><div class="wrap">
+  <div class="head"><h2>{h["learn_h2"]}</h2><p class="sub">{h["learn_sub"]}</p></div>
+  <div class="pc-cards pc-four">{parts}</div>
+</div></section>
+
+<section id="demo"><div class="wrap">
+  <div class="head"><div><p class="kicker">{t["demo_kicker"]}</p><h2>{t["demo_h2"]}</h2></div><p class="sub">{t["demo_sub"]}</p></div>
+  <div class="pc-cards pc-two">{demos}</div>
+</div></section>
+
+<section class="tiles-bg" id="offer"><div class="wrap">
+  <div class="head"><h2>{h["offer_h2"]}</h2><p class="sub">{h["offer_sub"]}</p></div>
+  <div class="pc-cards pc-two">{cards}</div>
 </div></section>
 
 <section class="how" id="how"><div class="wrap side">
@@ -225,7 +237,7 @@ def home_main(lang: str) -> str:
   <ul class="incl">
 {incl}
   </ul>
-  <a class="pill" href="#contact">{HOME[lang]["site"]["cta"]}</a>
+  <a class="pill" href="#contact">{h["cta1"]}</a>
   </div>
 </div></section>
 
@@ -299,12 +311,12 @@ def llms() -> str:
     langs = ", ".join(f"[{HOME[c]['menu_name']}]({SITE}{'' if c == 'en' else c + '/'})" for c in LANGS)
     return f"""# PlexConcert
 
-> PlexConcert is the company practice of Andreas, coach and hypnotist. For companies and teams: a team workshop "Calm and curious in change" (60 to 90 minutes, up to 12 people), one-to-one coaching for leaders, and a four-week training program of 21 lessons, 10 to 15 minutes a day (focus and calm first, then using AI the right way). Online or in person, in English or German. Price on request after a short call. The training program is in preparation and starts as a pilot.
+> PlexConcert is the company practice of Andreas, coach and hypnotist. Its focus is an AI training program for teams: four weeks, 21 lessons of 10 to 15 minutes a day, focus and calm first, then using AI the right way; learners sign in with generated usernames, so no names are stored. The program is in preparation and starts as a pilot. Around it: a team workshop "Calm and curious in change" (60 to 90 minutes, up to 12 people) and one-to-one coaching for leaders, online or in person, in English or German. Price on request after a short call.
 
 ## Offer
 
+- AI training program (the main offer): {h["sub"]} Details, data protection and two clickable demos: {SITE}training/llms.txt
 {offer}
-- Details of the training program, its data protection and two clickable demos: {SITE}training/llms.txt
 
 ## How it starts
 
@@ -337,7 +349,7 @@ def page(kind: str, lang: str) -> str:
     t = tr.TEXT[lang]
     nav_home = HOME[lang]["home"]["nav"]
     if kind == "home":
-        ids = ["offer", "training", "how", "questions", "contact"]
+        ids = ["training", "lessons", "demo", "offer", "contact"]
         nav = "".join(f'<a href="#{i}">{w}</a>' for i, w in zip(ids, nav_home))
         return frame(kind, lang, HOME[lang]["home"]["title"], HOME[lang]["home"]["desc"], nav, home_main(lang), home_scripts(lang))
     if kind == "privacy":
