@@ -18,7 +18,7 @@
       ["Nada é enviado às suas pessoas", "Sem e-mails, sem pixels de rastreamento, sem app para instalar. Um arquivo de calendário que elas mesmas adicionam as lembra toda manhã."],
       ["Sem endereços IP, sem rastreamento", "Sem analytics, sem publicidade, sem scripts de terceiros, sem fontes ou vídeos de fora. Um cookie mantém a pessoa conectada, nada mais."],
       ["Segredos ficam em segredo", "Senhas e códigos de recuperação são guardados só como hashes. As senhas iniciais do RH ficam criptografadas até cada pessoa definir a sua."],
-      ["Na UE, em um só servidor", "O app roda em um único servidor na UE, feito com componentes de código aberto. Cada empresa tem o seu próprio endereço e vê só as suas próprias pessoas."],
+      ["Hospedado na Suíça", "O app vai rodar em um único servidor na Suíça, feito com componentes de código aberto. Cada empresa tem o seu próprio endereço e vê só as suas próprias pessoas."],
       ["Apagado no prazo", "Depois de um período de retenção definido pela sua empresa, os registros dos participantes são anonimizados. Ficam só os totais e os códigos de verificação dos certificados."]
     ],
     "note_b": "Dito com clareza.",

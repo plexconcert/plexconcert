@@ -18,7 +18,7 @@
       ["Nothing is sent to your people", "No emails, no tracking pixels, no app to install. A calendar file they add themselves reminds them each morning."],
       ["No IP addresses, no tracking", "No analytics, no advertising, no third-party scripts, no fonts or videos from elsewhere. One cookie keeps people signed in, nothing more."],
       ["Secrets stay secret", "Passwords and recovery codes are stored only as hashes. Starting passwords from HR are kept encrypted until each person sets their own."],
-      ["In the EU, on one server", "The app runs on a single server in the EU, built from open-source parts. Each company has its own address and sees only its own people."],
+      ["Hosted in Switzerland", "The app will run on a single server in Switzerland, built from open-source parts. Each company has its own address and sees only its own people."],
       ["Deleted on schedule", "After a retention period your company sets, learner records are anonymized. What remains are totals and the certificates' check codes."]
     ],
     "note_b": "Said plainly.",

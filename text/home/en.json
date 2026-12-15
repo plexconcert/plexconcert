@@ -69,7 +69,7 @@
       ],
       [
         "Their privacy",
-        "The app stores no names or email addresses. HR sees progress by username; answers only appear in a detailed report, and every such report is logged."
+        "The app stores no names or email addresses. HR sees progress by username; answers only appear in a detailed report, and every such report is logged. The app will be hosted in Switzerland."
       ]
     ],
     "training_more": "How the program works",
@@ -211,7 +211,7 @@
     "site_h2": "This website",
     "site_p": "No tracking, no analytics, no cookies. Fonts and pictures come from this site itself; nothing is loaded from other servers. The site is hosted on GitHub Pages (GitHub, part of Microsoft); like any web host, its servers see your IP address when you visit. The demos of the training program run entirely in your browser and send nothing.",
     "app_h2": "The training program",
-    "app_p": "The training app stores no names or email addresses of learners; they sign in with generated usernames. It runs on one server in the EU. Its own privacy information comes with the app.",
+    "app_p": "The training app stores no names or email addresses of learners; they sign in with generated usernames. It will be hosted on one server in Switzerland. Its own privacy information comes with the app.",
     "later_h2": "Still to come",
     "later_p": "A full privacy policy and the legal notice follow: who is responsible, what I keep about clients and for how long."
   }

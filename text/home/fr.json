@@ -69,7 +69,7 @@
       ],
       [
         "Leur vie privée",
-        "L'application ne stocke ni noms ni adresses e-mail. Les RH voient la progression par nom d'utilisateur. Les réponses n'apparaissent que dans un rapport détaillé, et chaque rapport de ce type est enregistré."
+        "L'application ne stocke ni noms ni adresses e-mail. Les RH voient la progression par nom d'utilisateur. Les réponses n'apparaissent que dans un rapport détaillé, et chaque rapport de ce type est enregistré. L'application sera hébergée en Suisse."
       ]
     ],
     "training_more": "Comment fonctionne le programme",
@@ -211,7 +211,7 @@
     "site_h2": "Ce site",
     "site_p": "Pas de suivi, pas d'outils d'analyse, pas de cookies. Les polices et les images viennent de ce site lui-même. Rien n'est chargé depuis d'autres serveurs. Le site est hébergé sur GitHub Pages (GitHub, qui fait partie de Microsoft). Comme chez tout hébergeur web, ses serveurs voient votre adresse IP lors de votre visite. Les démos du programme de formation fonctionnent entièrement dans votre navigateur et n'envoient rien.",
     "app_h2": "Le programme de formation",
-    "app_p": "L'application de formation ne stocke ni noms ni adresses e-mail des apprenants. Ils se connectent avec des noms d'utilisateur générés. Elle tourne sur un seul serveur dans l'UE. Ses propres informations sur la protection des données sont fournies avec l'application.",
+    "app_p": "L'application de formation ne stocke ni noms ni adresses e-mail des apprenants. Ils se connectent avec des noms d'utilisateur générés. Elle sera hébergée sur un seul serveur en Suisse. Ses propres informations sur la protection des données sont fournies avec l'application.",
     "later_h2": "À venir",
     "later_p": "Une politique de confidentialité complète et les mentions légales suivront : qui est responsable, ce que je conserve sur les clients et pendant combien de temps."
   }

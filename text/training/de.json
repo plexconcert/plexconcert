@@ -18,7 +18,7 @@
       ["Nichts geht an Ihre Mitarbeitenden", "Keine E-Mails, keine Tracking-Pixel, keine App zum Installieren. Eine Kalenderdatei, die sie selbst hinzufügen, erinnert sie jeden Morgen."],
       ["Keine IP-Adressen, kein Tracking", "Keine Analyse, keine Werbung, keine Skripte von Dritten, keine Schriften oder Videos von anderswo. Ein Cookie hält die Anmeldung aufrecht, mehr nicht."],
       ["Geheimes bleibt geheim", "Passwörter und Wiederherstellungscodes werden nur als Hashes gespeichert. Startpasswörter der Personalabteilung bleiben verschlüsselt, bis jede Person ihr eigenes festlegt."],
-      ["In der EU, auf einem Server", "Die App läuft auf einem einzigen Server in der EU und besteht aus Open-Source-Bausteinen. Jedes Unternehmen hat eine eigene Adresse und sieht nur die eigenen Mitarbeitenden."],
+      ["Gehostet in der Schweiz", "Die App wird auf einem einzigen Server in der Schweiz laufen und besteht aus Open-Source-Bausteinen. Jedes Unternehmen hat eine eigene Adresse und sieht nur die eigenen Mitarbeitenden."],
       ["Planmäßig gelöscht", "Nach einer Aufbewahrungsfrist, die Ihr Unternehmen festlegt, werden die Daten der Teilnehmenden anonymisiert. Übrig bleiben Summen und die Prüfcodes der Zertifikate."]
     ],
     "note_b": "Klar gesagt.",

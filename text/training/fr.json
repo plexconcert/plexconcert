@@ -18,7 +18,7 @@
       ["Rien n'est envoyé à vos collaborateurs", "Pas d'e-mails, pas de pixels de suivi, pas d'application à installer. Un fichier de calendrier qu'ils ajoutent eux-mêmes leur sert de rappel chaque matin."],
       ["Pas d'adresses IP, pas de suivi", "Pas d'outils d'analyse, pas de publicité, pas de scripts tiers, pas de polices ni de vidéos hébergées ailleurs. Un seul cookie garde la session ouverte, rien de plus."],
       ["Les secrets restent secrets", "Les mots de passe et les codes de récupération sont stockés uniquement sous forme de hachage. Les mots de passe initiaux fournis par les RH restent chiffrés jusqu'à ce que chacun choisisse le sien."],
-      ["Dans l'UE, sur un seul serveur", "L'application tourne sur un seul serveur dans l'UE, construit à partir de composants open source. Chaque entreprise a sa propre adresse et ne voit que ses propres collaborateurs."],
+      ["Hébergée en Suisse", "L'application tournera sur un seul serveur en Suisse, construit à partir de composants open source. Chaque entreprise a sa propre adresse et ne voit que ses propres collaborateurs."],
       ["Suppression planifiée", "Après une durée de conservation fixée par votre entreprise, les données des apprenants sont anonymisées. Il ne reste que les totaux et les codes de vérification des certificats."]
     ],
     "note_b": "Pour être clair.",

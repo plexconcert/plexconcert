@@ -18,7 +18,7 @@
       ["No se envía nada a sus empleados", "Sin correos, sin píxeles de seguimiento, sin aplicación que instalar. Un archivo de calendario que cada persona añade por sí misma le sirve de recordatorio cada mañana."],
       ["Sin direcciones IP, sin seguimiento", "Sin analítica, sin publicidad, sin scripts de terceros, sin fuentes ni videos de otros sitios. Una sola cookie mantiene la sesión iniciada, nada más."],
       ["Los secretos siguen siendo secretos", "Las contraseñas y los códigos de recuperación se guardan solo como hashes. Las contraseñas iniciales de Recursos Humanos se guardan cifradas hasta que cada persona define la suya."],
-      ["En la UE, en un solo servidor", "La aplicación funciona en un único servidor en la UE, construido con componentes de código abierto. Cada empresa tiene su propia dirección y solo ve a su propio personal."],
+      ["Alojada en Suiza", "La aplicación funcionará en un único servidor en Suiza, construido con componentes de código abierto. Cada empresa tiene su propia dirección y solo ve a su propio personal."],
       ["Borrado según plazo", "Tras un periodo de conservación que fija su empresa, los registros de los participantes se anonimizan. Quedan los totales y los códigos de verificación de los certificados."]
     ],
     "note_b": "Dicho con claridad.",
