@@ -51,6 +51,39 @@
         ""
       ]
     ],
+    "why": {
+      "h2": "Why change can be hard.",
+      "sub": "Change asks for attention at the moment when everyone already has plenty to do. And it looks different from every chair. Five perspectives, and how the program can help.",
+      "hard": "Why it can be hard",
+      "helps": "How the program can help",
+      "rows": [
+        [
+          "Management",
+          "AI moves faster than plans do. Waiting feels risky, and so does a big rollout that nobody uses.",
+          "A small, clear start: one team, four weeks, a pilot. You can see how it goes before you decide on more."
+        ],
+        [
+          "Team leads",
+          "You are meant to carry the change while the daily work goes on, and you may have questions of your own.",
+          "The lessons do the explaining. You can take part like everyone else, and nobody expects you to be the AI expert."
+        ],
+        [
+          "Employees",
+          "Habits give security. Something new can feel like a verdict on how well you have worked so far.",
+          "It starts with calm and focus, then takes small steps with real tasks. Doubts are welcome, and a missed day can be caught up."
+        ],
+        [
+          "HR",
+          "One more program to organise, remind people about and document, next to everything else.",
+          "One sign-up link, and it runs by itself. You can see progress at any time and get a final report and certificates."
+        ],
+        [
+          "Works council and data protection",
+          "New software raises fair questions: what is stored, who sees it, and could it be used to judge people?",
+          "The app stores no names or email addresses. Answers appear only in a detailed report, every such report is logged, and people know this before they start."
+        ]
+      ]
+    },
     "training_kicker": "AI training program · in preparation",
     "training_h2": "Runs by itself.<br>Knows no names.",
     "training_sub": "Everyone signs in with a generated username such as jade-falcon-42, so the app never learns their name.",

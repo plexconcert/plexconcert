@@ -51,6 +51,39 @@
         ""
       ]
     ],
+    "why": {
+      "h2": "Warum Wandel schwerfallen kann.",
+      "sub": "Wandel braucht Aufmerksamkeit, und zwar dann, wenn alle ohnehin schon genug zu tun haben. Und er sieht von jedem Platz anders aus. Fünf Perspektiven, und wie das Programm helfen kann.",
+      "hard": "Warum es schwerfallen kann",
+      "helps": "Wie das Programm helfen kann",
+      "rows": [
+        [
+          "Geschäftsführung",
+          "KI ist schneller als jeder Plan. Abwarten wirkt riskant, eine große Einführung, die niemand nutzt, aber auch.",
+          "Ein kleiner, klarer Anfang: ein Team, vier Wochen, ein Pilotprojekt. Sie können sehen, wie es läuft, bevor Sie über mehr entscheiden."
+        ],
+        [
+          "Teamleitung",
+          "Sie sollen den Wandel tragen, während das Tagesgeschäft weiterläuft, und haben vielleicht selbst noch Fragen.",
+          "Das Erklären übernehmen die Lektionen. Sie können mitmachen wie alle anderen, und niemand erwartet, dass Sie KI-Profi sind."
+        ],
+        [
+          "Mitarbeitende",
+          "Gewohnheiten geben Sicherheit. Neues kann sich anfühlen wie ein Urteil über die bisherige Arbeit.",
+          "Es beginnt mit Ruhe und Fokus, dann folgen kleine Schritte mit echten Aufgaben. Zweifel sind willkommen, und ein verpasster Tag lässt sich nachholen."
+        ],
+        [
+          "Personalabteilung",
+          "Noch ein Programm, das neben allem anderen organisiert, begleitet und dokumentiert werden will.",
+          "Ein Anmeldelink, und es läuft von selbst. Sie können den Fortschritt jederzeit sehen und erhalten einen Abschlussbericht und Zertifikate."
+        ],
+        [
+          "Betriebsrat und Datenschutz",
+          "Neue Software wirft berechtigte Fragen auf: Was wird gespeichert, wer sieht es, und könnte damit jemand bewertet werden?",
+          "Die App speichert keine Namen und keine E-Mail-Adressen. Antworten erscheinen nur in einem ausführlichen Bericht, jeder solche Bericht wird protokolliert, und alle wissen das, bevor sie beginnen."
+        ]
+      ]
+    },
     "training_kicker": "KI-Trainingsprogramm · in Vorbereitung",
     "training_h2": "Läuft von selbst.<br>Kennt keine Namen.",
     "training_sub": "Alle melden sich mit einem generierten Benutzernamen wie jade-falcon-42 an, deshalb erfährt die App nie ihren Namen.",

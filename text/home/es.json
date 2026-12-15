@@ -51,6 +51,39 @@
         ""
       ]
     ],
+    "why": {
+      "h2": "Por qué el cambio puede costar.",
+      "sub": "El cambio pide atención justo cuando todos ya tienen bastante que hacer. Y se ve distinto desde cada puesto. Cinco perspectivas, y cómo puede ayudar el programa.",
+      "hard": "Por qué puede costar",
+      "helps": "Cómo puede ayudar el programa",
+      "rows": [
+        [
+          "Dirección",
+          "La IA avanza más rápido que los planes. Esperar parece arriesgado, y también lo parece una gran implantación que nadie usa.",
+          "Un comienzo pequeño y claro: un equipo, cuatro semanas, un piloto. Puede ver cómo va antes de decidir si quiere más."
+        ],
+        [
+          "Responsables de equipo",
+          "Les toca llevar el cambio mientras el trabajo diario sigue, y quizá tengan sus propias preguntas.",
+          "Las lecciones se encargan de explicar. Pueden participar como los demás, y nadie espera que sean expertos en IA."
+        ],
+        [
+          "Empleados",
+          "Las costumbres dan seguridad. Lo nuevo puede sentirse como un juicio sobre el trabajo hecho hasta ahora.",
+          "Empieza con calma y foco, y sigue con pasos pequeños y tareas reales. Las dudas son bienvenidas, y un día perdido se puede recuperar."
+        ],
+        [
+          "Recursos Humanos",
+          "Un programa más que organizar, recordar y documentar, además de todo lo demás.",
+          "Un enlace de inscripción, y funciona solo. Pueden ver el progreso en todo momento y reciben un informe final y certificados."
+        ],
+        [
+          "Comité de empresa y protección de datos",
+          "Un software nuevo plantea preguntas legítimas: ¿qué se guarda, quién lo ve y podría servir para evaluar a las personas?",
+          "La app no guarda nombres ni direcciones de correo. Las respuestas solo aparecen en un informe detallado, cada informe así queda registrado, y todos lo saben antes de empezar."
+        ]
+      ]
+    },
     "training_kicker": "Programa de formación en IA · en preparación",
     "training_h2": "Funciona solo.<br>No conoce nombres.",
     "training_sub": "Cada persona entra con un nombre de usuario generado, como jade-falcon-42, así la app nunca conoce su nombre.",

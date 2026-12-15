@@ -51,6 +51,39 @@
         ""
       ]
     ],
+    "why": {
+      "h2": "Por que mudar pode ser difícil.",
+      "sub": "A mudança pede atenção justamente quando todos já têm muito o que fazer. E ela parece diferente de cada lugar. Cinco perspectivas, e como o programa pode ajudar.",
+      "hard": "Por que pode ser difícil",
+      "helps": "Como o programa pode ajudar",
+      "rows": [
+        [
+          "Diretoria",
+          "A IA anda mais rápido do que os planos. Esperar parece arriscado, e uma grande implantação que ninguém usa também.",
+          "Um começo pequeno e claro: uma equipe, quatro semanas, um piloto. Você pode ver como funciona antes de decidir por mais."
+        ],
+        [
+          "Líderes de equipe",
+          "Cabe a eles conduzir a mudança enquanto o trabalho do dia a dia continua, e talvez tenham as próprias perguntas.",
+          "As lições cuidam das explicações. Eles podem participar como todo mundo, e ninguém espera que sejam especialistas em IA."
+        ],
+        [
+          "Funcionários",
+          "Hábitos dão segurança. O novo pode parecer um julgamento sobre o trabalho feito até aqui.",
+          "Começa com calma e foco e segue em passos pequenos, com tarefas reais. Dúvidas são bem-vindas, e um dia perdido pode ser recuperado."
+        ],
+        [
+          "RH",
+          "Mais um programa para organizar, lembrar e documentar, além de todo o resto.",
+          "Um link de inscrição, e tudo anda sozinho. O RH pode ver o progresso a qualquer momento e recebe um relatório final e certificados."
+        ],
+        [
+          "Representantes dos funcionários e proteção de dados",
+          "Um software novo levanta perguntas justas: o que é guardado, quem vê, e isso poderia servir para avaliar pessoas?",
+          "O app não guarda nomes nem endereços de e-mail. As respostas só aparecem num relatório detalhado, cada relatório desses é registrado, e todos sabem disso antes de começar."
+        ]
+      ]
+    },
     "training_kicker": "Programa de treinamento em IA · em preparação",
     "training_h2": "Anda sozinho.<br>Não conhece nomes.",
     "training_sub": "Cada pessoa entra com um nome de usuário gerado, como jade-falcon-42, então o app nunca fica sabendo o nome dela.",

@@ -51,6 +51,39 @@
         ""
       ]
     ],
+    "why": {
+      "h2": "Pourquoi le changement peut être difficile.",
+      "sub": "Le changement demande de l'attention au moment où chacun a déjà beaucoup à faire. Et il se voit autrement depuis chaque poste. Cinq points de vue, et comment le programme peut aider.",
+      "hard": "Pourquoi cela peut être difficile",
+      "helps": "Comment le programme peut aider",
+      "rows": [
+        [
+          "Direction",
+          "L'IA avance plus vite que les plans. Attendre semble risqué, et un grand déploiement que personne n'utilise aussi.",
+          "Un début modeste et clair : une équipe, quatre semaines, un pilote. Vous pouvez voir comment cela se passe avant de décider de la suite."
+        ],
+        [
+          "Responsables d'équipe",
+          "Il leur revient de porter le changement pendant que le travail quotidien continue, et ils ont peut-être leurs propres questions.",
+          "Les leçons se chargent d'expliquer. Ils peuvent participer comme tout le monde, et personne n'attend d'eux qu'ils soient experts en IA."
+        ],
+        [
+          "Collaborateurs",
+          "Les habitudes rassurent. La nouveauté peut être vécue comme un jugement sur le travail accompli jusqu'ici.",
+          "Le programme commence par le calme et la concentration, puis avance à petits pas avec de vraies tâches. Les doutes sont bienvenus, et un jour manqué peut être rattrapé."
+        ],
+        [
+          "RH",
+          "Un programme de plus à organiser, à rappeler et à documenter, en plus de tout le reste.",
+          "Un lien d'inscription, et tout fonctionne seul. Les RH peuvent voir la progression à tout moment et reçoivent un rapport final et des certificats."
+        ],
+        [
+          "Représentants du personnel et protection des données",
+          "Un nouveau logiciel soulève des questions légitimes : qu'est-ce qui est stocké, qui le voit, et cela pourrait-il servir à évaluer les personnes ?",
+          "L'application ne stocke ni noms ni adresses e-mail. Les réponses n'apparaissent que dans un rapport détaillé, chaque rapport de ce type est enregistré, et chacun le sait avant de commencer."
+        ]
+      ]
+    },
     "training_kicker": "Programme de formation à l'IA · en préparation",
     "training_h2": "Fonctionne seul.<br>Ne connaît aucun nom.",
     "training_sub": "Chacun se connecte avec un nom d'utilisateur généré, comme jade-falcon-42. L'application ne connaît donc jamais son nom.",

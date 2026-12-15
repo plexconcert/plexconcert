@@ -112,7 +112,11 @@ CSS = """
 .pc-lessons{list-style:none;margin:.35rem 0 0;padding:0;display:flex;flex-direction:column;gap:.55rem;font-size:.97rem;line-height:1.35}
 .pc-lessons li{display:grid;grid-template-columns:1.6rem 1fr;align-items:baseline;opacity:.85}
 .pc-lessons span{font-size:.78rem;font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums}
-
+.pc-why{margin-top:2.5rem}
+.pc-why>div{display:grid;grid-template-columns:3fr 4.5fr 4.5fr;gap:1rem 2.5rem;padding:1.6rem 0;border-top:1px solid rgba(11,37,64,.14)}
+.pc-why h3{margin:0;font-size:1.25rem;overflow-wrap:break-word}.pc-why p{margin:0;text-wrap:pretty}.pc-why p+p{margin-top:.3rem;opacity:.82}
+.pc-why>div>*{min-width:0}
+@media(max-width:860px){.pc-why>div{grid-template-columns:1fr;gap:.9rem}}
 #lessons .pc-cards{align-items:stretch}#lessons .pc-cards>div{gap:.4rem}
 .pc-cards .pill{margin-top:auto}
 /* spacing: footer mark, demo links, labels above headings, dark sections */
@@ -228,6 +232,9 @@ def home_main(lang: str) -> str:
     demos = (f'<div><h3>{t["demo_learner_h3"]}</h3><p>{t["demo_learner_p"]}</p><a class="pill" href="{sym("learner", lang)}">{t["try_learner"]} ›</a></div>'
              f'<div class="hl"><h3>{t["demo_hr_h3"]}</h3><p>{t["demo_hr_p"]}</p><a class="pill" href="{sym("hr", lang)}">{t["try_hr"]} ›</a></div>')
     cards = "".join(f"<div><h3>{a}</h3><p>{b}</p></div>" for a, b in h["offer"])
+    w = h["why"]  # five perspectives: who, why change can be hard, how the program can help
+    why = "\n".join(f'  <div><h3>{a}</h3><div><p class="pc-n">{w["hard"]}</p><p>{b}</p></div>'
+                    f'<div><p class="pc-n">{w["helps"]}</p><p>{c}</p></div></div>' for a, b, c in w["rows"])
     steps = "\n".join(f"    <li><h3>{a}</h3><p>{b}</p></li>" for a, b in h["steps"])
     incl = "\n".join(f"    <li>{i}</li>" for i in h["incl"])
     faq = "\n".join(f"    <details><summary>{q}</summary><p>{a}</p></details>" for q, a in h["faq"])
@@ -241,6 +248,13 @@ def home_main(lang: str) -> str:
   <div class="act"><a class="pill" href="#contact">{h["cta1"]}</a><a class="pill quiet" href="#demo">{h["cta2"]}</a></div>
 </div></div>
 <div class="wrap"><dl class="pc-facts">{facts}</dl></div>
+
+<section id="change"><div class="wrap">
+  <div class="head"><h2>{w["h2"]}</h2><p class="sub">{w["sub"]}</p></div>
+  <div class="pc-why">
+{why}
+  </div>
+</div></section>
 
 <section class="on-dark signal" id="training"><div class="wrap">
   <div class="head"><div><p class="kicker">{h["training_kicker"]}</p>
@@ -354,6 +368,8 @@ def llms() -> str:
     offer = "\n".join(f"- {t}: {p}" for t, p in h["offer"])
     steps = "\n".join(f"- {a}: {b}" for a, b in h["steps"])
     faq = "\n".join(f"- {q} {a}" for q, a in h["faq"])
+    w = h["why"]
+    why = "\n".join(f"- {a}: {b} {c}" for a, b, c in w["rows"])
     langs = ", ".join(f"[{HOME[c]['menu_name']}]({SITE}{'' if c == 'en' else c + '/'})" for c in LANGS)
     return f"""# PlexConcert
 
@@ -363,6 +379,12 @@ def llms() -> str:
 
 - AI training program (the main offer): {h["sub"]} Details, data protection and two clickable demos: {SITE}training/llms.txt
 {offer}
+
+## Why change can be hard, from five perspectives, and how the program can help
+
+{w["sub"]}
+
+{why}
 
 ## How it starts
 
