@@ -51,3 +51,7 @@ Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `tr
 4. Native review of the Spanish, French and Portuguese texts.
 
 Publishing takes the owner's explicit "publish".
+
+**Night mode** follows the device until someone uses the button in the bar; only that choice is kept (localStorage, named in the privacy text).
+Colours are variables in `assets/base.css`, the night values are in `build.py`. New CSS uses the variables, never fixed light colours.
+The certificate stays light, like paper.
