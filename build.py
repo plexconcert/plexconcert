@@ -91,11 +91,11 @@ CSS = """
 .pc-hero .sub{max-width:34rem;margin:1.5rem 0 0;font-size:clamp(1.05rem,1.6vw,1.2rem);color:rgba(242,246,249,.82)}
 .pc-hero .act{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2.2rem}
 .pc-hero .pill.quiet{background:rgba(255,255,255,.12);color:#fff}
-.pc-facts{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:0;border-bottom:1px solid rgba(11,37,64,.1)}
+.pc-facts{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:0;border-bottom:1px solid rgba(var(--line),.1)}
 .pc-facts div{padding:1.4rem 1.2rem 1.4rem 0}.pc-facts dt{font-size:.82rem;opacity:.6}.pc-facts dd{margin:.2rem 0 0;font-weight:650}
 .pc-facts small{display:block;font-weight:400;opacity:.65;font-size:.85rem}
 .pc-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.5rem}
-.pc-cards>div{background:#fff;border-radius:1.1rem;padding:1.7rem;display:flex;flex-direction:column;gap:.6rem;box-shadow:0 1px 0 rgba(11,37,64,.06)}
+.pc-cards>div{background:var(--card);border-radius:1.1rem;padding:1.7rem;display:flex;flex-direction:column;gap:.6rem;box-shadow:0 1px 0 rgba(var(--line),.06)}
 .pc-cards h3{margin:0;font-size:1.25rem}.pc-cards p{margin:0;opacity:.78}
 .pc-cards .pill{align-self:flex-start;margin-top:auto}
 .pc-cards>div.hl{background:var(--night);color:#f2f6f9}.pc-cards>div.hl p{opacity:.8}
@@ -103,17 +103,17 @@ CSS = """
 .pc-about{display:flex;gap:1.25rem;align-items:center;max-width:46rem}.pc-about .pc-mark{width:3.5rem;height:3.5rem}
 .pc-about h2{margin:0 0 .4rem}.pc-about p{margin:0;opacity:.8}
 .pc-priv{display:grid;gap:1.25rem;margin:2.5rem 0 clamp(3rem,7vw,5rem)}
-.pc-priv>div{border:1px solid rgba(11,37,64,.12);border-radius:1rem;padding:1.5rem}
-.pc-priv h2{font-size:1.35rem;margin:0 0 .3rem;display:flex;gap:.6rem;align-items:baseline}.pc-priv h2 small{font-size:.8rem;font-weight:650;color:var(--teal)}
+.pc-priv>div{border:1px solid rgba(var(--line),.12);border-radius:1rem;padding:1.5rem}
+.pc-priv h2{font-size:1.35rem;margin:0 0 .3rem;display:flex;gap:.6rem;align-items:baseline}.pc-priv h2 small{font-size:.8rem;font-weight:650;color:var(--label)}
 .pc-priv p{margin:.4rem 0 0;opacity:.82}.pc-priv b{font-weight:650}
 .signoff .pc-mark{width:clamp(5rem,12vw,7rem);height:auto;margin-bottom:1.5rem}
 .pc-four{grid-template-columns:repeat(4,1fr)}.pc-two{grid-template-columns:1fr 1fr}
-.pc-n{font-size:.8rem;font-weight:650;color:var(--teal);opacity:1 !important}
+.pc-n{font-size:.8rem;font-weight:650;color:var(--label);opacity:1 !important}
 .pc-lessons{list-style:none;margin:.35rem 0 0;padding:0;display:flex;flex-direction:column;gap:.55rem;font-size:.97rem;line-height:1.35}
 .pc-lessons li{display:grid;grid-template-columns:1.6rem 1fr;align-items:baseline;opacity:.85}
-.pc-lessons span{font-size:.78rem;font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums}
+.pc-lessons span{font-size:.78rem;font-weight:650;color:var(--label);font-variant-numeric:tabular-nums}
 .pc-why{margin-top:2.5rem}
-.pc-why>div{display:grid;grid-template-columns:3fr 4.5fr 4.5fr;gap:1rem 2.5rem;padding:1.6rem 0;border-top:1px solid rgba(11,37,64,.14)}
+.pc-why>div{display:grid;grid-template-columns:3fr 4.5fr 4.5fr;gap:1rem 2.5rem;padding:1.6rem 0;border-top:1px solid rgba(var(--line),.14)}
 .pc-why h3{margin:0;font-size:1.25rem;overflow-wrap:break-word}.pc-why p{margin:0;text-wrap:pretty}.pc-why p+p{margin-top:.3rem;opacity:.82}
 .pc-why>div>*{min-width:0}
 @media(max-width:860px){.pc-why>div{grid-template-columns:1fr;gap:.9rem}}
@@ -127,7 +127,7 @@ footer .signoff{padding-top:clamp(3rem,6vw,4.5rem)}
 .tr-parts{margin-top:1.75rem}
 .hr-card .hr-form select,.hr-card .hr-form input.wide{flex:1 1 100%}
 .pc-priv h2 small{font-family:var(--sans)}
-#demo .pc-cards>div:not(.hl){box-shadow:inset 0 0 0 1px rgba(11,37,64,.14)}
+#demo .pc-cards>div:not(.hl){box-shadow:inset 0 0 0 1px rgba(var(--line),.14)}
 .pc-cards>div>p:has(+.pill){margin-bottom:.9rem}
 @media(max-width:600px){.pc-about{flex-direction:column;align-items:flex-start}}
 .pc-hero .sub,.sub,.pc-cards p{text-wrap:pretty}.pc-cards p{overflow-wrap:break-word}
@@ -138,8 +138,41 @@ footer .signoff{padding-top:clamp(3rem,6vw,4.5rem)}
  .hr-form input,.hr-form input.code,.hr-form select{flex:1 1 100%}.hr-sec,.hr-sum{padding-left:16px;padding-right:16px}h1,h2{overflow-wrap:break-word}}
 @media(max-width:360px){.dhero h1,.hero h1,.pc-hero h1{font-size:2.1rem}h2,.head h2{font-size:1.8rem}.hr-stats{grid-template-columns:1fr !important}}
 @media(max-width:1000px){.pc-four{grid-template-columns:1fr 1fr}}
+/* design review 2026-12-16: balanced headlines, calmer price, labels of the five perspectives once on wide screens */
+h1,h2,.said{text-wrap:balance}
+.pc-facts dt{opacity:.72}.pc-facts small{opacity:.75}
+.hint,.facts dt,.facts dd small,.tr-parts small,.a-head span,.hr-head .who span{opacity:.75}.pc-lessons li{opacity:1}
+.price .amount.word{font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.1}
+.pc-about{align-items:flex-start}.pc-about .pc-mark{margin-top:.2rem}
+@media(min-width:861px){.pc-why>div+div .pc-n{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.pc-why>div+div .pc-n+p{margin-top:0}
+ .pc-why>div:first-child{align-items:end}.pc-why>div:first-child h3{align-self:start;padding-top:1.5rem}.pc-why>div:first-child>div{align-self:start}}
+/* day and night: the button follows the device until someone chooses */
+.daynight{flex:none;display:grid;place-items:center;width:2.2rem;height:2.2rem;border:0;border-radius:.5rem;background:none;color:inherit;cursor:pointer;padding:0}
+.daynight:hover{background:rgba(var(--line),.07)}.daynight svg{width:1.15rem;height:1.15rem}.daynight .sun{display:none}
+[data-theme=dark] .daynight .sun{display:block}[data-theme=dark] .daynight .moon{display:none}
+html:not([data-theme]) .daynight{display:none}
+@media(max-width:359px){.bar .daynight{width:1.9rem}}
+.bar .wrap{gap:.8rem}.bar .langs{margin:0}
+@media(max-width:1060px){.bar nav{display:none}}
+[data-theme=dark]{color-scheme:dark;--page:#0e1c2b;--card:#182a3d;--glass:14,28,43;--line:205,222,238;--ink:#e9f0f6;--navy:#9cc7ee;--mist:#132436;--ice:#1b3247;
+ --soft:#a9bac9;--text2:#c3d1dd;--off:#7f91a2;--label:#8ccdc7;--ok:#9fdcc4;--ok-bg:#16382f;--warn:#ffc48a;--warn-bg:#43290f;--new:#2b2a22;--edge:#34485b}
+[data-theme=dark] .pc-cards>div.hl{box-shadow:inset 0 0 0 1px rgba(var(--line),.16)}
+[data-theme=dark] :is(.a-head,.hr-head) svg [fill="#144574"]{fill:#6fa6da}
+@media(max-width:860px){.pc-facts{padding:.8rem 0}.pc-facts div{padding:.6rem 1rem .6rem 0}}
+[data-theme=dark] .phone,[data-theme=dark] .hrapp{box-shadow:0 24px 60px rgba(0,0,0,.4)}
 @media(max-width:860px){.pc-facts{grid-template-columns:1fr 1fr}.pc-cards,.pc-four,.pc-two{grid-template-columns:1fr}}
 """
+
+# the theme is set before the page is painted; only a choice made with the button is remembered, on the device
+THEME_HEAD = ('<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}'
+              'document.documentElement.dataset.theme=t==="dark"||t==="light"?t:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"})()</script>')
+THEME_JS = ('<script>(function(){var h=document.documentElement,b=document.querySelector(".daynight"),m=matchMedia("(prefers-color-scheme: dark)");'
+            'function show(){b.setAttribute("aria-pressed",h.dataset.theme==="dark")}show();'
+            'b.addEventListener("click",function(){h.dataset.theme=h.dataset.theme==="dark"?"light":"dark";show();try{localStorage.setItem("theme",h.dataset.theme)}catch(e){}});'
+            'm.addEventListener("change",function(e){var t;try{t=localStorage.getItem("theme")}catch(x){}if(!t){h.dataset.theme=e.matches?"dark":"light";show()}})})();</script>')
+DAYNIGHT = ('<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>'
+            '<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/>'
+            '<path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>')
 
 LANGS_JS = ('<script>(function(){var d=document.querySelector("details.langs");if(!d)return;document.addEventListener("click",'
             'function(e){if(!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.open=false})})();</script>')
@@ -170,12 +203,14 @@ def frame(kind: str, lang: str, title: str, desc: str, nav: str, main: str, scri
 <meta property="og:type" content="website"><meta property="og:url" content="{here}"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+{THEME_HEAD}
 </head>
 <body>
 <header class="bar"><div class="wrap">
   <a class="brand" href="{home}">{MARK}<span class="pc-name"><b>Plex</b>Concert</span></a>
   <nav>{nav}</nav>
   {menu(kind, lang)}
+  <button class="daynight" type="button" aria-label="{s["night"]}" title="{s["night"]}">{DAYNIGHT}</button>
   <a class="pill sm" href="{home}#contact">{s["cta"]}</a>
 </div></header>
 
@@ -189,6 +224,7 @@ def frame(kind: str, lang: str, title: str, desc: str, nav: str, main: str, scri
 
 <div class="dock"><a class="pill" href="{home}#contact">{s["cta"]}</a></div>
 {LANGS_JS}
+{THEME_JS}
 {scripts}
 </body>
 </html>

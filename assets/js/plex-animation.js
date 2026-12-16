@@ -295,6 +295,7 @@
 
       this.anchorX = qLeft + Math.random() * (qRight - qLeft);
       this.anchorY = qTop + Math.random() * (qBot - qTop);
+      if (first) this.anchorX = width * (0.68 + Math.random() * 0.17);  // well clear of the headline
       if (first && width < 700) {  // phones: the free space above the name, clear of text and buttons
         this.lastQuadrant = 1;
         this.anchorX = width * 0.7;
