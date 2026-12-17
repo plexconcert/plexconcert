@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; media-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="theme-color" content="#fcf8ee"><title>Lektion 6: Was KI ist</title><link rel="stylesheet" href="player.css"></head><body>
+<header><button class="leiste" id="back" aria-label="Zurück"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7l7 7"/></svg></button><span class="wo">Lektion 6 von 21</span><div class="dots" id="dots" role="img"></div><button class="leiste" id="menu" aria-haspopup="dialog">Menü</button></header>
+<dialog id="blatt" aria-labelledby="bt"><h2 id="bt">Menü</h2><p class="klein">Lektion 6 von 21: Was KI ist</p>
+<fieldset><legend>Sprache</legend><div class="wahlen"><label><input type="radio" name="sprache" checked><span>Deutsch</span></label><label><input type="radio" name="sprache" disabled><span>English<small>folgt</small></span></label><label><input type="radio" name="sprache" disabled><span>Français<small>folgt</small></span></label></div></fieldset>
+<fieldset><legend>Stimme</legend><div class="wahlen"><label><input type="radio" name="stimme" value="f" checked><span>weiblich</span></label><label><input type="radio" name="stimme" value="m"><span>männlich</span></label></div></fieldset>
+<fieldset><legend>Farbe</legend><div class="farben" id="sw"></div></fieldset>
+<div class="privat"><b>Privates Gespräch</b><p>Du kannst mit Andreas sprechen, dem Autor dieses Kurses. Deine Firma erfährt von uns nicht, wer fragt.</p><p class="klein">In diesem Beispiel gibt es noch keinen Link.</p></div>
+<button class="b" id="zu">Fertig</button></dialog>
+<main id="m"></main><p class="sr" id="live" aria-live="polite"></p>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="stift" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter></svg>
+<script src="lektion-06.js"></script><script src="player.js"></script></body></html>

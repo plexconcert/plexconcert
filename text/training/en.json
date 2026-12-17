@@ -102,6 +102,7 @@
       "signin": ["Signing in", "People from HR's prepared list sign in with the username and starting password HR gave them, and set their own password the first time."],
       "intro": ["The first screen", "It says plainly that the course is mandatory, what each lesson gives, and what HR can see. Skeptics are taken seriously from the first minute."],
       "plan": ["The lesson plan", "One lesson unlocks each working day. Missed lessons stay open, so nobody falls behind for good. The deadline is the same for everyone in the group."],
+      "lesson": ["The real lesson 6", "This is the lesson as learners get it: a quiet minute to begin, a short story, a small game, drawings with a voice and a note for the private sheet. Voice and colour are in the menu. The sample is in German for now. On a phone it opens full screen."],
       "video": ["No skipping ahead", "The video can be paused and rewound, but not skipped ahead until it has been watched. Only then does Continue appear. The server checks this too."],
       "question": ["Questions between the parts", "Every part is followed by a question. A wrong answer is explained and tried again until it is right. Every attempt is saved."],
       "done": ["How every lesson works", "Short parts and questions take turns, about 10 minutes in all. After lesson 21 the certificate can be downloaded, with a short check code for HR."]
@@ -152,6 +153,7 @@
     "lesson_of": "Lesson {n} of 21",
     "step_of": "Step {n} of 5", "demo_step": "Demo: step {n} of {all}", "demo_left": "{n} steps left", "demo_left_1": "1 step left", "demo_last": "last step",
     "back_plan": "Back to the lesson plan",
+    "finish_lesson": "Finish lesson",
     "play": "Play",
     "pause": "Pause",
     "video_pos": "Video position",
@@ -176,7 +178,7 @@
     "attempts_0": "Every attempt is saved.",
     "attempts_n": "Attempt {n} saved",
     "done_h1": "That's the idea.",
-    "done_p": "In the real lesson, three more short parts with questions follow. Lesson {n} unlocks tomorrow morning.",
+    "done_p": "Lesson {n} unlocks tomorrow morning.",
     "certificate": "Download my certificate"
   },
   "hr": {

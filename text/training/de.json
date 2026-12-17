@@ -102,6 +102,7 @@
       "signin": ["Anmelden", "Personen aus der vorbereiteten Liste der Personalabteilung melden sich mit dem Benutzernamen und Startpasswort an, die sie von der Personalabteilung erhalten haben, und legen beim ersten Mal ein eigenes Passwort fest."],
       "intro": ["Der erste Bildschirm", "Er sagt klar, dass der Kurs verpflichtend ist, was jede Lektion bringt und was die Personalabteilung sehen kann. Skeptiker werden von der ersten Minute an ernst genommen."],
       "plan": ["Der Lektionsplan", "Jeden Arbeitstag wird eine Lektion freigeschaltet. Verpasste Lektionen bleiben offen, damit niemand dauerhaft zurückfällt. Die Frist ist für alle in der Gruppe gleich."],
+      "lesson": ["Die echte Lektion 6", "So bekommen die Teilnehmenden die Lektion: eine ruhige Minute zum Anfang, eine kurze Geschichte, ein kleines Spiel, Zeichnungen mit Stimme und ein Gedanke für das private Blatt. Stimme und Farbe stehen im Menü. Auf dem Handy öffnet sie sich im Vollbild."],
       "video": ["Kein Vorspulen", "Das Video lässt sich anhalten und zurückspulen, aber erst vorspulen, wenn es ganz angesehen wurde. Erst dann erscheint Weiter. Der Server prüft das ebenfalls."],
       "question": ["Fragen zwischen den Teilen", "Auf jeden Teil folgt eine Frage. Nach einer falschen Antwort folgen eine Erklärung und ein neuer Versuch, bis die Antwort stimmt. Jeder Versuch wird gespeichert."],
       "done": ["So funktioniert jede Lektion", "Kurze Teile und Fragen wechseln sich ab, insgesamt etwa 10 Minuten. Nach Lektion 21 lässt sich das Zertifikat herunterladen, mit einem kurzen Prüfcode für die Personalabteilung."]
@@ -152,6 +153,7 @@
     "lesson_of": "Lektion {n} von 21",
     "step_of": "Schritt {n} von 5", "demo_step": "Demo: Schritt {n} von {all}", "demo_left": "noch {n} Schritte", "demo_left_1": "noch 1 Schritt", "demo_last": "letzter Schritt",
     "back_plan": "Zurück zum Lektionsplan",
+    "finish_lesson": "Lektion abschließen",
     "play": "Abspielen",
     "pause": "Pause",
     "video_pos": "Videoposition",
@@ -176,7 +178,7 @@
     "attempts_0": "Jeder Versuch wird gespeichert.",
     "attempts_n": "Versuch {n} gespeichert",
     "done_h1": "Das ist das Prinzip.",
-    "done_p": "In der echten Lektion folgen drei weitere kurze Teile mit Fragen. Lektion {n} wird morgen früh freigeschaltet.",
+    "done_p": "Lektion {n} wird morgen früh freigeschaltet.",
     "certificate": "Mein Zertifikat herunterladen"
   },
   "hr": {

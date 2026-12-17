@@ -17,6 +17,11 @@ Earlier work is in the git history.
 
 ### Changed
 
+- Learner demo: "Start lesson 6" and the direct link now open the real lesson 6 (owner, 2026-12-17) instead of a
+  mock video and one question: the German sample with voice, drawings, a small game and questions, copied from
+  `ai_training`. On wide screens it runs inside the demo phone, on phones (under 700 px) full screen, so nobody needs
+  landscape mode. The demo now has 6 steps instead of 7. Clicked through the first steps on desktop and phone, voice
+  files load; the sound itself was not listened to. The lesson is German only; the other languages say so.
 - Training page and HR demo: where the weekly email to HR is mentioned, it now says that email is not encrypted, in
   all five languages (owner, 2026-12-17). Not yet published.
 - Training page: a direct link "Open lesson 6 directly" under the learner demo; the demo opens straight on the

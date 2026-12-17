@@ -102,6 +102,7 @@
       "signin": ["Iniciar sesión", "Las personas de la lista preparada de Recursos Humanos inician sesión con el nombre de usuario y la contraseña inicial que les dio Recursos Humanos, y definen su propia contraseña la primera vez."],
       "intro": ["La primera pantalla", "Dice con claridad que el curso es obligatorio, qué aporta cada lección y qué puede ver Recursos Humanos. A los escépticos se les toma en serio desde el primer minuto."],
       "plan": ["El plan de lecciones", "Cada día laborable se desbloquea una lección. Las lecciones perdidas siguen abiertas, así que nadie se queda atrás para siempre. El plazo es el mismo para todo el grupo."],
+      "lesson": ["La lección 6 real", "Así reciben la lección las personas participantes: un minuto tranquilo para empezar, una historia corta, un pequeño juego, dibujos con voz y una idea para la hoja privada. La voz y el color están en el menú. Por ahora, el ejemplo está en alemán. En el teléfono se abre en pantalla completa."],
       "video": ["Sin adelantar", "El video se puede pausar y rebobinar, pero no adelantar hasta haberlo visto. Solo entonces aparece Continuar. El servidor también lo comprueba."],
       "question": ["Preguntas entre las partes", "Después de cada parte hay una pregunta. Una respuesta incorrecta se explica y se vuelve a intentar hasta acertar. Cada intento se guarda."],
       "done": ["Cómo funciona cada lección", "Se alternan partes cortas y preguntas, unos 10 minutos en total. Después de la lección 21 se puede descargar el certificado, con un código de verificación corto para Recursos Humanos."]
@@ -152,6 +153,7 @@
     "lesson_of": "Lección {n} de 21",
     "step_of": "Paso {n} de 5", "demo_step": "Demo: paso {n} de {all}", "demo_left": "faltan {n} pasos", "demo_left_1": "falta 1 paso", "demo_last": "último paso",
     "back_plan": "Volver al plan de lecciones",
+    "finish_lesson": "Terminar la lección",
     "play": "Reproducir",
     "pause": "Pausa",
     "video_pos": "Posición del video",
@@ -176,7 +178,7 @@
     "attempts_0": "Cada intento se guarda.",
     "attempts_n": "Intento {n} guardado",
     "done_h1": "Esa es la idea.",
-    "done_p": "En la lección real siguen tres partes cortas más con preguntas. La lección {n} se desbloquea mañana por la mañana.",
+    "done_p": "La lección {n} se desbloquea mañana por la mañana.",
     "certificate": "Descargar mi certificado"
   },
   "hr": {

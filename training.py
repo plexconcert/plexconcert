@@ -78,7 +78,8 @@ CSS = """
 .dsteps{position:sticky;top:56px;z-index:5;background:var(--page);padding:.7rem 0 .75rem;margin-top:1rem}.dsteps p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1rem;margin:0 0 .45rem;font-size:.95rem}.dsteps div{display:flex;gap:.3rem}.dsteps i{flex:1;height:.4rem;border-radius:99px;background:rgba(var(--line),.15)}.dsteps i.on{background:var(--orange)}.dsteps+.dgrid{margin-top:.5rem}.dsteps+.dgrid .explain{top:9rem}
 .switch{margin-top:2rem}
 .a-head{display:flex;align-items:center;gap:10px;padding:16px 24px 0}.a-head b{font-weight:650}.a-head span{opacity:.6;font-weight:400}
-.a-top{background:var(--ice);padding:16px 24px 24px}.a-body{padding:16px 24px 0;flex:1}.a-foot{padding:16px 24px 22px;display:flex;flex-direction:column;gap:10px}
+.a-top{background:var(--ice);padding:16px 24px 24px}.a-body{padding:16px 24px 0;flex:1}
+.a-lesson{display:block;width:100%;flex:1;min-height:600px;border:0;border-top:1px solid rgba(var(--line),.1);border-bottom:1px solid rgba(var(--line),.1);background:#fcf8ee}.a-foot{padding:16px 24px 22px;display:flex;flex-direction:column;gap:10px}
 .a-kick{margin:6px 0 0;font-size:13px;font-weight:650;color:var(--navy)}
 .a-h1{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.12;letter-spacing:-.02em;margin:6px 0 0}.a-h1 b{font-weight:700}
 .a-p{margin:10px 0 0;color:var(--text2);font-size:15.5px}.a-small{margin:0;font-size:13px;color:var(--soft)}
@@ -293,10 +294,11 @@ LEARNER_JS = r"""
 var S=__S__, L=S.lang, D=S.demo, T=S.learner;
 var app=document.getElementById("app"), ex=document.getElementById("explain");
 var RABBIT=__RABBIT__;
-var ORDER=["join","code","intro","plan","video","question","done"];
+var ORDER=["join","code","intro","plan","lesson","done"];
+var LESSON="/training/lesson-6/";
 var NAMES=[["amber-river-17","jade-falcon-42","slate-heron-63","coral-meadow-28","ivory-cedar-51"],["copper-fjord-34","silver-birch-76","ochre-lark-19","teal-glacier-85","mint-valley-47"]];
-var LEN=160, st, timer;
-function fresh(){st={screen:"join",set:0,picked:1,pos:0,max:0,playing:false,warn:false,msg:"",q:null,res:null,tries:0};}
+var st;
+function fresh(){st={screen:"join",set:0,picked:1,res:null};}
 function day(n){var d=new Date(Date.UTC(2027,0,4)),k=1;while(k<n){d.setUTCDate(d.getUTCDate()+1);var w=d.getUTCDay();if(w>0&&w<6)k++;}return d;}
 function fmt(d,y){return new Intl.DateTimeFormat(L,{weekday:"short",day:"numeric",month:"short",year:y?"numeric":undefined,timeZone:"UTC"}).format(d);}
 var FINISH=fmt(new Date(Date.UTC(2027,1,8)),true);
@@ -331,21 +333,10 @@ plan:function(){var done=st.screen==="plan"&&st.res==="right"?6:5, bars="", rows
  var next=done+1;
  return '<div class="a-top" style="padding-top:18px"><p class="a-kick" style="margin:0">'+user()+' · '+D.course+'</p><h1 class="a-h1">'+T.plan_h1+'</h1><div class="a-meta"><span>'+f(T.plan_done,{done:done})+'</span><span>'+f(T.plan_finish,{date:FINISH})+'</span></div><div class="a-bars" aria-hidden="true">'+bars+'</div></div>'+
  '<div class="a-body" style="padding-top:8px"><ol class="a-plan">'+rows+'</ol></div>'+
- '<div class="a-foot">'+(next===6?'<button type="button" class="a-btn" data-go="video">'+f(T.start_lesson,{n:6})+'</button>':'<button type="button" class="a-btn" disabled>'+f(T.start_lesson,{n:next})+' · '+fmt(day(next))+'</button>')+'</div>';},
-video:function(){var ended=st.max>=LEN;
- return lessonTop(1)+'<div class="a-body"><div class="a-video"><div class="a-screen"><span class="tv"></span><span class="tick" id="tick"></span>'+
- '<button type="button" class="a-play" id="play" aria-label="'+T.play+'"></button></div>'+
- '<div class="a-ctrl"><div class="a-track"><span class="bg"></span><span class="w" id="w"></span><span class="p" id="p"></span><input type="range" min="0" max="'+LEN+'" step="1" value="'+st.pos+'" id="scrub" aria-label="'+T.video_pos+'"></div>'+
- '<div class="a-time"><span id="time"></span><span>'+T.speed+'</span></div></div></div>'+
- '<p class="a-msg" id="msg" role="status"></p><details class="a-details"><summary>'+T.transcript+'</summary><p>'+T.transcript_p+'</p></details></div>'+
- '<div class="a-foot" id="vfoot"></div>';},
-question:function(){var right=st.res==="right";
- var opts=T.q_options.map(function(o,i){return '<button type="button" data-q="'+i+'" aria-pressed="'+(st.q===i)+'"><i></i><span>'+o+'</span></button>';}).join("");
- var fb=st.res==="wrong"?'<div class="a-fb bad"><b>'+T.wrong_h+'</b><p>'+T.wrong_p+'</p><button type="button" data-go="video">'+T.watch_again+'</button></div>':right?'<div class="a-fb ok"><b>'+T.right_h+'</b><p>'+T.right_p+'</p></div>':"";
- return lessonTop(2)+'<div class="a-body" style="padding-top:4px"><p class="a-kick">'+T.q_kicker+'</p><p style="font-weight:650;font-size:17px;margin:4px 0 0;line-height:1.35">'+T.q_h1+'</p>'+
- '<fieldset class="a-opts"><legend>'+T.q_pick+'</legend>'+opts+'</fieldset>'+fb+'</div>'+
- '<div class="a-foot"><p class="a-small">'+(st.tries?f(T.attempts_n,{n:st.tries}):T.attempts_0)+'</p>'+
- (right?'<button type="button" class="a-btn" data-go="done">'+T.continue+'</button>':'<button type="button" class="a-btn" data-act="check"'+(st.q===null?" disabled":"")+'>'+T.check+'</button>')+'</div>';},
+ '<div class="a-foot">'+(next===6?'<button type="button" class="a-btn" data-act="lesson">'+f(T.start_lesson,{n:6})+'</button>':'<button type="button" class="a-btn" disabled>'+f(T.start_lesson,{n:next})+' · '+fmt(day(next))+'</button>')+'</div>';},
+lesson:function(){return '<div class="a-top" style="padding-top:12px;padding-bottom:10px"><div class="a-meta" style="margin:0"><button type="button" data-go="plan" style="background:none;border:0;padding:0;color:var(--navy);font:600 13.5px var(--sans);cursor:pointer">‹ '+T.back_plan+'</button></div></div>'+
+ '<iframe class="a-lesson" id="lessonframe" title="'+f(T.lesson_of,{n:6})+'"></iframe>'+
+ '<div class="a-foot"><button type="button" class="a-btn" data-act="finish">'+T.finish_lesson+'</button></div>';},
 done:function(){return head()+'<div class="a-top"><p class="a-kick">'+f(T.lesson_of,{n:6})+'</p><h1 class="a-h1">'+T.done_h1+'</h1><p class="a-p">'+f(T.done_p,{n:7})+'</p></div>'+
  '<div class="a-body"><dl class="a-dl"><div><dt>'+T.f_finish+'</dt><dd>'+FINISH+'</dd></div></dl></div>'+
  '<div class="a-foot">'+soon(T.certificate)+'<button type="button" class="a-btn" data-act="toplan">'+T.back_plan+'</button></div>';}
@@ -355,37 +346,24 @@ function explain(){var k=st.screen, e=T.explain[k], i=ORDER.indexOf(k==="signin"
  left=all-1-i;
  document.getElementById("dsteps").innerHTML='<p><b>'+f(T.demo_step,{n:i+1,all:all})+'</b><span>'+(left>1?f(T.demo_left,{n:left}):left?T.demo_left_1:T.demo_last)+'</span></p><div aria-hidden="true">'+ORDER.map(function(s,j){return '<i class="'+(j<=i?"on":"")+'"></i>';}).join("")+'</div>';
  ex.innerHTML='<span class="tag-demo">'+D.bar_label+'</span><h2>'+e[0]+'</h2><p>'+e[1]+'</p>';}
-function render(){app.innerHTML=screens[st.screen]();explain();if(st.screen==="video")paint();}
-function go(s){if(s!=="video")stop();st.screen=s;if(s==="video"){st.msg="";st.warn=false;}render();app.scrollTop=0;
+function render(){app.innerHTML=screens[st.screen]();explain();var fr=document.getElementById("lessonframe");if(fr)fr.src=LESSON;}
+function go(s){st.screen=s;render();app.scrollTop=0;
  var r=app.getBoundingClientRect();if(r.top<110)window.scrollTo({top:window.scrollY+r.top-130,behavior:"smooth"});}
-function mmss(t){return Math.floor(t/60)+":"+String(t%60).padStart(2,"0");}
-function paint(){var ended=st.max>=LEN, el=function(id){return document.getElementById(id);};
- if(!el("p"))return;
- el("p").style.width=(st.pos/LEN*100)+"%";el("w").style.width=(st.max/LEN*100)+"%";el("scrub").value=st.pos;
- el("tick").style.left=(96+Math.round(st.pos/LEN*110))+"px";el("time").textContent=mmss(st.pos)+" / "+mmss(LEN);
- el("play").innerHTML=st.playing?'<svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" fill="#1c1204"/><rect x="14" y="5" width="4" height="14" fill="#1c1204"/></svg>':'<svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="#1c1204"/></svg>';
- el("play").setAttribute("aria-label",st.playing?T.pause:T.play);el("play").style.opacity=st.playing?.4:1;
- el("msg").textContent=st.msg;el("msg").className="a-msg"+(st.warn?" warn":"");
- el("vfoot").innerHTML=ended?'<button type="button" class="a-btn" data-go="question">'+T.continue+'</button>':'<button type="button" class="a-btn" disabled>'+T.continue_wait+'</button>';}
-function stop(){st&&(st.playing=false);clearInterval(timer);timer=null;}
-function play(){if(st.pos>=LEN)st.pos=0;st.playing=true;clearInterval(timer);
- timer=setInterval(function(){st.pos=Math.min(LEN,st.pos+2);st.max=Math.max(st.max,st.pos);
-  if(st.pos>=LEN){stop();st.msg=T.watched;st.warn=false;}paint();},250);paint();}
+function small(){return window.innerWidth<700;}
+function openLesson(replace){if(small()){replace?location.replace(LESSON):location.assign(LESSON);}else go("lesson");}
 app.addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.getAttribute("aria-disabled")==="true"||b.disabled)return;
  if(b.dataset.go){go(b.dataset.go);return;}
  if(b.dataset.pick){st.picked=+b.dataset.pick;render();return;}
- if(b.dataset.q){if(st.res!=="right"){st.q=+b.dataset.q;st.res=null;render();}return;}
  var a=b.dataset.act;
  if(a==="more"){st.set=1-st.set;st.picked=0;render();}
  else if(a==="signin"){st.set=0;st.picked=1;go("intro");}
- else if(a==="check"){if(st.q===null)return;st.tries++;st.res=st.q===T.q_right?"right":"wrong";render();}
+ else if(a==="lesson"){openLesson(false);}
+ else if(a==="finish"){st.res="right";go("done");}
  else if(a==="toplan"){go("plan");}
- else if(b.id==="play"){st.playing?(stop(),paint()):play();}});
-app.addEventListener("input",function(e){if(e.target.id!=="scrub")return;var v=+e.target.value;
- if(st.max>=LEN||v<=st.max+1){st.pos=v;st.warn=false;st.msg=st.max>=LEN?T.watched:"";}else{st.warn=true;st.msg=T.no_skip;}paint();});
-document.getElementById("restart").addEventListener("click",function(){stop();fresh();render();});
-fresh();if(location.hash==="#lesson-6")st.screen="video";render();
-window.addEventListener("hashchange",function(){if(location.hash==="#lesson-6")go("video");});
+});
+document.getElementById("restart").addEventListener("click",function(){fresh();render();});
+fresh();if(location.hash==="#lesson-6"){if(small())location.replace(LESSON);else st.screen="lesson";}render();
+window.addEventListener("hashchange",function(){if(location.hash==="#lesson-6")openLesson(false);});
 })();
 """
 

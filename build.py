@@ -504,6 +504,7 @@ def main() -> None:
     base = (HERE / "assets" / "base.css").read_text(encoding="utf-8")
     (OUT / "site.css").write_text(base + tr.CSS + CSS, encoding="utf-8")
     (OUT / "favicon.svg").write_text(FAVICON + "\n", encoding="utf-8")
+    shutil.copytree(HERE / "assets" / "lesson-6", OUT / "training" / "lesson-6")  # sample lesson 6 (German), copied from ai_training
     pages = {}
     for lang in LANGS:
         for kind in KINDS:

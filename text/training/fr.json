@@ -102,6 +102,7 @@
       "signin": ["Connexion", "Les personnes de la liste préparée par les RH se connectent avec le nom d'utilisateur et le mot de passe initial reçus des RH, puis choisissent leur propre mot de passe la première fois."],
       "intro": ["Le premier écran", "Il dit clairement que le cours est obligatoire, ce que chaque leçon apporte et ce que les RH peuvent voir. Les sceptiques sont pris au sérieux dès la première minute."],
       "plan": ["Le plan des leçons", "Une leçon se débloque chaque jour ouvré. Les leçons manquées restent ouvertes, personne ne prend donc un retard définitif. L'échéance est la même pour tout le groupe."],
+      "lesson": ["La vraie leçon 6", "Voici la leçon telle que les participants la reçoivent : une minute calme pour commencer, une courte histoire, un petit jeu, des dessins commentés et une pensée pour la feuille privée. La voix et la couleur sont dans le menu. Pour l'instant, l'exemple est en allemand. Sur un téléphone, elle s'ouvre en plein écran."],
       "video": ["Impossible d'avancer", "La vidéo peut être mise en pause et reculée, mais pas avancée tant qu'elle n'a pas été regardée. Ce n'est qu'ensuite que Continuer apparaît. Le serveur le vérifie aussi."],
       "question": ["Des questions entre les parties", "Chaque partie est suivie d'une question. Une mauvaise réponse est expliquée et on réessaie jusqu'à trouver la bonne. Chaque tentative est enregistrée."],
       "done": ["Le déroulé de chaque leçon", "Courtes parties et questions alternent, environ 10 minutes en tout. Après la leçon 21, le certificat peut être téléchargé, avec un code de vérification court pour les RH."]
@@ -152,6 +153,7 @@
     "lesson_of": "Leçon {n} sur 21",
     "step_of": "Étape {n} sur 5", "demo_step": "Démo : étape {n} sur {all}", "demo_left": "encore {n} étapes", "demo_left_1": "encore 1 étape", "demo_last": "dernière étape",
     "back_plan": "Retour au plan des leçons",
+    "finish_lesson": "Terminer la leçon",
     "play": "Lecture",
     "pause": "Pause",
     "video_pos": "Position de la vidéo",
@@ -176,7 +178,7 @@
     "attempts_0": "Chaque tentative est enregistrée.",
     "attempts_n": "Tentative {n} enregistrée",
     "done_h1": "Voilà le principe.",
-    "done_p": "Dans la vraie leçon, trois autres courtes parties avec des questions suivent. La leçon {n} se débloque demain matin.",
+    "done_p": "La leçon {n} se débloque demain matin.",
     "certificate": "Télécharger mon certificat"
   },
   "hr": {

@@ -102,6 +102,7 @@
       "signin": ["Entrar", "Pessoas da lista pronta do RH entram com o nome de usuário e a senha inicial que o RH entregou, e definem a própria senha na primeira vez."],
       "intro": ["A primeira tela", "Ela diz com clareza que o curso é obrigatório, o que cada lição oferece e o que o RH pode ver. Os céticos são levados a sério desde o primeiro minuto."],
       "plan": ["O plano de lições", "Uma lição é liberada a cada dia útil. Lições perdidas ficam abertas, então ninguém fica para trás de vez. O prazo é o mesmo para todos do grupo."],
+      "lesson": ["A lição 6 de verdade", "É assim que os participantes recebem a lição: um minuto tranquilo para começar, uma história curta, um pequeno jogo, desenhos com voz e uma ideia para a folha privada. A voz e a cor ficam no menu. Por enquanto, o exemplo está em alemão. No celular, ela abre em tela cheia."],
       "video": ["Sem adiantar", "O vídeo pode ser pausado e voltado, mas não adiantado até ter sido assistido. Só então aparece Continuar. O servidor também confere isso."],
       "question": ["Perguntas entre as partes", "Cada parte é seguida de uma pergunta. Uma resposta errada é explicada e tentada de novo até acertar. Cada tentativa é salva."],
       "done": ["Como cada lição funciona", "Partes curtas e perguntas se alternam, cerca de 10 minutos no total. Depois da lição 21, o certificado pode ser baixado, com um código de verificação curto para o RH."]
@@ -152,6 +153,7 @@
     "lesson_of": "Lição {n} de 21",
     "step_of": "Etapa {n} de 5", "demo_step": "Demo: etapa {n} de {all}", "demo_left": "faltam {n} etapas", "demo_left_1": "falta 1 etapa", "demo_last": "última etapa",
     "back_plan": "Voltar ao plano de lições",
+    "finish_lesson": "Concluir a lição",
     "play": "Reproduzir",
     "pause": "Pausar",
     "video_pos": "Posição do vídeo",
@@ -176,7 +178,7 @@
     "attempts_0": "Cada tentativa é salva.",
     "attempts_n": "Tentativa {n} salva",
     "done_h1": "A ideia é essa.",
-    "done_p": "Na lição real, vêm mais três partes curtas com perguntas. A lição {n} será liberada amanhã de manhã.",
+    "done_p": "A lição {n} será liberada amanhã de manhã.",
     "certificate": "Baixar meu certificado"
   },
   "hr": {
