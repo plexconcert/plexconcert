@@ -265,7 +265,7 @@ def page_main(lang: str) -> str:
 <section class="tiles-bg" id="demo"><div class="wrap">
   <div class="head"><div><p class="kicker"><span class="tag-demo">{p["demo_kicker"]}</span></p><h2>{p["demo_h2"]}</h2></div><p class="sub">{p["demo_sub"]}</p></div>
   <div class="tr-demos">
-    <div><h3>{p["demo_learner_h3"]}</h3><p>{p["demo_learner_p"]}</p><a class="pill" href="{file("learner", lang)}">{p["try_learner"]} ›</a></div>
+    <div><h3>{p["demo_learner_h3"]}</h3><p>{p["demo_learner_p"]}</p><a class="pill" href="{file("learner", lang)}">{p["try_learner"]} ›</a><p class="hint" style="margin-top:.9rem"><a class="more" href="{file("learner", lang)}#lesson-6">{p["demo_lesson"]} ›</a></p></div>
     <div><h3>{p["demo_hr_h3"]}</h3><p>{p["demo_hr_p"]}</p><a class="pill" href="{file("hr", lang)}">{p["try_hr"]} ›</a></div>
   </div>
 </div></section>
@@ -384,7 +384,8 @@ app.addEventListener("click",function(e){var b=e.target.closest("button");if(!b|
 app.addEventListener("input",function(e){if(e.target.id!=="scrub")return;var v=+e.target.value;
  if(st.max>=LEN||v<=st.max+1){st.pos=v;st.warn=false;st.msg=st.max>=LEN?T.watched:"";}else{st.warn=true;st.msg=T.no_skip;}paint();});
 document.getElementById("restart").addEventListener("click",function(){stop();fresh();render();});
-fresh();render();
+fresh();if(location.hash==="#lesson-6")st.screen="video";render();
+window.addEventListener("hashchange",function(){if(location.hash==="#lesson-6")go("video");});
 })();
 """
 

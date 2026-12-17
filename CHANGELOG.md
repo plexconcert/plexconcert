@@ -17,6 +17,8 @@ Earlier work is in the git history.
 
 ### Changed
 
+- Training page: a direct link "Open lesson 6 directly" under the learner demo; the demo opens straight on the
+  lesson 6 video (`learner/#lesson-6`) (owner, 2026-12-17).
 - Learner demo: the sample lesson is now lesson 6 "What AI is" instead of lesson 7 (owner, 2026-12-17); the plan
   shows 5 of 21 done, and "lesson 7 unlocks tomorrow" at the end. The HR demo still shows its group on lesson 7.
 

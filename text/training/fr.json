@@ -61,6 +61,7 @@
     "demo_hr_p": "Vous pouvez voir un groupe de 50 personnes par nom d'utilisateur, le lien d'inscription et son code, la liste préparée, et qui est en retard. Vous pouvez aussi vérifier un certificat et créer les rapports.",
     "try_learner": "Essayer en apprenant",
     "try_hr": "Essayer en RH",
+    "demo_lesson": "Ouvrir directement la leçon 6",
     "q_h2": "Questions",
     "faq": [
       ["Pourquoi des noms d'utilisateur plutôt que des noms ?", "Pour que l'application contienne le moins possible sur vos collaborateurs. Progression, réponses et certificats sont classés sous un nom d'utilisateur comme jade-falcon-42. Seule une personne disposant de la liste des RH, si elles en tiennent une, peut le relier à quelqu'un."],

@@ -61,6 +61,7 @@
     "demo_hr_p": "You can see a group of 50 by username, the sign-up link with its join code, the prepared list, and who is behind. You can also check a certificate and create the reports.",
     "try_learner": "Learner demo",
     "try_hr": "HR demo",
+    "demo_lesson": "Open lesson 6 directly",
     "q_h2": "Questions",
     "faq": [
       ["Why usernames instead of names?", "So the app holds as little about your employees as possible. Progress, answers and certificates are filed under a username like jade-falcon-42. Only someone with HR's list, if HR keeps one, can connect it to a person."],

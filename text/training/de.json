@@ -61,6 +61,7 @@
     "demo_hr_p": "Sie können eine Gruppe von 50 nach Benutzernamen sehen, den Anmeldelink mit Beitrittscode, die vorbereitete Liste und wer im Rückstand ist. Sie können auch ein Zertifikat prüfen und die Berichte erstellen.",
     "try_learner": "Demo für Teilnehmende",
     "try_hr": "Demo für HR",
+    "demo_lesson": "Lektion 6 direkt öffnen",
     "q_h2": "Fragen",
     "faq": [
       ["Warum Benutzernamen statt Namen?", "Damit die App so wenig wie möglich über Ihre Mitarbeitenden speichert. Fortschritt, Antworten und Zertifikate werden unter einem Benutzernamen wie jade-falcon-42 abgelegt. Nur wer die Liste der Personalabteilung hat, falls sie eine führt, kann ihn einer Person zuordnen."],

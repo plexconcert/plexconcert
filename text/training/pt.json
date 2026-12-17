@@ -61,6 +61,7 @@
     "demo_hr_p": "Você pode ver um grupo de 50 por nome de usuário, o link de inscrição com o código de acesso, a lista pronta e quem está atrasado. Também pode verificar um certificado e gerar os relatórios.",
     "try_learner": "Testar como participante",
     "try_hr": "Testar como RH",
+    "demo_lesson": "Abrir a lição 6 diretamente",
     "q_h2": "Perguntas",
     "faq": [
       ["Por que nomes de usuário em vez de nomes?", "Para que o app tenha o mínimo possível sobre os seus funcionários. Progresso, respostas e certificados ficam registrados sob um nome de usuário como jade-falcon-42. Só quem tem a lista do RH, se o RH tiver uma, consegue ligá-lo a uma pessoa."],
