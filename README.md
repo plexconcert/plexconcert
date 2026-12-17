@@ -50,8 +50,9 @@ Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `tr
 
 ## Before going live
 
-1. **Legal notice and privacy policy.** The privacy page says both "follow". A company site in the EU needs a
-   legal notice (Impressum) with name and address; the owner has to supply those.
+1. **Legal notice and privacy policy.** The company is named since 2026-12-17: PlexConcert LLC, Wyoming, filing ID
+   2026-001908435, address 5830 E 2nd St, Ste 7000 #33668, Casper, WY 82609 (footer, privacy page, `llms.txt`). Still missing
+   for an EU legal notice: the person who represents the company and a contact email; the full privacy policy also follows.
 2. **Contact form.** It posts to the owner's worker at `api.andreas.com.py/contact`. Its source
    (`~/Desktop/dev/andreas_com_py_v2/worker/src/index.js`) now allows `https://www.plexconcert.com` and
    `https://plexconcert.com`; the worker must be redeployed (`wrangler deploy`) before the form works here.
