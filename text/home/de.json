@@ -8,7 +8,7 @@
     "llms_link": "Für KI-Assistenten",
     "signoff": "Ruhig im Wandel. Klar bei der Arbeit.",
     "signoff_by": "PlexConcert · Andreas",
-    "night": "Nachtmodus"
+    "company_line": "PlexConcert LLC · eingetragen in Wyoming, USA · Filing ID 2026-001908435", "register_link": "Register von Wyoming", "night": "Nachtmodus"
   },
   "home": {
     "title": "PlexConcert: KI-Training für Teams",
@@ -246,6 +246,8 @@
     "site_p": "Kein Tracking, keine Analyse, keine Cookies. Schriften und Bilder kommen von dieser Website selbst; nichts wird von anderen Servern geladen. Die Website liegt bei GitHub Pages (GitHub, ein Teil von Microsoft); wie bei jedem Webhoster sehen dessen Server Ihre IP-Adresse, wenn Sie die Seite besuchen. Die Demos des Trainingsprogramms laufen vollständig in Ihrem Browser und senden nichts. Wenn Sie den Tag- oder Nachtmodus wählen, merkt sich Ihr Browser die Wahl auf Ihrem Gerät.",
     "app_h2": "Das Trainingsprogramm",
     "app_p": "Die Trainings-App speichert keine Namen oder E-Mail-Adressen der Teilnehmenden; sie melden sich mit generierten Benutzernamen an. Sie wird auf einem Server in der Schweiz gehostet werden. Ihre eigenen Datenschutzhinweise kommen mit der App.",
+    "company_h2": "Unternehmen",
+    "company_p": "PlexConcert wird von der PlexConcert LLC betrieben, einer im US-Bundesstaat Wyoming eingetragenen Gesellschaft mit beschränkter Haftung, Filing ID 2026-001908435. Anschrift: 5830 E 2nd St, Ste 7000 #33668, Casper, WY 82609, USA. Sie können den Eintrag mit der Filing ID im {register}Unternehmensregister von Wyoming{/register} prüfen.",
     "later_h2": "Was noch folgt",
     "later_p": "Eine vollständige Datenschutzerklärung und das Impressum folgen: wer verantwortlich ist, was ich über Kundinnen und Kunden speichere und wie lange."
   }

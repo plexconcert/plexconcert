@@ -31,6 +31,7 @@ import training as tr
 HERE = Path(__file__).parent
 OUT = HERE / "site"
 DOMAIN = "www.plexconcert.com"
+REGISTER = "https://wyobiz.wyo.gov/Business/FilingSearch.aspx"  # Wyoming business register; search by filing ID 2026-001908435
 SITE = f"https://{DOMAIN}/"
 LANGS = tr.LANGS
 SUFFIX = tr.SUFFIX
@@ -220,6 +221,7 @@ def frame(kind: str, lang: str, title: str, desc: str, nav: str, main: str, scri
 <a class="signoff" href="{home}">{MARK}<b>{s["signoff"]}</b><span>{s["signoff_by"]}</span></a>
 <div class="wrap">
   <nav><a href="{sym("privacy", lang)}">{s["privacy_link"]}</a><a href="{footer_llms}">{s["llms_link"]}</a></nav>
+  <p class="legal">{s["company_line"]} · <a href="{REGISTER}" target="_blank" rel="noopener noreferrer">{s["register_link"]}</a></p>
 </div></footer>
 
 <div class="dock"><a class="pill" href="{home}#contact">{s["cta"]}</a></div>
@@ -386,8 +388,9 @@ def privacy_main(lang: str) -> str:
         ext = ' target="_blank" rel="noopener noreferrer"' if href.startswith("http") else ""
         cards.append(f'<div><h2>{name}{f"<small>{tag}</small>" if tag else ""}</h2><p><b>{p["pros"]}:</b> {pro}</p><p><b>{p["cons"]}:</b> {con}</p>'
                      f'<p><a class="more" href="{href}"{ext}>{go} ›</a></p></div>')
-    for key in ("site", "app", "later"):
-        cards.append(f'<div><h2>{p[key + "_h2"]}</h2><p>{p[key + "_p"]}</p></div>')
+    for key in ("site", "app", "company", "later"):
+        text = p[key + "_p"].replace("{register}", f'<a href="{REGISTER}" target="_blank" rel="noopener noreferrer">').replace("{/register}", "</a>")
+        cards.append(f'<div><h2>{p[key + "_h2"]}</h2><p>{text}</p></div>')
     return f"""<main id="top">
 <div class="dhero"><div class="wrap narrow">
   <h1>{p["h1"]}</h1>
@@ -436,6 +439,10 @@ def llms() -> str:
 - [Training program]({SITE}training/), [learner demo]({SITE}training/learner/), [HR demo]({SITE}training/hr/)
 - [Contact channels and privacy]({SITE}privacy/)
 - Contact: the form on the home page, Signal or WhatsApp. Nothing on this site claims results, client numbers or certifications.
+
+## Company
+
+PlexConcert is operated by PlexConcert LLC, a limited liability company registered in Wyoming, USA (filing ID 2026-001908435; 5830 E 2nd St, Ste 7000 #33668, Casper, WY 82609, USA). Register: {REGISTER}
 """
 
 

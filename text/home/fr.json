@@ -8,7 +8,7 @@
     "llms_link": "Pour les assistants IA",
     "signoff": "Calme dans le changement. Clair au travail.",
     "signoff_by": "PlexConcert · Andreas",
-    "night": "Mode nuit"
+    "company_line": "PlexConcert LLC · enregistrée dans le Wyoming, États-Unis · Filing ID 2026-001908435", "register_link": "Registre du Wyoming", "night": "Mode nuit"
   },
   "home": {
     "title": "PlexConcert: la formation IA pour les équipes",
@@ -246,6 +246,8 @@
     "site_p": "Pas de suivi, pas d'outils d'analyse, pas de cookies. Les polices et les images viennent de ce site lui-même. Rien n'est chargé depuis d'autres serveurs. Le site est hébergé sur GitHub Pages (GitHub, qui fait partie de Microsoft). Comme chez tout hébergeur web, ses serveurs voient votre adresse IP lors de votre visite. Les démos du programme de formation fonctionnent entièrement dans votre navigateur et n'envoient rien. Si vous choisissez le mode jour ou nuit, votre navigateur retient ce choix sur votre appareil.",
     "app_h2": "Le programme de formation",
     "app_p": "L'application de formation ne stocke ni noms ni adresses e-mail des apprenants. Ils se connectent avec des noms d'utilisateur générés. Elle sera hébergée sur un seul serveur en Suisse. Ses propres informations sur la protection des données sont fournies avec l'application.",
+    "company_h2": "Entreprise",
+    "company_p": "PlexConcert est exploité par PlexConcert LLC, une société à responsabilité limitée enregistrée dans le Wyoming, aux États-Unis, numéro d'enregistrement (Filing ID) 2026-001908435. Adresse : 5830 E 2nd St, Ste 7000 #33668, Casper, WY 82609, USA. Vous pouvez vérifier l'inscription avec ce numéro dans le {register}registre des entreprises du Wyoming{/register}.",
     "later_h2": "À venir",
     "later_p": "Une politique de confidentialité complète et les mentions légales suivront : qui est responsable, ce que je conserve sur les clients et pendant combien de temps."
   }

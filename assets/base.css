@@ -179,6 +179,8 @@ footer p{margin:0 0 .6rem;max-width:60rem}
 .signoff img{width:clamp(7rem,16vw,10.5rem);height:auto;margin-bottom:1.75rem}
 .signoff b{font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:650;letter-spacing:-.02em;line-height:1.15}
 .signoff span{margin-top:.6rem;font-size:1rem;color:rgba(242,246,249,.6)}
+footer .legal{margin:.9rem 0 0;text-align:center;font-size:.75rem;opacity:.8}
+footer .legal a{color:inherit}
 footer nav{margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 .5rem}
 footer nav a{margin:0 .75rem;line-height:2.2;text-decoration:none;white-space:nowrap}
 footer nav a:hover{text-decoration:underline}
@@ -339,6 +341,7 @@ section{padding:clamp(3.5rem,7vw,6rem) 0}
 .signoff{align-items:flex-start;text-align:left;max-width:68rem;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
 .signoff b{font-family:var(--serif);font-weight:500}
 footer nav{justify-content:flex-start;margin-left:-.75rem}
+footer .legal{text-align:left}
 
 @media(max-width:820px){
   .split,.hero .split,.side,.head,.price .split,.about{grid-template-columns:minmax(0,1fr)}
