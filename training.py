@@ -295,7 +295,7 @@ var S=__S__, L=S.lang, D=S.demo, T=S.learner;
 var app=document.getElementById("app"), ex=document.getElementById("explain");
 var RABBIT=__RABBIT__;
 var ORDER=["join","code","intro","plan","lesson","done"];
-var LESSON="/training/lesson-6/";
+var LESSON=S.lesson;
 var NAMES=[["amber-river-17","jade-falcon-42","slate-heron-63","coral-meadow-28","ivory-cedar-51"],["copper-fjord-34","silver-birch-76","ochre-lark-19","teal-glacier-85","mint-valley-47"]];
 var st;
 function fresh(){st={screen:"join",set:0,picked:1,res:null};}

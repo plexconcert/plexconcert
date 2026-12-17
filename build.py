@@ -470,7 +470,8 @@ def page(kind: str, lang: str) -> str:
            f'<a href="{sym(other, lang)}">{t["page"]["try_hr" if other == "hr" else "try_learner"]}</a>')
     main = tr.learner_main(lang) if kind == "learner" else tr.hr_main(lang)
     if kind == "learner":
-        js = tr.LEARNER_JS.replace("__S__", json.dumps({"lang": lang, "demo": t["demo"], "learner": t["learner"]}, ensure_ascii=False))
+        js = tr.LEARNER_JS.replace("__S__", json.dumps({"lang": lang, "demo": t["demo"], "learner": t["learner"],
+                                                       "lesson": "/training/lesson-6/" if lang == "de" else "/training/lesson-6-en/"}, ensure_ascii=False))
         js = js.replace("__RABBIT__", json.dumps(tr.RABBIT.format(s=30)))
     else:
         js = tr.HR_JS.replace("__S__", json.dumps({"lang": lang, "hr": t["hr"], "demo": t["demo"], "learner": {"departments": t["learner"]["departments"]}}, ensure_ascii=False))
@@ -504,7 +505,8 @@ def main() -> None:
     base = (HERE / "assets" / "base.css").read_text(encoding="utf-8")
     (OUT / "site.css").write_text(base + tr.CSS + CSS, encoding="utf-8")
     (OUT / "favicon.svg").write_text(FAVICON + "\n", encoding="utf-8")
-    shutil.copytree(HERE / "assets" / "lesson-6", OUT / "training" / "lesson-6")  # sample lesson 6 (German), copied from ai_training
+    shutil.copytree(HERE / "assets" / "lesson-6", OUT / "training" / "lesson-6")  # sample lesson 6, German, copied from ai_training
+    shutil.copytree(HERE / "assets" / "lesson-6-en", OUT / "training" / "lesson-6-en")  # the same lesson in English, for en, es, fr, pt
     pages = {}
     for lang in LANGS:
         for kind in KINDS:

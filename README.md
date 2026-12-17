@@ -21,6 +21,9 @@ Port 8765 belongs to the owner's anchortrainer app; 8790 is used for andreas.com
 - `assets/lesson-6/`: the real sample lesson 6 (German, with the two designed course voices), copied unchanged from
   `~/Desktop/dev/ai_training/content/ai-right-way/production/samples/lektion-06/` (commit 04afa08; without `voice.yaml`
   and `audio/index.json`). Served at `/training/lesson-6/`. When the lesson changes there, copy it again.
+- `assets/lesson-6-en/`: the same lesson in English (owner, 2026-12-17), copied from `samples/lesson-06-en/` (commit e95c20b) in the same
+  repo, same voices speaking English. Served at `/training/lesson-6-en/`. The German pages open the German lesson; en, es,
+  fr and pt open the English one. The English text has had no native review.
 - `assets/base.css`: the CSS of andreas.com.py's company page; `assets/fonts/`: its two fonts.
 
 Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `training/`, `training/learner/`,
@@ -43,7 +46,7 @@ Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `tr
 - Training page chapter "Fitted to your company" (2026-12-17): a company's policies, examples, information and
   per-group additions on top of the 21 lessons. Shown as a concept until it is built.
 - The learner demo shows lesson 6 "What AI is" (2026-12-17), and "Start lesson 6" opens the real lesson: inside the
-  demo phone on wide screens, full screen on phones (narrower than 700 px), so nobody has to turn the phone (2026-12-17).
+  demo phone on wide screens, full screen on phones (narrower than 700 px), so nobody has to turn the phone (2026-12-17). German on the German page, English on all others (2026-12-17).
 
 ## Before going live
 

@@ -8,6 +8,9 @@ Earlier work is in the git history.
 
 ### Added
 
+- Lesson 6 in English (owner, 2026-12-17), at `/training/lesson-6-en/`: the learner demo opens it on the en, es, fr and pt
+  pages (German stays German), and the en/es/fr/pt demo text names English as the lesson language. All 20 recordings
+  were transcribed by speech recognition and match the script (about 4.7 MB); no native speaker has read or heard it yet.
 - Training page: chapter "Fitted to your company" (concept, marked as such), in all five languages and in
   `training/llms.txt` (owner, 2026-12-17). The 21 lessons stay the same for everyone; on top, a company's policies
   become short lessons, plus its own examples, its own information (who to ask, approved tools, what never goes into
