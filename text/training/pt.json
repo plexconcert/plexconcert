@@ -49,7 +49,7 @@
       ["O RH cria um grupo", "O RH divulga um link de inscrição, por exemplo num cartaz com QR code, ou entrega uma lista pronta de nomes de usuário e senhas iniciais da forma que fizer sentido para a empresa."],
       ["As pessoas entram sem dar o nome", "Com o link, cada pessoa escolhe um entre cinco nomes de usuário gerados, define uma senha e guarda um código de recuperação. Ninguém digita um nome."],
       ["Uma lição por dia útil", "Partes curtas com uma pergunta entre elas. Uma resposta errada é explicada e tentada de novo; os vídeos não podem ser adiantados. Dias perdidos ficam abertos para recuperar."],
-      ["O RH recebe a comprovação", "Progresso por nome de usuário a qualquer momento, um e-mail semanal para o RH, depois um relatório final e um certificado que pode ser verificado pelo nome de usuário e pelo código de verificação."]
+      ["O RH recebe a comprovação", "Progresso por nome de usuário a qualquer momento, um e-mail semanal para o RH (o e-mail não é criptografado), depois um relatório final e um certificado que pode ser verificado pelo nome de usuário e pelo código de verificação."]
     ],
     "said": "Dez minutos tranquilos por dia somam uma nova forma de trabalhar.",
     "demo_kicker": "Modo demo",
@@ -247,7 +247,7 @@
     "r_empty": "Digite o nome de usuário e o código de verificação do certificado.",
     "r_note": "Erros de digitação são tolerados: maiúsculas, espaços e hífens não importam. Depois de 5 códigos errados para um nome de usuário, as verificações dele ficam pausadas por 15 minutos. Toda verificação vai para o registro.",
     "rep_h": "Relatórios",
-    "rep_p": "Progresso por nome de usuário, para os registros do RH e para auditorias. O RH também recebe um resumo semanal por e-mail e um relatório final quando o curso termina.",
+    "rep_p": "Progresso por nome de usuário, para os registros do RH e para auditorias. O RH também recebe um resumo semanal por e-mail, que não é criptografado, e um relatório final quando o curso termina.",
     "prog_h": "Relatório de progresso",
     "prog_p": "Cada nome de usuário com departamento, status, certificado e a data de cada lição concluída. Sem respostas.",
     "prog_pdf": "Imprimir ou salvar como PDF",

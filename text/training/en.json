@@ -49,7 +49,7 @@
       ["HR starts a group", "HR posts one sign-up link, for example on a poster with a QR code, or hands out a prepared list of usernames and starting passwords in whatever way suits the company."],
       ["People join without giving their name", "With the link, each person picks one of five generated usernames, sets a password and keeps a recovery code. Nobody types in a name."],
       ["One lesson per working day", "Short parts with a question in between. A wrong answer is explained and tried again; videos cannot be skipped ahead. Missed days stay open to catch up."],
-      ["HR gets the proof", "Progress by username at any time, a weekly email to HR, then a final report and a certificate that can be checked by username and check code."]
+      ["HR gets the proof", "Progress by username at any time, a weekly email to HR (email is not encrypted), then a final report and a certificate that can be checked by username and check code."]
     ],
     "said": "Ten quiet minutes a day add up to a new way of working.",
     "demo_kicker": "Demo mode",
@@ -247,7 +247,7 @@
     "r_empty": "Enter the username and the check code from the certificate.",
     "r_note": "Typing errors are forgiven: case, spaces and dashes do not matter. After 5 wrong codes for one username, checks for it pause for 15 minutes. Every check goes into the log.",
     "rep_h": "Reports",
-    "rep_p": "Progress by username, for HR's records and for an audit. A weekly summary also goes to HR by email, and a final report when the course closes.",
+    "rep_p": "Progress by username, for HR's records and for an audit. A weekly summary also goes to HR by email, which is not encrypted, and a final report when the course closes.",
     "prog_h": "Progress report",
     "prog_p": "Every username with department, status, certificate and the date of each lesson done. No answers.",
     "prog_pdf": "Print or save as PDF",

@@ -49,7 +49,7 @@
       ["Les RH créent un groupe", "Les RH publient un lien d'inscription, par exemple sur une affiche avec un QR code, ou distribuent une liste préparée de noms d'utilisateur et de mots de passe initiaux, de la manière qui convient à l'entreprise."],
       ["On rejoint sans donner son nom", "Avec le lien, chacun choisit un nom parmi cinq noms d'utilisateur générés, définit un mot de passe et conserve un code de récupération. Personne ne saisit son nom."],
       ["Une leçon par jour ouvré", "De courtes parties avec une question entre chacune. Une mauvaise réponse est expliquée et on réessaie. Les vidéos ne peuvent pas être avancées. Les jours manqués restent ouverts pour rattraper."],
-      ["Les RH obtiennent la preuve", "La progression par nom d'utilisateur à tout moment, un e-mail hebdomadaire aux RH, puis un rapport final et un certificat vérifiable par nom d'utilisateur et code de vérification."]
+      ["Les RH obtiennent la preuve", "La progression par nom d'utilisateur à tout moment, un e-mail hebdomadaire aux RH (l'e-mail n'est pas chiffré), puis un rapport final et un certificat vérifiable par nom d'utilisateur et code de vérification."]
     ],
     "said": "Dix minutes de calme par jour finissent par changer votre façon de travailler.",
     "demo_kicker": "Mode démo",
@@ -247,7 +247,7 @@
     "r_empty": "Saisissez le nom d'utilisateur et le code de vérification du certificat.",
     "r_note": "Les fautes de frappe sont tolérées : majuscules, espaces et tirets ne comptent pas. Après 5 codes erronés pour un nom d'utilisateur, ses vérifications sont suspendues 15 minutes. Chaque vérification est inscrite au journal.",
     "rep_h": "Rapports",
-    "rep_p": "La progression par nom d'utilisateur, pour les dossiers des RH et pour un audit. Un résumé hebdomadaire est aussi envoyé aux RH par e-mail, et un rapport final à la clôture du cours.",
+    "rep_p": "La progression par nom d'utilisateur, pour les dossiers des RH et pour un audit. Un résumé hebdomadaire est aussi envoyé aux RH par e-mail, qui n'est pas chiffré, et un rapport final à la clôture du cours.",
     "prog_h": "Rapport de progression",
     "prog_p": "Chaque nom d'utilisateur avec service, statut, certificat et la date de chaque leçon terminée. Sans les réponses.",
     "prog_pdf": "Imprimer ou enregistrer en PDF",

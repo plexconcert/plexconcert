@@ -49,7 +49,7 @@
       ["Die Personalabteilung startet eine Gruppe", "Die Personalabteilung veröffentlicht einen Anmeldelink, zum Beispiel auf einem Plakat mit QR-Code, oder verteilt eine vorbereitete Liste mit Benutzernamen und Startpasswörtern, so wie es zum Unternehmen passt."],
       ["Beitritt ohne Namen", "Über den Link wählt jede Person einen von fünf generierten Benutzernamen, legt ein Passwort fest und bewahrt einen Wiederherstellungscode auf. Niemand gibt einen Namen ein."],
       ["Eine Lektion pro Arbeitstag", "Kurze Teile mit einer Frage dazwischen. Nach einer falschen Antwort folgen eine Erklärung und ein neuer Versuch; Videos lassen sich nicht vorspulen. Verpasste Tage bleiben zum Nachholen offen."],
-      ["Die Personalabteilung erhält den Nachweis", "Fortschritt nach Benutzername jederzeit, eine wöchentliche E-Mail an die Personalabteilung, am Ende ein Abschlussbericht und ein Zertifikat, das sich mit Benutzername und Prüfcode prüfen lässt."]
+      ["Die Personalabteilung erhält den Nachweis", "Fortschritt nach Benutzername jederzeit, eine wöchentliche E-Mail an die Personalabteilung (E-Mail ist nicht verschlüsselt), am Ende ein Abschlussbericht und ein Zertifikat, das sich mit Benutzername und Prüfcode prüfen lässt."]
     ],
     "said": "Zehn ruhige Minuten am Tag ergeben eine neue Arbeitsweise.",
     "demo_kicker": "Demo-Modus",
@@ -247,7 +247,7 @@
     "r_empty": "Geben Sie den Benutzernamen und den Prüfcode vom Zertifikat ein.",
     "r_note": "Tippfehler sind kein Problem: Groß- und Kleinschreibung, Leerzeichen und Bindestriche zählen nicht. Nach 5 falschen Codes für einen Benutzernamen pausieren die Prüfungen dafür 15 Minuten. Jede Prüfung wird protokolliert.",
     "rep_h": "Berichte",
-    "rep_p": "Fortschritt nach Benutzername, für die Unterlagen der Personalabteilung und für ein Audit. Eine wöchentliche Zusammenfassung geht auch per E-Mail an die Personalabteilung, und ein Abschlussbericht, wenn der Kurs endet.",
+    "rep_p": "Fortschritt nach Benutzername, für die Unterlagen der Personalabteilung und für ein Audit. Eine wöchentliche Zusammenfassung geht auch per E-Mail an die Personalabteilung, die nicht verschlüsselt ist, und ein Abschlussbericht, wenn der Kurs endet.",
     "prog_h": "Fortschrittsbericht",
     "prog_p": "Jeder Benutzername mit Abteilung, Status, Zertifikat und dem Datum jeder abgeschlossenen Lektion. Keine Antworten.",
     "prog_pdf": "Drucken oder als PDF speichern",

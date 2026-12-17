@@ -17,6 +17,8 @@ Earlier work is in the git history.
 
 ### Changed
 
+- Training page and HR demo: where the weekly email to HR is mentioned, it now says that email is not encrypted, in
+  all five languages (owner, 2026-12-17). Not yet published.
 - Training page: a direct link "Open lesson 6 directly" under the learner demo; the demo opens straight on the
   lesson 6 video (`learner/#lesson-6`) (owner, 2026-12-17).
 - Learner demo: the sample lesson is now lesson 6 "What AI is" instead of lesson 7 (owner, 2026-12-17); the plan

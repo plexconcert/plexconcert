@@ -49,7 +49,7 @@
       ["Recursos Humanos crea un grupo", "Recursos Humanos publica un único enlace de registro, por ejemplo en un cartel con un código QR, o reparte una lista preparada de nombres de usuario y contraseñas iniciales de la forma que mejor convenga a la empresa."],
       ["Las personas se unen sin dar su nombre", "Con el enlace, cada persona elige uno de cinco nombres de usuario generados, define una contraseña y guarda un código de recuperación. Nadie escribe su nombre."],
       ["Una lección por día laborable", "Partes cortas con una pregunta entre ellas. Una respuesta incorrecta se explica y se vuelve a intentar; los videos no se pueden adelantar. Los días perdidos quedan abiertos para ponerse al día."],
-      ["Recursos Humanos recibe la prueba", "Progreso por nombre de usuario en cualquier momento, un correo semanal a Recursos Humanos y, al final, un informe final y un certificado que se puede comprobar con el nombre de usuario y el código de verificación."]
+      ["Recursos Humanos recibe la prueba", "Progreso por nombre de usuario en cualquier momento, un correo semanal a Recursos Humanos (el correo no está cifrado) y, al final, un informe final y un certificado que se puede comprobar con el nombre de usuario y el código de verificación."]
     ],
     "said": "Diez minutos tranquilos al día se convierten en una nueva forma de trabajar.",
     "demo_kicker": "Modo demo",
@@ -247,7 +247,7 @@
     "r_empty": "Ingrese el nombre de usuario y el código de verificación del certificado.",
     "r_note": "Se perdonan los errores de escritura: no importan las mayúsculas, los espacios ni los guiones. Tras 5 códigos incorrectos para un nombre de usuario, sus verificaciones se pausan 15 minutos. Cada verificación queda en el registro.",
     "rep_h": "Informes",
-    "rep_p": "Progreso por nombre de usuario, para los archivos de RR. HH. y para una auditoría. Además, RR. HH. recibe un resumen semanal por correo y un informe final al cerrar el curso.",
+    "rep_p": "Progreso por nombre de usuario, para los archivos de RR. HH. y para una auditoría. Además, RR. HH. recibe un resumen semanal por correo, que no está cifrado, y un informe final al cerrar el curso.",
     "prog_h": "Informe de progreso",
     "prog_p": "Cada nombre de usuario con departamento, estado, certificado y la fecha de cada lección completada. Sin respuestas.",
     "prog_pdf": "Imprimir o guardar como PDF",
