@@ -62,6 +62,10 @@
     "try_learner": "Learner demo",
     "try_hr": "HR demo",
     "demo_lesson": "Open lesson 6 directly",
+    "shot_learner_d": "The learner demo on a computer: lesson 6 inside the demo phone",
+    "shot_learner_m": "Lesson 6 on a phone, full screen",
+    "shot_hr_d": "The HR demo on a computer: overview of a group of 50",
+    "shot_hr_m": "The HR demo on a phone",
     "q_h2": "Questions",
     "faq": [
       ["Why usernames instead of names?", "So the app holds as little about your employees as possible. Progress, answers and certificates are filed under a username like jade-falcon-42. Only someone with HR's list, if HR keeps one, can connect it to a person."],

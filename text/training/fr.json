@@ -62,6 +62,10 @@
     "try_learner": "Essayer en apprenant",
     "try_hr": "Essayer en RH",
     "demo_lesson": "Ouvrir directement la leçon 6",
+    "shot_learner_d": "La démo apprenant sur un ordinateur : la leçon 6 dans le téléphone de démonstration",
+    "shot_learner_m": "La leçon 6 sur un téléphone, en plein écran",
+    "shot_hr_d": "La démo RH sur un ordinateur : vue d’ensemble d’un groupe de 50",
+    "shot_hr_m": "La démo RH sur un téléphone",
     "q_h2": "Questions",
     "faq": [
       ["Pourquoi des noms d'utilisateur plutôt que des noms ?", "Pour que l'application contienne le moins possible sur vos collaborateurs. Progression, réponses et certificats sont classés sous un nom d'utilisateur comme jade-falcon-42. Seule une personne disposant de la liste des RH, si elles en tiennent une, peut le relier à quelqu'un."],

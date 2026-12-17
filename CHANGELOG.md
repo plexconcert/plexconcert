@@ -8,6 +8,9 @@ Earlier work is in the git history.
 
 ### Added
 
+- Training page: each demo card shows a preview, the demo on a computer with the same demo on a phone in front, in the
+  page's language (owner, 2026-12-17). 20 WebP pictures (about 530 KB, loaded lazily) made from the built site by
+  `tools/make_previews.py`; run it again when a demo changes. Checked at 1280, 390 and 320 px: no overflow, all pictures load.
 - Lesson 6 in English (owner, 2026-12-17), at `/training/lesson-6-en/`: the learner demo opens it on the en, es, fr and pt
   pages (German stays German), and the en/es/fr/pt demo text names English as the lesson language. All 20 recordings
   were transcribed by speech recognition and match the script (about 4.7 MB); no native speaker has read or heard it yet.

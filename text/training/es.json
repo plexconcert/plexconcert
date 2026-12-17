@@ -62,6 +62,10 @@
     "try_learner": "Probar como participante",
     "try_hr": "Probar como RR. HH.",
     "demo_lesson": "Abrir la lección 6 directamente",
+    "shot_learner_d": "La demo para participantes en un ordenador: la lección 6 dentro del móvil de demostración",
+    "shot_learner_m": "La lección 6 en un móvil, a pantalla completa",
+    "shot_hr_d": "La demo para RR. HH. en un ordenador: resumen de un grupo de 50",
+    "shot_hr_m": "La demo para RR. HH. en un móvil",
     "q_h2": "Preguntas",
     "faq": [
       ["¿Por qué nombres de usuario en lugar de nombres?", "Para que la aplicación guarde lo mínimo posible sobre sus empleados. El progreso, las respuestas y los certificados se archivan bajo un nombre de usuario como jade-falcon-42. Solo quien tenga la lista de Recursos Humanos, si la hay, puede relacionarlo con una persona."],

@@ -62,6 +62,10 @@
     "try_learner": "Demo für Teilnehmende",
     "try_hr": "Demo für HR",
     "demo_lesson": "Lektion 6 direkt öffnen",
+    "shot_learner_d": "Die Demo für Teilnehmende am Computer: Lektion 6 im Demo-Handy",
+    "shot_learner_m": "Lektion 6 auf dem Handy, im Vollbild",
+    "shot_hr_d": "Die Demo für HR am Computer: Übersicht über eine Gruppe von 50",
+    "shot_hr_m": "Die Demo für HR auf dem Handy",
     "q_h2": "Fragen",
     "faq": [
       ["Warum Benutzernamen statt Namen?", "Damit die App so wenig wie möglich über Ihre Mitarbeitenden speichert. Fortschritt, Antworten und Zertifikate werden unter einem Benutzernamen wie jade-falcon-42 abgelegt. Nur wer die Liste der Personalabteilung hat, falls sie eine führt, kann ihn einer Person zuordnen."],

@@ -62,6 +62,10 @@
     "try_learner": "Testar como participante",
     "try_hr": "Testar como RH",
     "demo_lesson": "Abrir a lição 6 diretamente",
+    "shot_learner_d": "A demo do participante em um computador: a lição 6 dentro do celular de demonstração",
+    "shot_learner_m": "A lição 6 em um celular, em tela cheia",
+    "shot_hr_d": "A demo de RH em um computador: visão geral de um grupo de 50",
+    "shot_hr_m": "A demo de RH em um celular",
     "q_h2": "Perguntas",
     "faq": [
       ["Por que nomes de usuário em vez de nomes?", "Para que o app tenha o mínimo possível sobre os seus funcionários. Progresso, respostas e certificados ficam registrados sob um nome de usuário como jade-falcon-42. Só quem tem a lista do RH, se o RH tiver uma, consegue ligá-lo a uma pessoa."],

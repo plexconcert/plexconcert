@@ -28,6 +28,15 @@ def file(kind: str, lang: str) -> str:
     return f"{KINDS[kind]}{SUFFIX[lang]}.html"
 
 
+
+def shot(kind: str, lang: str, p: dict) -> str:
+    """Preview of a demo: the computer picture with the phone picture in front; both open the demo.
+    The pictures come from tools/make_previews.py."""
+    n = f"previews/{lang}-{kind}"
+    return (f'<a class="tr-shot" href="{file(kind, lang)}" tabindex="-1">'
+            f'<img class="d" src="{n}-desktop.webp" width="960" height="600" loading="lazy" alt="{p["shot_" + kind + "_d"]}">'
+            f'<img class="m" src="{n}-phone.webp" width="390" height="760" loading="lazy" alt="{p["shot_" + kind + "_m"]}"></a>')
+
 # flags for the language menu: en, de, es as on the rest of the site, plus France and Brazil
 FLAGS = {
     "en": '<svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#012169"/><path d="M0 0L60 42M60 0L0 42" stroke="#fff" stroke-width="8" fill="none"/><path d="M0 0L60 42M60 0L0 42" stroke="#C8102E" stroke-width="3" fill="none"/><path d="M30 0V42M0 21H60" stroke="#fff" stroke-width="14" fill="none"/><path d="M30 0V42M0 21H60" stroke="#C8102E" stroke-width="8" fill="none"/></svg>',
@@ -65,6 +74,11 @@ CSS = """
 .tr-demos>div{border:1px solid rgba(var(--line),.12);border-radius:1rem;padding:1.6rem;display:flex;flex-direction:column;gap:.6rem;background:var(--card)}
 .tr-demos h3{margin:0;font-size:1.2rem}.tr-demos p{margin:0 0 .6rem;opacity:.78}
 .tr-demos .pill{align-self:flex-start;margin-top:auto}
+.tr-shot{position:relative;display:block;margin:0 0 .9rem;padding:0 16% 7% 0}
+.tr-shot img{display:block;height:auto;background:#fff}
+.tr-shot .d{width:100%;border-radius:.55rem;border:1px solid rgba(var(--line),.14);box-shadow:0 10px 30px -12px rgba(11,37,64,.35)}
+.tr-shot .m{position:absolute;right:0;bottom:0;width:26%;border-radius:.9rem;border:4px solid #0b2540;box-shadow:0 14px 30px -10px rgba(11,37,64,.45)}
+.tr-shot:focus-visible{outline:2px solid var(--orange);outline-offset:4px;border-radius:.6rem}
 .tag-demo{display:inline-block;background:var(--orange);color:#1c1204;font-weight:700;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;padding:.2rem .6rem;border-radius:999px}
 .dbar{background:var(--night);color:#e8f4f9;border-radius:.8rem;padding:.6rem 1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;font-size:.9rem}
 .dbar button{margin-left:auto;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;padding:.35rem .9rem;font:600 .82rem var(--sans);cursor:pointer}
@@ -266,8 +280,8 @@ def page_main(lang: str) -> str:
 <section class="tiles-bg" id="demo"><div class="wrap">
   <div class="head"><div><p class="kicker"><span class="tag-demo">{p["demo_kicker"]}</span></p><h2>{p["demo_h2"]}</h2></div><p class="sub">{p["demo_sub"]}</p></div>
   <div class="tr-demos">
-    <div><h3>{p["demo_learner_h3"]}</h3><p>{p["demo_learner_p"]}</p><a class="pill" href="{file("learner", lang)}">{p["try_learner"]} ›</a><p class="hint" style="margin-top:.9rem"><a class="more" href="{file("learner", lang)}#lesson-6">{p["demo_lesson"]} ›</a></p></div>
-    <div><h3>{p["demo_hr_h3"]}</h3><p>{p["demo_hr_p"]}</p><a class="pill" href="{file("hr", lang)}">{p["try_hr"]} ›</a></div>
+    <div>{shot("learner", lang, p)}<h3>{p["demo_learner_h3"]}</h3><p>{p["demo_learner_p"]}</p><a class="pill" href="{file("learner", lang)}">{p["try_learner"]} ›</a><p class="hint" style="margin-top:.9rem"><a class="more" href="{file("learner", lang)}#lesson-6">{p["demo_lesson"]} ›</a></p></div>
+    <div>{shot("hr", lang, p)}<h3>{p["demo_hr_h3"]}</h3><p>{p["demo_hr_p"]}</p><a class="pill" href="{file("hr", lang)}">{p["try_hr"]} ›</a></div>
   </div>
 </div></section>
 

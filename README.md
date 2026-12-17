@@ -24,6 +24,8 @@ Port 8765 belongs to the owner's anchortrainer app; 8790 is used for andreas.com
 - `assets/lesson-6-en/`: the same lesson in English (owner, 2026-12-17), copied from `samples/lesson-06-en/` (commit e95c20b) in the same
   repo, same voices speaking English. Served at `/training/lesson-6-en/`. The German pages open the German lesson; en, es,
   fr and pt open the English one. The English text has had no native review.
+- `assets/previews/`: preview pictures of both demos, computer and phone, per language, shown in the demo cards. Made by
+  `tools/make_previews.py` from the built site served on localhost (needs Playwright and `cwebp`).
 - `assets/base.css`: the CSS of andreas.com.py's company page; `assets/fonts/`: its two fonts.
 
 Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `training/`, `training/learner/`,

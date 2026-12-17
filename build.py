@@ -56,6 +56,7 @@ def address(kind: str, lang: str) -> str:
 ADDR = {sym(k, lang): address(k, lang) for k in KINDS for lang in LANGS}
 ADDR.update({"training-llms.txt": "training/llms.txt", "llms.txt": "llms.txt", "site.css": "site.css",
              "favicon.svg": "favicon.svg"})
+ADDR.update({f"previews/{f.name}": f"training/previews/{f.name}" for f in (HERE / "assets" / "previews").glob("*.webp")})
 
 # the mark: four connected dots around one that glows, as in the animation. This is the site's first logo, which the
 # owner chose again on 2026-12-15 over a coin-like PC logo and over dotted letters.
@@ -514,6 +515,7 @@ def main() -> None:
     (OUT / "favicon.svg").write_text(FAVICON + "\n", encoding="utf-8")
     shutil.copytree(HERE / "assets" / "lesson-6", OUT / "training" / "lesson-6")  # sample lesson 6, German, copied from ai_training
     shutil.copytree(HERE / "assets" / "lesson-6-en", OUT / "training" / "lesson-6-en")  # the same lesson in English, for en, es, fr, pt
+    shutil.copytree(HERE / "assets" / "previews", OUT / "training" / "previews")  # demo previews, from tools/make_previews.py
     pages = {}
     for lang in LANGS:
         for kind in KINDS:
