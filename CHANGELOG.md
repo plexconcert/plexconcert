@@ -27,6 +27,9 @@ Earlier work is in the git history.
 
 ### Changed
 
+- Learner demo card and the learner demo's description: they now name the lesson plan and the real lesson 6 instead of a
+  video that cannot be skipped ahead and a question, which the demo no longer has since it opens the real lesson (2026-12-17);
+  es, fr and pt say the lesson is in English.
 - Learner demo: "Start lesson 6" and the direct link now open the real lesson 6 (owner, 2026-12-17) instead of a
   mock video and one question: the German sample with voice, drawings, a small game and questions, copied from
   `ai_training`. On wide screens it runs inside the demo phone, on phones (under 700 px) full screen, so nobody needs

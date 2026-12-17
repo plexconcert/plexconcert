@@ -56,7 +56,7 @@
     "demo_h2": "Sie können beide Seiten ausprobieren.",
     "demo_sub": "Zwei klickbare Demos mit Beispieldaten. Nichts, was Sie eingeben, wird gespeichert oder gesendet.",
     "demo_learner_h3": "Aus Sicht der Teilnehmenden",
-    "demo_learner_p": "Sie können einen Benutzernamen wählen, einen Wiederherstellungscode erhalten, ein Lektionsvideo sehen, das sich nicht vorspulen lässt, und eine Frage beantworten, bis die Antwort stimmt.",
+    "demo_learner_p": "Sie können einen Benutzernamen wählen, einen Wiederherstellungscode erhalten, den Lektionsplan sehen und die echte Lektion 6 machen.",
     "demo_hr_h3": "Aus Sicht der Personalabteilung",
     "demo_hr_p": "Sie können eine Gruppe von 50 nach Benutzernamen sehen, den Anmeldelink mit Beitrittscode, die vorbereitete Liste und wer im Rückstand ist. Sie können auch ein Zertifikat prüfen und die Berichte erstellen.",
     "try_learner": "Demo für Teilnehmende",
@@ -96,7 +96,7 @@
   },
   "learner": {
     "title": "PlexConcert: Trainingsdemo für Teilnehmende",
-    "desc": "Klickbare Demo der Trainings-App aus Sicht der Teilnehmenden: generierter Benutzername, Wiederherstellungscode, Lektionsplan, ein Video, das sich nicht vorspulen lässt, und eine Frage, bis die Antwort stimmt. Nur Beispieldaten.",
+    "desc": "Klickbare Demo der Trainings-App aus Sicht der Teilnehmenden: generierter Benutzername, Wiederherstellungscode, Lektionsplan und die echte Lektion 6. Nur Beispieldaten.",
     "h1": "Demo: die Sicht der Teilnehmenden",
     "sub": "Das sehen Ihre Mitarbeitenden auf dem Smartphone oder Computer. Sie können sich durchklicken; die Erklärung rechts läuft mit.",
     "other": "Zur HR-Demo wechseln",

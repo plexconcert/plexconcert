@@ -56,7 +56,7 @@
     "demo_h2": "You can try both sides.",
     "demo_sub": "Two clickable demos with sample data. Nothing you enter is saved or sent.",
     "demo_learner_h3": "As a learner",
-    "demo_learner_p": "You can pick a username, get a recovery code, watch a lesson video that cannot be skipped ahead and answer a question until it is right.",
+    "demo_learner_p": "You can pick a username, get a recovery code, see the lesson plan and do the real lesson 6.",
     "demo_hr_h3": "As HR",
     "demo_hr_p": "You can see a group of 50 by username, the sign-up link with its join code, the prepared list, and who is behind. You can also check a certificate and create the reports.",
     "try_learner": "Learner demo",
@@ -96,7 +96,7 @@
   },
   "learner": {
     "title": "PlexConcert: training demo for learners",
-    "desc": "Clickable demo of the training app from a learner's side: generated username, recovery code, lesson plan, a video that cannot be skipped ahead and a question until it is right. Sample data only.",
+    "desc": "Clickable demo of the training app from a learner's side: generated username, recovery code, lesson plan and the real lesson 6. Sample data only.",
     "h1": "Demo: the learner's side",
     "sub": "This is what your team sees on their phone or computer. You can click through it; the explanation on the right follows along.",
     "other": "Switch to the HR demo",

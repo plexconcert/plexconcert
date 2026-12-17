@@ -56,7 +56,7 @@
     "demo_h2": "Puede probarlo desde ambos lados.",
     "demo_sub": "Dos demos interactivas con datos de ejemplo. Nada de lo que introduzca se guarda ni se envía.",
     "demo_learner_h3": "Como participante",
-    "demo_learner_p": "Puede elegir un nombre de usuario, recibir un código de recuperación, ver el video de una lección que no se puede adelantar y responder una pregunta hasta acertar.",
+    "demo_learner_p": "Puede elegir un nombre de usuario, recibir un código de recuperación, ver el plan de lecciones y hacer la lección 6 real (en inglés).",
     "demo_hr_h3": "Como Recursos Humanos",
     "demo_hr_p": "Puede ver un grupo de 50 por nombre de usuario, el enlace de registro con su código de acceso, la lista preparada y quién va con retraso. También puede verificar un certificado y generar los informes.",
     "try_learner": "Probar como participante",
@@ -96,7 +96,7 @@
   },
   "learner": {
     "title": "PlexConcert: demo de formación para participantes",
-    "desc": "Demo interactiva de la aplicación de formación desde el lado del participante: nombre de usuario generado, código de recuperación, plan de lecciones, un video que no se puede adelantar y una pregunta hasta acertar. Solo datos de ejemplo.",
+    "desc": "Demo interactiva de la aplicación de formación desde el lado del participante: nombre de usuario generado, código de recuperación, plan de lecciones y la lección 6 real, en inglés. Solo datos de ejemplo.",
     "h1": "Demo: el lado del participante",
     "sub": "Esto es lo que sus empleados ven en el teléfono o la computadora. Puede recorrerla con clics; la explicación de la derecha le acompaña.",
     "other": "Cambiar a la demo de RR. HH.",
