@@ -47,6 +47,9 @@ Earlier work is in the git history.
 
 ### Fixed
 
+- Learner demo on desktop: lesson 6 inside the demo phone was 760 px tall, so on a laptop screen one had to scroll the page
+  to read it (owner, 2026-12-17). The phone now fits the screen below the step bar, and opening the lesson scrolls it there.
+  Checked at 1280×720, 1366×768, 1440×900 and 1920×1080: the whole phone is visible. Learner preview pictures made again.
 - Sideways scrolling on phones (owner saw it in Brave on GrapheneOS): the contact form's columns could not shrink
   below the inputs' natural width, so between about 440 and 480 px, and with larger system text on narrower
   phones, the form stuck out past the screen. The columns and inputs may now shrink.

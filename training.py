@@ -93,6 +93,7 @@ CSS = """
 .switch{margin-top:2rem}
 .a-head{display:flex;align-items:center;gap:10px;padding:16px 24px 0}.a-head b{font-weight:650}.a-head span{opacity:.6;font-weight:400}
 .a-top{background:var(--ice);padding:16px 24px 24px}.a-body{padding:16px 24px 0;flex:1}
+.phone.on-lesson{min-height:0;height:max(480px,calc(100vh - 150px))}.phone.on-lesson .a-lesson{min-height:0}
 .a-lesson{display:block;width:100%;flex:1;min-height:600px;border:0;border-top:1px solid rgba(var(--line),.1);border-bottom:1px solid rgba(var(--line),.1);background:#fcf8ee}.a-foot{padding:16px 24px 22px;display:flex;flex-direction:column;gap:10px}
 .a-kick{margin:6px 0 0;font-size:13px;font-weight:650;color:var(--navy)}
 .a-h1{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.12;letter-spacing:-.02em;margin:6px 0 0}.a-h1 b{font-weight:700}
@@ -360,9 +361,11 @@ function explain(){var k=st.screen, e=T.explain[k], i=ORDER.indexOf(k==="signin"
  left=all-1-i;
  document.getElementById("dsteps").innerHTML='<p><b>'+f(T.demo_step,{n:i+1,all:all})+'</b><span>'+(left>1?f(T.demo_left,{n:left}):left?T.demo_left_1:T.demo_last)+'</span></p><div aria-hidden="true">'+ORDER.map(function(s,j){return '<i class="'+(j<=i?"on":"")+'"></i>';}).join("")+'</div>';
  ex.innerHTML='<span class="tag-demo">'+D.bar_label+'</span><h2>'+e[0]+'</h2><p>'+e[1]+'</p>';}
-function render(){app.innerHTML=screens[st.screen]();explain();var fr=document.getElementById("lessonframe");if(fr)fr.src=LESSON;}
+function render(){app.innerHTML=screens[st.screen]();app.classList.toggle("on-lesson",st.screen==="lesson");explain();var fr=document.getElementById("lessonframe");if(fr){fr.addEventListener("load",function(){setTimeout(fit,50);});fr.src=LESSON;}}
 function go(s){st.screen=s;render();app.scrollTop=0;
- var r=app.getBoundingClientRect();if(r.top<110)window.scrollTo({top:window.scrollY+r.top-130,behavior:"smooth"});}
+ var r=app.getBoundingClientRect();if(s==="lesson")fit("smooth");else if(r.top<110)window.scrollTo({top:window.scrollY+r.top-130,behavior:"smooth"});}
+// the lesson fills the screen below the sticky step bar, so the whole phone is visible without scrolling the page
+function fit(how){if(small())return;var r=app.getBoundingClientRect();window.scrollTo({top:window.scrollY+r.top-132,behavior:how||"auto"});}
 function small(){return window.innerWidth<700;}
 function openLesson(replace){if(small()){replace?location.replace(LESSON):location.assign(LESSON);}else go("lesson");}
 app.addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.getAttribute("aria-disabled")==="true"||b.disabled)return;
@@ -376,7 +379,7 @@ app.addEventListener("click",function(e){var b=e.target.closest("button");if(!b|
  else if(a==="toplan"){go("plan");}
 });
 document.getElementById("restart").addEventListener("click",function(){fresh();render();});
-fresh();if(location.hash==="#lesson-6"){if(small())location.replace(LESSON);else st.screen="lesson";}render();
+fresh();if(location.hash==="#lesson-6"){if(small())location.replace(LESSON);else st.screen="lesson";}render();if(st.screen==="lesson")fit();
 window.addEventListener("hashchange",function(){if(location.hash==="#lesson-6")openLesson(false);});
 })();
 """
