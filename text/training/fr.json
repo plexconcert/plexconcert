@@ -33,6 +33,17 @@
     ],
     "skeptics_h3": "Écrit aussi pour les sceptiques",
     "skeptics": "La plupart des gens suivent ce cours parce qu'ils y sont obligés. Le cours le dit, garde chaque leçon courte et donne une chose à utiliser le jour même. Les doutes sur l'IA sont les bienvenus : vérifier l'IA fait partie du cours.",
+    "own_tag": "Concept",
+    "own_h2": "Adapté à votre entreprise.",
+    "own_sub": "Les 21 leçons donnent à tous la même base. Ensuite, le programme est adapté à vos politiques et à ce que seule votre entreprise sait : ses outils et sa façon de travailler. Cette partie est pour l'instant un concept. Si vous le souhaitez, vous pouvez la construire avec moi lors d'un pilote.",
+    "own": [
+      ["Vos politiques", "Votre politique d'IA, vos règles sur les données et les outils autorisés deviennent des leçons courtes au même format, environ 10 minutes avec une question à la fin. Quand une leçon générale touche une règle, elle renvoie à la vôtre."],
+      ["Vos propres exemples", "Des exercices fondés sur des situations de votre travail quotidien plutôt que sur des exemples généraux, pour que chacun s'exerce sur ce qu'il fait vraiment."],
+      ["Vos propres informations", "Qui contacter, quel outil peut servir à quoi, et ce qui ne doit jamais aller dans une IA : rassemblé en un seul endroit, consultable pendant le cours et après."],
+      ["Pour chaque groupe", "Des compléments différents pour des équipes différentes. Les ventes peuvent recevoir d'autres exemples que la comptabilité."]
+    ],
+    "own_box_h3": "Prévu pour votre contenu",
+    "own_box": "Seuls vos groupes le voient, et vous pouvez le retirer à tout moment. Comme le reste de l'application, il doit être hébergé en Suisse. Les données personnelles et les données clients n'y ont pas leur place.",
     "how_h2": "Comment ça marche",
     "steps": [
       ["Les RH créent un groupe", "Les RH publient un lien d'inscription, par exemple sur une affiche avec un QR code, ou distribuent une liste préparée de noms d'utilisateur et de mots de passe initiaux, de la manière qui convient à l'entreprise."],

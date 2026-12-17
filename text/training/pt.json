@@ -33,6 +33,17 @@
     ],
     "skeptics_h3": "Escrito também para céticos",
     "skeptics": "A maioria das pessoas faz este curso porque é obrigatório. Por isso ele diz isso, mantém cada lição curta e oferece uma coisa para usar no mesmo dia. Dúvidas sobre IA são bem-vindas: conferir a IA faz parte do curso.",
+    "own_tag": "Conceito",
+    "own_h2": "Ajustado à sua empresa.",
+    "own_sub": "As 21 lições dão a todos a mesma base. A partir delas, o programa é ajustado às suas políticas e ao que só a sua empresa sabe: suas ferramentas e seu jeito de trabalhar. Por enquanto, esta parte é um conceito. Se quiser, você pode dar forma a ela comigo em um piloto.",
+    "own": [
+      ["Suas políticas", "A sua política de IA, as suas regras de dados e as ferramentas aprovadas viram lições curtas no mesmo formato, cerca de 10 minutos com uma pergunta no final. Quando uma lição geral toca uma regra, ela remete à sua."],
+      ["Exemplos próprios", "Exercícios baseados em situações do seu dia a dia de trabalho em vez de exemplos gerais, para que as pessoas pratiquem com o que realmente fazem."],
+      ["Informações próprias", "A quem perguntar, qual ferramenta pode ser usada para quê e o que nunca deve entrar em uma IA: reunido em um só lugar, para consultar durante o curso e depois."],
+      ["Para cada grupo", "Complementos diferentes para equipes diferentes. Vendas pode receber outros exemplos que a contabilidade."]
+    ],
+    "own_box_h3": "Previsto para o seu material",
+    "own_box": "Só os seus grupos o veem, e você pode removê-lo a qualquer momento. Como o resto do aplicativo, está previsto hospedá-lo na Suíça. Dados pessoais e dados de clientes não entram nele.",
     "how_h2": "Como funciona",
     "steps": [
       ["O RH cria um grupo", "O RH divulga um link de inscrição, por exemplo num cartaz com QR code, ou entrega uma lista pronta de nomes de usuário e senhas iniciais da forma que fizer sentido para a empresa."],

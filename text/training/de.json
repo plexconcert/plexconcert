@@ -33,6 +33,17 @@
     ],
     "skeptics_h3": "Auch für Skeptiker geschrieben",
     "skeptics": "Die meisten machen diesen Kurs, weil sie müssen. Er sagt das offen, hält jede Lektion kurz und gibt eine Sache mit, die man noch am selben Tag nutzen kann. Zweifel an KI sind willkommen: KI zu prüfen gehört zum Kurs.",
+    "own_tag": "Konzept",
+    "own_h2": "Angepasst an Ihr Unternehmen.",
+    "own_sub": "Die 21 Lektionen geben allen dieselbe Grundlage. Darauf aufbauend wird das Programm an Ihre Richtlinien angepasst und an das, was nur Ihr Unternehmen weiß: seine Werkzeuge und seine Art zu arbeiten. Dieser Teil ist bisher ein Konzept. Sie sind willkommen, ihn in einem Pilot mit mir zu gestalten.",
+    "own": [
+      ["Ihre Richtlinien", "Ihre KI-Richtlinie, Ihre Datenregeln und die freigegebenen Werkzeuge werden zu kurzen Lektionen im selben Format, etwa 10 Minuten mit einer Frage am Ende. Wo eine allgemeine Lektion eine Regel berührt, verweist sie auf Ihre."],
+      ["Eigene Beispiele", "Übungen mit Situationen aus Ihrem Arbeitsalltag statt allgemeiner Beispiele, damit die Leute an dem üben, was sie wirklich tun."],
+      ["Eigene Informationen", "Wen man fragt, welches Werkzeug wofür genutzt werden darf und was nie in eine KI gehört: an einem Ort gesammelt, den man während des Kurses und danach nachschlagen kann."],
+      ["Für jede Gruppe", "Unterschiedliche Ergänzungen für unterschiedliche Teams. Der Vertrieb kann andere Beispiele bekommen als die Buchhaltung."]
+    ],
+    "own_box_h3": "Geplant für Ihr Material",
+    "own_box": "Nur Ihre Gruppen sehen es, und Sie können es jederzeit entfernen. Wie die übrige App soll es in der Schweiz gehostet werden. Personenbezogene Daten und Kundendaten gehören nicht hinein.",
     "how_h2": "So funktioniert es",
     "steps": [
       ["Die Personalabteilung startet eine Gruppe", "Die Personalabteilung veröffentlicht einen Anmeldelink, zum Beispiel auf einem Plakat mit QR-Code, oder verteilt eine vorbereitete Liste mit Benutzernamen und Startpasswörtern, so wie es zum Unternehmen passt."],

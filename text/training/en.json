@@ -33,6 +33,17 @@
     ],
     "skeptics_h3": "Written for skeptics too",
     "skeptics": "Most people take this course because they must. So it says so, keeps every lesson short and gives one thing to use the same day. Doubts about AI are welcome: checking AI is part of the course.",
+    "own_tag": "Concept",
+    "own_h2": "Fitted to your company.",
+    "own_sub": "The 21 lessons give everyone the same ground. On top of them, the program is fitted to your policies and to what only your company knows: its tools and its way of working. This part is a concept so far. You are welcome to shape it with me in a pilot.",
+    "own": [
+      ["Your policies", "Your AI policy, your data rules and the tools you have approved become short lessons in the same format, about 10 minutes with a question at the end. Where a general lesson touches a rule, it points to yours."],
+      ["Your own examples", "Exercises built on situations from your daily work instead of general ones, so people practise on what they actually do."],
+      ["Your own information", "Who to ask, which tool may be used for what, and what must never go into an AI: gathered in one place that people can look up during the course and after it."],
+      ["For each group", "Different additions for different teams. Sales can get other examples than accounting."]
+    ],
+    "own_box_h3": "Planned for your material",
+    "own_box": "Only your groups see it, and you can remove it at any time. Like the rest of the app, it is to be hosted in Switzerland. Personal data and customer data do not belong in it.",
     "how_h2": "How it works",
     "steps": [
       ["HR starts a group", "HR posts one sign-up link, for example on a poster with a QR code, or hands out a prepared list of usernames and starting passwords in whatever way suits the company."],

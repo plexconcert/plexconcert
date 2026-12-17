@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to this project are documented here, in the
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format, with [Semantic Versioning](https://semver.org/).
+Earlier work is in the git history.
+
+## [Unreleased]
+
+### Added
+
+- Training page: chapter "Fitted to your company" (concept, marked as such), in all five languages and in
+  `training/llms.txt` (owner, 2026-12-17). The 21 lessons stay the same for everyone; on top, a company's policies
+  become short lessons, plus its own examples, its own information (who to ask, approved tools, what never goes into
+  an AI) and different additions per group. A box says what is planned for the company's material: only its groups
+  see it, it can be removed at any time, hosting in Switzerland, no personal or customer data in it. Nothing of this
+  is built yet. Spanish, French and Portuguese have no native review.
+
+### Changed
+
+- Learner demo: the sample lesson is now lesson 6 "What AI is" instead of lesson 7 (owner, 2026-12-17); the plan
+  shows 5 of 21 done, and "lesson 7 unlocks tomorrow" at the end. The HR demo still shows its group on lesson 7.
+
+### Fixed
+
+- Sideways scrolling on phones (owner saw it in Brave on GrapheneOS): the contact form's columns could not shrink
+  below the inputs' natural width, so between about 440 and 480 px, and with larger system text on narrower
+  phones, the form stuck out past the screen. The columns and inputs may now shrink.

@@ -33,6 +33,17 @@
     ],
     "skeptics_h3": "Escrito también para escépticos",
     "skeptics": "La mayoría hace este curso porque es obligatorio. Por eso el curso lo dice, mantiene cada lección corta y da una cosa para aplicar el mismo día. Las dudas sobre la IA son bienvenidas: comprobar la IA forma parte del curso.",
+    "own_tag": "Concepto",
+    "own_h2": "Adaptado a su empresa.",
+    "own_sub": "Las 21 lecciones dan a todos la misma base. Sobre ellas, el programa se adapta a sus políticas y a lo que solo su empresa sabe: sus herramientas y su forma de trabajar. Por ahora, esta parte es un concepto. Si lo desea, puede darle forma conmigo en un piloto.",
+    "own": [
+      ["Sus políticas", "Su política de IA, sus normas de datos y las herramientas aprobadas se convierten en lecciones cortas con el mismo formato, unos 10 minutos con una pregunta al final. Cuando una lección general toca una norma, remite a la suya."],
+      ["Ejemplos propios", "Ejercicios basados en situaciones de su trabajo diario en lugar de ejemplos generales, para que las personas practiquen con lo que realmente hacen."],
+      ["Información propia", "A quién preguntar, qué herramienta se puede usar para qué y qué nunca debe entrar en una IA: reunido en un lugar que se puede consultar durante el curso y después."],
+      ["Para cada grupo", "Complementos distintos para equipos distintos. Ventas puede recibir otros ejemplos que contabilidad."]
+    ],
+    "own_box_h3": "Previsto para su material",
+    "own_box": "Solo lo ven sus grupos, y puede eliminarlo en cualquier momento. Como el resto de la aplicación, está previsto alojarlo en Suiza. Los datos personales y los datos de clientes no van allí.",
     "how_h2": "Cómo funciona",
     "steps": [
       ["Recursos Humanos crea un grupo", "Recursos Humanos publica un único enlace de registro, por ejemplo en un cartel con un código QR, o reparte una lista preparada de nombres de usuario y contraseñas iniciales de la forma que mejor convenga a la empresa."],

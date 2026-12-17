@@ -37,6 +37,9 @@ Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `tr
 - Logo (2026-12-15): four connected dots around one that glows, drawn by `mark()` in `build.py`; the glow breathes
   on the home page. The owner tried a coin-like PC logo and dotted letters: not wanted.
 - The training app will be hosted in Switzerland (2026-12-15).
+- Training page chapter "Fitted to your company" (2026-12-17): a company's policies, examples, information and
+  per-group additions on top of the 21 lessons. Shown as a concept until it is built.
+- The learner demo shows lesson 6 "What AI is" (2026-12-17).
 
 ## Before going live
 

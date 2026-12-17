@@ -54,6 +54,9 @@ CSS = """
 .tr-parts li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:1.5rem;padding:1.35rem 0;border-top:1px solid rgba(var(--line),.1)}
 .tr-parts h3{margin:0;font-size:1.05rem}.tr-parts small{display:block;opacity:.6;font-size:.85rem;margin-top:.25rem}
 .tr-parts p{margin:0;opacity:.78;font-size:1rem}
+#own .side>div>h2{font-size:clamp(1.9rem,3.2vw,2.6rem)}
+.tr-own{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem 2rem}
+.tr-own li{padding-top:1.1rem;border-top:1px solid rgba(var(--line),.1)}.tr-own h3{margin:0 0 .35rem;font-size:1.05rem}.tr-own p{margin:0;opacity:.78;font-size:1rem}
 .tr-skeptic{margin:2rem 0 0;padding:1.25rem 1.4rem;border-radius:.8rem;background:var(--ice)}
 .tr-skeptic h3{margin:0 0 .35rem;font-size:1.05rem}.tr-skeptic p{margin:0;font-size:1rem}
 .tr-note{margin:2.5rem 0 0 auto;max-width:44rem;padding:1.25rem 1.4rem;border-radius:.8rem;background:rgba(255,255,255,.08);font-size:.98rem}
@@ -168,7 +171,7 @@ CSS = """
 .hr-split{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:start}
 @media(max-width:760px){.hr-split{grid-template-columns:1fr}}
 @media(max-width:860px){.dgrid{grid-template-columns:1fr}.explain{position:static;order:-1}.dgrid>.dbar{order:-2}.phone{max-width:390px;width:100%;margin:0 auto}
- .hr-two,.tr-demos{grid-template-columns:1fr}.hr-stats{grid-template-columns:1fr 1fr}.tr-parts li{grid-template-columns:1fr;gap:.4rem}}
+ .tr-own{grid-template-columns:minmax(0,1fr)} .hr-two,.tr-demos{grid-template-columns:1fr}.hr-stats{grid-template-columns:1fr 1fr}.tr-parts li{grid-template-columns:1fr;gap:.4rem}}
 """
 
 
@@ -202,6 +205,7 @@ def page_main(lang: str) -> str:
     parts = "\n".join(f"    <li><div><h3>{h}</h3><small>{n}</small></div><p>{x}</p></li>" for h, n, x in p["parts"])
     steps = "\n".join(f"    <li><h3>{h}</h3><p>{x}</p></li>" for h, x in p["steps"])
     faq = "\n".join(f"    <details><summary>{q}</summary><p>{a}</p></details>" for q, a in p["faq"])
+    own = "\n".join(f"    <li><h3>{h}</h3><p>{x}</p></li>" for h, x in p["own"])
     return f"""<main id="top">
 <div class="hero"><div class="wrap">
   <h1>{p["h1"]}</h1>
@@ -235,6 +239,17 @@ def page_main(lang: str) -> str:
 {parts}
   </ol>
   <div class="tr-skeptic"><h3>{p["skeptics_h3"]}</h3><p>{p["skeptics"]}</p></div>
+  </div>
+</div></section>
+
+<section id="own"><div class="wrap side">
+  <div><p class="kicker"><span class="tag-demo">{p["own_tag"]}</span></p><h2>{p["own_h2"]}</h2></div>
+  <div>
+  <p class="sub" style="margin-top:0">{p["own_sub"]}</p>
+  <ul class="tr-own">
+{own}
+  </ul>
+  <div class="tr-skeptic"><h3>{p["own_box_h3"]}</h3><p>{p["own_box"]}</p></div>
   </div>
 </div></section>
 
@@ -290,7 +305,7 @@ function user(){return NAMES[st.set][st.picked];}
 function soon(label){return '<button type="button" class="a-btn ghost" aria-disabled="true" title="'+D.soon_title+'">'+label+'<span class="soon">'+D.soon+'</span></button>';}
 function head(){return '<div class="a-head">'+RABBIT+'<b>'+D.company+' <span>'+D.training+'</span></b></div>';}
 function steps(n){var h='<div class="a-steps" aria-hidden="true">';for(var i=1;i<=5;i++)h+='<i class="'+(i<=n?"on":"")+'"></i>';return h+'</div>';}
-function lessonTop(n){return '<div class="a-top" style="padding-top:12px"><div class="a-meta" style="margin:0"><button type="button" data-go="plan" style="background:none;border:0;padding:0;color:var(--navy);font:600 13.5px var(--sans);cursor:pointer">‹ '+T.back_plan+'</button><span>'+f(T.step_of,{n:n})+'</span></div>'+steps(n)+'<p class="a-kick">'+f(T.lesson_of,{n:7})+'</p><h1 class="a-h1" style="font-size:25px">'+D.lesson_titles[6]+'</h1></div>';}
+function lessonTop(n){return '<div class="a-top" style="padding-top:12px"><div class="a-meta" style="margin:0"><button type="button" data-go="plan" style="background:none;border:0;padding:0;color:var(--navy);font:600 13.5px var(--sans);cursor:pointer">‹ '+T.back_plan+'</button><span>'+f(T.step_of,{n:n})+'</span></div>'+steps(n)+'<p class="a-kick">'+f(T.lesson_of,{n:6})+'</p><h1 class="a-h1" style="font-size:25px">'+D.lesson_titles[5]+'</h1></div>';}
 var screens={
 join:function(){var names=NAMES[st.set].map(function(n,i){return '<button type="button" data-pick="'+i+'" aria-pressed="'+(i===st.picked)+'">'+n+'</button>';}).join("");
  return head()+'<div class="a-top"><p class="a-kick">'+f(T.join_kicker,{course:D.course})+'</p><h1 class="a-h1">'+T.join_h1+'</h1><p class="a-p">'+T.join_p+'</p></div>'+
@@ -310,13 +325,13 @@ intro:function(){return head()+'<div class="a-top"><p class="a-kick">'+f(T.welco
  '<div class="a-body"><dl class="a-dl"><div><dt>'+T.f_lessons+'</dt><dd>'+T.f_lessons_v+'</dd></div><div><dt>'+T.f_pace+'</dt><dd>'+T.f_pace_v+'</dd></div><div><dt>'+T.f_finish+'</dt><dd>'+FINISH+'</dd></div></dl>'+
  '<p class="a-h2">'+T.how+'</p><ol class="a-ol">'+T.how_steps.map(function(s,i){return '<li><span>'+(i+1)+'</span><span>'+s+'</span></li>';}).join("")+'</ol></div>'+
  '<div class="a-foot">'+soon(T.calendar)+'<p class="a-small">'+T.intro_privacy+'</p><button type="button" class="a-btn" data-go="plan">'+T.to_plan+'</button></div>';},
-plan:function(){var done=st.screen==="plan"&&st.res==="right"?7:6, bars="", rows="";
+plan:function(){var done=st.screen==="plan"&&st.res==="right"?6:5, bars="", rows="";
  for(var n=1;n<=21;n++){var c=n<=done?"d":n===done+1?"t":"";bars+='<i class="'+(c==="t"?"t":c)+'"></i>';
-  rows+='<li class="'+c+'"><span class="n">'+n+'</span><span>'+D.lesson_titles[n-1]+'</span><span class="r">'+(c==="d"?"":c==="t"?(n===7?T.today:fmt(day(n))):fmt(day(n)))+'</span></li>';}
+  rows+='<li class="'+c+'"><span class="n">'+n+'</span><span>'+D.lesson_titles[n-1]+'</span><span class="r">'+(c==="d"?"":c==="t"?(n===6?T.today:fmt(day(n))):fmt(day(n)))+'</span></li>';}
  var next=done+1;
  return '<div class="a-top" style="padding-top:18px"><p class="a-kick" style="margin:0">'+user()+' · '+D.course+'</p><h1 class="a-h1">'+T.plan_h1+'</h1><div class="a-meta"><span>'+f(T.plan_done,{done:done})+'</span><span>'+f(T.plan_finish,{date:FINISH})+'</span></div><div class="a-bars" aria-hidden="true">'+bars+'</div></div>'+
  '<div class="a-body" style="padding-top:8px"><ol class="a-plan">'+rows+'</ol></div>'+
- '<div class="a-foot">'+(next===7?'<button type="button" class="a-btn" data-go="video">'+f(T.start_lesson,{n:7})+'</button>':'<button type="button" class="a-btn" disabled>'+f(T.start_lesson,{n:next})+' · '+fmt(day(next))+'</button>')+'</div>';},
+ '<div class="a-foot">'+(next===6?'<button type="button" class="a-btn" data-go="video">'+f(T.start_lesson,{n:6})+'</button>':'<button type="button" class="a-btn" disabled>'+f(T.start_lesson,{n:next})+' · '+fmt(day(next))+'</button>')+'</div>';},
 video:function(){var ended=st.max>=LEN;
  return lessonTop(1)+'<div class="a-body"><div class="a-video"><div class="a-screen"><span class="tv"></span><span class="tick" id="tick"></span>'+
  '<button type="button" class="a-play" id="play" aria-label="'+T.play+'"></button></div>'+
@@ -331,7 +346,7 @@ question:function(){var right=st.res==="right";
  '<fieldset class="a-opts"><legend>'+T.q_pick+'</legend>'+opts+'</fieldset>'+fb+'</div>'+
  '<div class="a-foot"><p class="a-small">'+(st.tries?f(T.attempts_n,{n:st.tries}):T.attempts_0)+'</p>'+
  (right?'<button type="button" class="a-btn" data-go="done">'+T.continue+'</button>':'<button type="button" class="a-btn" data-act="check"'+(st.q===null?" disabled":"")+'>'+T.check+'</button>')+'</div>';},
-done:function(){return head()+'<div class="a-top"><p class="a-kick">'+f(T.lesson_of,{n:7})+'</p><h1 class="a-h1">'+T.done_h1+'</h1><p class="a-p">'+f(T.done_p,{n:8})+'</p></div>'+
+done:function(){return head()+'<div class="a-top"><p class="a-kick">'+f(T.lesson_of,{n:6})+'</p><h1 class="a-h1">'+T.done_h1+'</h1><p class="a-p">'+f(T.done_p,{n:7})+'</p></div>'+
  '<div class="a-body"><dl class="a-dl"><div><dt>'+T.f_finish+'</dt><dd>'+FINISH+'</dd></div></dl></div>'+
  '<div class="a-foot">'+soon(T.certificate)+'<button type="button" class="a-btn" data-act="toplan">'+T.back_plan+'</button></div>';}
 };
@@ -606,6 +621,7 @@ def llms() -> str:
     parts = "\n".join(f"- {h} ({n}): {x.replace(' · ', ', ')}" for h, n, x in p["parts"])
     steps = "\n".join(f"- {h}: {x}" for h, x in p["steps"])
     faq = "\n".join(f"- {q} {a}" for q, a in p["faq"])
+    own = "\n".join(f"- {h}: {x}" for h, x in p["own"])
     site = "https://www.plexconcert.com/"
     langs = ", ".join(f"[{TEXT[c]['menu_name']}]({site}{'' if c == 'en' else c + '/'}training/)" for c in LANGS)
     return f"""# Four weeks, 21 lessons: the AI training program for teams
@@ -634,6 +650,13 @@ This file describes the training program in detail. The whole site, with team tr
 ## Lessons
 
 {parts}
+
+## Fitted to your company (concept)
+
+{p["own_sub"]}
+
+{own}
+- {p["own_box_h3"]}: {p["own_box"]}
 
 ## Questions
 
