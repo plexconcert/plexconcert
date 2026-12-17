@@ -404,17 +404,17 @@ def learner_main(lang: str) -> str:
 
 # ---------------------------------------------------------------- the HR demo
 
-ROWS = [  # username, how joined, department index, status, lessons done, last active
-    ("jade-falcon-42", "link", 0, "ok", 7, ("today", "08:14")),
-    ("amber-river-17", "link", 1, "ok", 6, ("yesterday",)),
-    ("slate-heron-63", "list_changed", 4, "behind", 4, ("date", "2027-01-06")),
-    ("coral-meadow-28", "link", 2, "ok", 7, ("today", "07:52")),
+ROWS = [  # username, how joined, department index, status, lessons done, last active (demo day: Mon, Jan 11, lesson 6)
+    ("jade-falcon-42", "link", 0, "ok", 6, ("today", "08:14")),
+    ("amber-river-17", "link", 1, "ok", 5, ("date", "2027-01-08")),
+    ("slate-heron-63", "list_changed", 4, "behind", 3, ("date", "2027-01-06")),
+    ("coral-meadow-28", "link", 2, "ok", 6, ("today", "07:52")),
     ("ivory-cedar-51", "list_start", 4, "none", 0, ("never",)),
-    ("copper-fjord-34", "link", 0, "ok", 6, ("yesterday",)),
-    ("silver-birch-76", "link", 1, "behind", 3, ("date", "2027-01-05")),
+    ("copper-fjord-34", "link", 0, "ok", 5, ("date", "2027-01-08")),
+    ("silver-birch-76", "link", 1, "behind", 2, ("date", "2027-01-05")),
     ("ochre-lark-19", "list_start", 4, "none", 0, ("never",)),
-    ("teal-glacier-85", "link", 2, "ok", 7, ("today", "09:03")),
-    ("mint-valley-47", "link", 3, "ok", 6, ("yesterday",)),
+    ("teal-glacier-85", "link", 2, "ok", 6, ("today", "09:03")),
+    ("mint-valley-47", "link", 3, "ok", 5, ("date", "2027-01-08")),
 ]
 
 HR_JS = r"""
@@ -440,7 +440,7 @@ $("csv").addEventListener("click",function(){var lines=[H.cols.join(";")];
  [].forEach.call(document.querySelectorAll("#rows tr"),function(tr){lines.push([].map.call(tr.cells,function(td){return td.textContent.trim();}).join(";"));});
  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+lines.join("\r\n")],{type:"text/csv"}));a.download="demo-access-list.csv";a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);});
 // ---- certificate check, reports and log (demo: everything stays in this page)
-var L=S.lang, T=S.demo, TODAY="2027-01-12", START="2027-01-04";
+var L=S.lang, T=S.demo, TODAY="2027-01-11", START="2027-01-04";
 var CERTS={"amber-heron-23":["M4T9KX","2026-11-02"],"pearl-willow-58":["Q2H7ZD","2026-10-30"],"teal-dune-12":["B8N3RW","2026-11-03"]};
 var SAMPLES=[["amber-heron-23","M4T-9KX"],["pearl-willow-58","q2h 7zd"],["jade-falcon-42",""],["teal-dune-12","B8N-3RX"]], si=0, fails={};
 function fmt(iso,style){return new Date(iso+"T12:00:00").toLocaleDateString(L,style==="long"?{day:"numeric",month:"long",year:"numeric"}:{day:"numeric",month:"short",year:"numeric"});}

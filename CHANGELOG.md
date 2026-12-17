@@ -27,6 +27,9 @@ Earlier work is in the git history.
 
 ### Changed
 
+- HR demo: the group is on lesson 6 now, like the learner demo (owner, 2026-12-17). The demo day moves from Tue, Jan 12
+  to Mon, Jan 11, 2027; every sample learner has one lesson less (on track 6 or 5, behind 3 or 2), and "yesterday", a
+  Sunday now, became Fri, Jan 8. The four summary counts (35, 10, 5, 0) stay. HR preview pictures made again.
 - Learner demo card and the learner demo's description: they now name the lesson plan and the real lesson 6 instead of a
   video that cannot be skipped ahead and a question, which the demo no longer has since it opens the real lesson (2026-12-17);
   es, fr and pt say the lesson is in English.
@@ -40,7 +43,7 @@ Earlier work is in the git history.
 - Training page: a direct link "Open lesson 6 directly" under the learner demo; the demo opens straight on the
   lesson 6 video (`learner/#lesson-6`) (owner, 2026-12-17).
 - Learner demo: the sample lesson is now lesson 6 "What AI is" instead of lesson 7 (owner, 2026-12-17); the plan
-  shows 5 of 21 done, and "lesson 7 unlocks tomorrow" at the end. The HR demo still shows its group on lesson 7.
+  shows 5 of 21 done, and "lesson 7 unlocks tomorrow" at the end.
 
 ### Fixed
 

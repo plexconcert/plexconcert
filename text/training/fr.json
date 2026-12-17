@@ -197,7 +197,7 @@
     "learners": "Apprenants",
     "learners_s": "38 par lien · 12 par liste",
     "today": "Aujourd'hui",
-    "today_v": "Leçon 7 sur 21 débloquée",
+    "today_v": "Leçon 6 sur 21 débloquée",
     "deadline": "Échéance",
     "stats": [["35", "Dans les temps", "1 leçon ouverte au plus"], ["10", "En retard", "2 ouvertes ou plus · 3 à risque"], ["5", "Pas commencé", "Jamais connecté"], ["0", "Terminé", "Possible à partir du {date}"]],
     "rollout": "Déploiement",
