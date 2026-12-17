@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent.parent
 OUT = HERE / "assets" / "previews"
 BASE = (sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8792").rstrip("/")
 LANGS = ["en", "de", "es", "fr", "pt"]
-DEMOS = {"learner": "training/learner/#lesson-6", "hr": "training/hr/"}
+DEMOS = {"learner": "training/learner/#lesson-6", "hr": "training/hr/"}  # #lesson-6 opens the lesson itself, full screen
 START = {"learner": ".dsteps", "hr": ".hrapp"}  # the picture starts at the demo, not at the page title
 SIZES = {"desktop": dict(viewport={"width": 1280, "height": 800}),
          "phone": dict(viewport={"width": 390, "height": 760}, is_mobile=True, has_touch=True, device_scale_factor=2)}

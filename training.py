@@ -93,8 +93,8 @@ CSS = """
 .switch{margin-top:2rem}
 .a-head{display:flex;align-items:center;gap:10px;padding:16px 24px 0}.a-head b{font-weight:650}.a-head span{opacity:.6;font-weight:400}
 .a-top{background:var(--ice);padding:16px 24px 24px}.a-body{padding:16px 24px 0;flex:1}
-.phone.on-lesson{min-height:0;height:max(480px,calc(100vh - 150px))}.phone.on-lesson .a-lesson{min-height:0}
-.a-lesson{display:block;width:100%;flex:1;min-height:600px;border:0;border-top:1px solid rgba(var(--line),.1);border-bottom:1px solid rgba(var(--line),.1);background:#fcf8ee}.a-foot{padding:16px 24px 22px;display:flex;flex-direction:column;gap:10px}
+.phone.short{min-height:0}.phone.short .a-body{flex:0}
+.a-foot{padding:16px 24px 22px;display:flex;flex-direction:column;gap:10px}
 .a-kick{margin:6px 0 0;font-size:13px;font-weight:650;color:var(--navy)}
 .a-h1{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.12;letter-spacing:-.02em;margin:6px 0 0}.a-h1 b{font-weight:700}
 .a-p{margin:10px 0 0;color:var(--text2);font-size:15.5px}.a-small{margin:0;font-size:13px;color:var(--soft)}
@@ -349,9 +349,8 @@ plan:function(){var done=st.screen==="plan"&&st.res==="right"?6:5, bars="", rows
  return '<div class="a-top" style="padding-top:18px"><p class="a-kick" style="margin:0">'+user()+' · '+D.course+'</p><h1 class="a-h1">'+T.plan_h1+'</h1><div class="a-meta"><span>'+f(T.plan_done,{done:done})+'</span><span>'+f(T.plan_finish,{date:FINISH})+'</span></div><div class="a-bars" aria-hidden="true">'+bars+'</div></div>'+
  '<div class="a-body" style="padding-top:8px"><ol class="a-plan">'+rows+'</ol></div>'+
  '<div class="a-foot">'+(next===6?'<button type="button" class="a-btn" data-act="lesson">'+f(T.start_lesson,{n:6})+'</button>':'<button type="button" class="a-btn" disabled>'+f(T.start_lesson,{n:next})+' · '+fmt(day(next))+'</button>')+'</div>';},
-lesson:function(){return '<div class="a-top" style="padding-top:12px;padding-bottom:10px"><div class="a-meta" style="margin:0"><button type="button" data-go="plan" style="background:none;border:0;padding:0;color:var(--navy);font:600 13.5px var(--sans);cursor:pointer">‹ '+T.back_plan+'</button></div></div>'+
- '<iframe class="a-lesson" id="lessonframe" title="'+f(T.lesson_of,{n:6})+'"></iframe>'+
- '<div class="a-foot"><button type="button" class="a-btn" data-act="finish">'+T.finish_lesson+'</button></div>';},
+lesson:function(){return head()+'<div class="a-top"><p class="a-kick">'+f(T.lesson_of,{n:6})+'</p><p class="a-p">'+T.lesson_note+'</p></div><div class="a-body"></div>'+
+ '<div class="a-foot"><button type="button" class="a-btn" data-act="finish">'+T.finish_lesson+'</button><button type="button" class="a-btn ghost" data-act="lesson">'+f(T.start_lesson,{n:6})+'</button></div>';},
 done:function(){return head()+'<div class="a-top"><p class="a-kick">'+f(T.lesson_of,{n:6})+'</p><h1 class="a-h1">'+T.done_h1+'</h1><p class="a-p">'+f(T.done_p,{n:7})+'</p></div>'+
  '<div class="a-body"><dl class="a-dl"><div><dt>'+T.f_finish+'</dt><dd>'+FINISH+'</dd></div></dl></div>'+
  '<div class="a-foot">'+soon(T.certificate)+'<button type="button" class="a-btn" data-act="toplan">'+T.back_plan+'</button></div>';}
@@ -361,26 +360,30 @@ function explain(){var k=st.screen, e=T.explain[k], i=ORDER.indexOf(k==="signin"
  left=all-1-i;
  document.getElementById("dsteps").innerHTML='<p><b>'+f(T.demo_step,{n:i+1,all:all})+'</b><span>'+(left>1?f(T.demo_left,{n:left}):left?T.demo_left_1:T.demo_last)+'</span></p><div aria-hidden="true">'+ORDER.map(function(s,j){return '<i class="'+(j<=i?"on":"")+'"></i>';}).join("")+'</div>';
  ex.innerHTML='<span class="tag-demo">'+D.bar_label+'</span><h2>'+e[0]+'</h2><p>'+e[1]+'</p>';}
-function render(){app.innerHTML=screens[st.screen]();app.classList.toggle("on-lesson",st.screen==="lesson");explain();var fr=document.getElementById("lessonframe");if(fr){fr.addEventListener("load",function(){setTimeout(fit,50);});fr.src=LESSON;}}
+function render(){app.innerHTML=screens[st.screen]();app.classList.toggle("short",st.screen==="lesson");explain();}
 function go(s){st.screen=s;render();app.scrollTop=0;
- var r=app.getBoundingClientRect();if(s==="lesson")fit("smooth");else if(r.top<110)window.scrollTo({top:window.scrollY+r.top-130,behavior:"smooth"});}
-// the lesson fills the screen below the sticky step bar, so the whole phone is visible without scrolling the page
-function fit(how){if(small())return;var r=app.getBoundingClientRect();window.scrollTo({top:window.scrollY+r.top-132,behavior:how||"auto"});}
-function small(){return window.innerWidth<700;}
-function openLesson(replace){if(small()){replace?location.replace(LESSON):location.assign(LESSON);}else go("lesson");}
+ var r=app.getBoundingClientRect();if(r.top<110)window.scrollTo({top:window.scrollY+r.top-130,behavior:"smooth"});}
+// the lesson opens as its own page, full screen on a computer as on a phone (owner, 2026-12-17); the browser's back
+// button comes back to this step, which offers to finish the lesson
+function openLesson(){go("lesson");history.replaceState(null,"","#lesson-back");location.assign(LESSON);}
 app.addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.getAttribute("aria-disabled")==="true"||b.disabled)return;
  if(b.dataset.go){go(b.dataset.go);return;}
  if(b.dataset.pick){st.picked=+b.dataset.pick;render();return;}
  var a=b.dataset.act;
  if(a==="more"){st.set=1-st.set;st.picked=0;render();}
  else if(a==="signin"){st.set=0;st.picked=1;go("intro");}
- else if(a==="lesson"){openLesson(false);}
+ else if(a==="lesson"){openLesson();}
  else if(a==="finish"){st.res="right";go("done");}
  else if(a==="toplan"){go("plan");}
 });
 document.getElementById("restart").addEventListener("click",function(){fresh();render();});
-fresh();if(location.hash==="#lesson-6"){if(small())location.replace(LESSON);else st.screen="lesson";}render();if(st.screen==="lesson")fit();
-window.addEventListener("hashchange",function(){if(location.hash==="#lesson-6")openLesson(false);});
+fresh();if(location.hash==="#lesson-6")location.replace(LESSON);else if(location.hash==="#lesson-back")st.screen="lesson";render();
+// back from the lesson: show the demo phone again, not where the page was scrolled before
+function show(){var r=app.getBoundingClientRect();window.scrollTo(0,window.scrollY+r.top-130);}
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+if(st.screen==="lesson")show();
+window.addEventListener("pageshow",function(e){if(e.persisted&&st.screen==="lesson")show();});
+window.addEventListener("hashchange",function(){if(location.hash==="#lesson-6")openLesson();});
 })();
 """
 

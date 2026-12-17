@@ -27,6 +27,11 @@ Earlier work is in the git history.
 
 ### Changed
 
+- Learner demo on a computer: lesson 6 now opens as its own page in the lesson's computer layout, as it already did on
+  phones, instead of inside the narrow demo phone, where it still needed scrolling (owner, 2026-12-17). The browser's back
+  button returns to the demo step, scrolled to the demo phone, with "Finish lesson" first. The first nine steps checked at
+  1280×720 and 1366×768: no scrolling. This replaces the fitted demo phone from earlier the same day; the learner
+  preview pictures now show the lesson full screen on a computer.
 - HR demo: the group is on lesson 6 now, like the learner demo (owner, 2026-12-17). The demo day moves from Tue, Jan 12
   to Mon, Jan 11, 2027; every sample learner has one lesson less (on track 6 or 5, behind 3 or 2), and "yesterday", a
   Sunday now, became Fri, Jan 8. The four summary counts (35, 10, 5, 0) stay. HR preview pictures made again.

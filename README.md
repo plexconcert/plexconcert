@@ -47,8 +47,10 @@ Addresses: `/` (en), `/de/`, `/es/`, `/fr/`, `/pt/`; under each: `privacy/`, `tr
 - The training app will be hosted in Switzerland (2026-12-15).
 - Training page chapter "Fitted to your company" (2026-12-17): a company's policies, examples, information and
   per-group additions on top of the 21 lessons. Shown as a concept until it is built.
-- The learner demo shows lesson 6 "What AI is" (2026-12-17), and "Start lesson 6" opens the real lesson: inside the
-  demo phone on wide screens, full screen on phones (narrower than 700 px), so nobody has to turn the phone (2026-12-17). German on the German page, English on all others (2026-12-17).
+- The learner demo shows lesson 6 "What AI is" (2026-12-17). "Start lesson 6" opens the real lesson as its own page, full
+  screen on computers and phones alike (owner, 2026-12-17: on a computer it should be the computer layout, without
+  scrolling); the browser's back button returns to the demo step, which offers "Finish lesson". German on the German page,
+  English on all others (2026-12-17).
 
 ## Before going live
 
